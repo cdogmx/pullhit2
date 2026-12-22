@@ -119,3 +119,51 @@ test('it parses the live sold-search layout', function () {
             ->and($c->url)->toStartWith('https://www.ebay.com/itm/');
     }
 });
+
+test('it parses the December 2026 su-item-card layout', function () {
+    // eBay replaced the s-card component with su-item-card. Unrecognised, every
+    // sold page parsed as empty and the scrape agent paused on it as a wall.
+    $card = fn (string $id, string $date, string $title, string $price, string $seller) => <<<HTML
+        <li class="su-item-card s-item-card su-item-card--pagination-below" id="item{$id}">
+          <div class="su-card-container su-card-container--horizontal">
+            <div class="su-card-container__media"><div class="su-image">
+              <a class="image-treatment" href="https://www.ebay.com/itm/{$id}?itmmeta=x"><img src="https://i.ebayimg.com/images/g/abc/s-l140.webp"></a>
+            </div></div>
+            <div class="su-card-container__content">
+              <div class="su-card-container__header">
+                <span class="signal signal--recent">Sold {$date}</span>
+                <div class="su-item-card__header">
+                  <a class="su-link su-item-card__title" href="https://www.ebay.com/itm/{$id}?itmmeta=x" target="_blank" aria-hidden="true">
+                    <span class="su-styled-text default clamped" role="heading" aria-level="3">{$title}</span>
+                  </a>
+                  <div class="su-item-card__subtitle"><span class="su-styled-text secondary small clamped">Pre-Owned</span></div>
+                </div>
+                <div class="su-item-card__price-container"><span class="su-styled-text positive bold medium su-item-card__price">{$price}</span></div>
+              </div>
+              <div class="su-card-container__attributes__secondary">
+                <div class="su-program-badge"><span class="su-styled-text default">{$seller} 100% positive (89)</span></div>
+              </div>
+            </div>
+          </div>
+        </li>
+        HTML;
+
+    // eBay's "Shop on eBay" placeholder (item 123456) must still be skipped.
+    $placeholder = '<li class="su-item-card"><a class="su-link su-item-card__title" href="https://ebay.com/itm/123456?x"><span>Shop on eBay</span></a><span class="su-item-card__price">$20.00</span></li>';
+
+    $html = '<ul class="srp-results">'.$placeholder
+        .$card('366897924090', 'Dec 22, 2026', 'Eevee 114/103 Delta Reign Illustration Rare IR Pokemon English NM', '$19.64', 'aegis_card_exchange')
+        .$card('820510981278', 'Dec 21, 2026', 'Pokemon TCG Eevee 114/103 Me06: Delta Reign Holo Illustration Rare', '$1,200.00', 'poke_kt')
+        .'</ul>';
+
+    $candidates = EbayHtmlParser::parse($html);
+
+    expect($candidates)->toHaveCount(2)
+        ->and($candidates[0]->title)->toBe('Eevee 114/103 Delta Reign Illustration Rare IR Pokemon English NM')
+        ->and($candidates[0]->priceCents)->toBe(1964)
+        ->and($candidates[0]->soldAt?->toDateString())->toBe('2026-12-22')
+        ->and($candidates[0]->itemId)->toBe('366897924090')
+        ->and($candidates[0]->seller)->toBe('aegis_card_exchange')
+        ->and($candidates[1]->priceCents)->toBe(120000)
+        ->and($candidates[1]->seller)->toBe('poke_kt');
+});

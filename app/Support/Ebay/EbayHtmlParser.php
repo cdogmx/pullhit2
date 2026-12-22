@@ -75,7 +75,8 @@ final class EbayHtmlParser
 
         // Sold price — the first "$n.nn" after the price span, allowing a nested
         // wrapper span (legacy s-item nests the amount in an <span class=ITALIC>).
-        if (! preg_match('#s-(?:card|item)__price\b.{0,80}?\$([\d,]+\.\d{2})#s', $block, $priceMatch)) {
+        // Dec 2026 layout: "su-item-card__price".
+        if (! preg_match('#(?:su-item-card|s-card|s-item)__price\b.{0,80}?\$([\d,]+\.\d{2})#s', $block, $priceMatch)) {
             return null;
         }
         $priceCents = (int) round((float) str_replace(',', '', $priceMatch[1]) * 100);
@@ -98,6 +99,9 @@ final class EbayHtmlParser
         // down-weighting. Fall back to the legacy s-item seller-info span.
         $seller = null;
         if (preg_match('#<span[^>]*>\s*([A-Za-z0-9][A-Za-z0-9_.\-*]{2,})\s*</span>\s*<span[^>]*>\s*[\d.]+%\s+positive#i', $block, $sellerMatch)) {
+            $seller = $sellerMatch[1];
+        } elseif (preg_match('#>\s*([A-Za-z0-9][A-Za-z0-9_.\-*]{2,})\s+[\d.]+%\s+positive\b#i', $block, $sellerMatch)) {
+            // Dec 2026 layout: name and feedback share one span.
             $seller = $sellerMatch[1];
         } elseif (preg_match('#s-item__seller-info-text[^>]*>\s*([A-Za-z0-9][A-Za-z0-9_.\-*]{2,})\b#i', $block, $sellerMatch)) {
             $seller = $sellerMatch[1];
@@ -134,6 +138,14 @@ final class EbayHtmlParser
         if (preg_match('#<a[^>]*\bclass=["\']?[^"\'>]*\bs-card__link\b[^>]*\bhref=["\']?([^\s"\'>]+)#', $block, $hrefMatch)
             && preg_match('#class=["\']?[^"\'>]*\bs-card__title\b[^>]*>(.*?)</div>#s', $block, $titleMatch)) {
             return [$hrefMatch[1], $titleMatch[1]];
+        }
+
+        // Dec 2026 layout ("su-item-card"): the title link carries the href and
+        // wraps the title in a span; the s-card classes are gone. Missing this
+        // parsed every sold page as empty, and the agent read it as a wall.
+        if (preg_match('#<a\b([^>]*\bsu-item-card__title\b[^>]*)>(.*?)</a>#s', $block, $titleMatch)
+            && preg_match('#\bhref=["\']?([^\s"\'>]+)#', $titleMatch[1], $hrefMatch)) {
+            return [$hrefMatch[1], $titleMatch[2]];
         }
 
         // Legacy layout: the link (s-item__link) and title (s-item__title) are
