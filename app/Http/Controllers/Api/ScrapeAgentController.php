@@ -139,7 +139,10 @@ class ScrapeAgentController extends Controller
         // page the server-side fetcher retries rather than believes.
         if ($candidates === [] && ! EbayHtmlParser::isEmptyResults($html)) {
             // Say what the page WAS: an expired eBay session and a markup change
-            // look identical from here, and the HTML is not kept.
+            // look identical from here. The last one is also kept for a day so
+            // the parser can be fixed against the page eBay really served.
+            \Illuminate\Support\Facades\Cache::put('scrape-agent:last-rejected', base64_encode(gzencode($html, 9)), now()->addDay());
+
             return response()->json($this->giveUpOrRequeue($job, EbayScrapeJob::STATUS_BLOCKED,
                 mb_substr('no cards and no "no matches" — '.$this->describePage($html), 0, 255)));
         }
