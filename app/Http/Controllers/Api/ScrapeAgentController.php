@@ -138,7 +138,10 @@ class ScrapeAgentController extends Controller
         // Nothing parsed and eBay did not say "no matches" — the same ambiguous
         // page the server-side fetcher retries rather than believes.
         if ($candidates === [] && ! EbayHtmlParser::isEmptyResults($html)) {
-            return response()->json($this->giveUpOrRequeue($job, EbayScrapeJob::STATUS_BLOCKED, 'no cards and no "no matches"'));
+            // Say what the page WAS: an expired eBay session and a markup change
+            // look identical from here, and the HTML is not kept.
+            return response()->json($this->giveUpOrRequeue($job, EbayScrapeJob::STATUS_BLOCKED,
+                mb_substr('no cards and no "no matches" — '.$this->describePage($html), 0, 255)));
         }
 
         // A sweep page belongs to no single card: which cards it touches is only
@@ -234,6 +237,20 @@ class ScrapeAgentController extends Controller
         }
 
         return str_contains($html, 'splashui/captcha');
+    }
+
+    /** The page's title, first heading and size — enough to tell a gate from a redesign. */
+    private function describePage(string $html): string
+    {
+        $text = fn (string $pattern) => preg_match($pattern, $html, $m)
+            ? trim(preg_replace('/\s+/', ' ', html_entity_decode(strip_tags($m[1]), ENT_QUOTES | ENT_HTML5)))
+            : '—';
+
+        return sprintf('title "%s", h1 "%s", %d KB, %d /itm/ links',
+            mb_substr($text('#<title[^>]*>(.*?)</title>#is'), 0, 70),
+            mb_substr($text('#<h1[^>]*>(.*?)</h1>#is'), 0, 70),
+            intdiv(strlen($html), 1024),
+            preg_match_all('#/itm/\d+#', $html));
     }
 
     /**
