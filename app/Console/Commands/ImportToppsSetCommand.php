@@ -10,9 +10,8 @@ use Throwable;
 /**
  * Import a Topps collectibles set from its checklist + odds, as JSON.
  *
- * Topps publishes both as PDFs per release. Transcribing them into the JSON
- * this reads is the manual step; everything after is repeatable, and the shape
- * is the same for every product they ship, so the next release is the same job.
+ * Topps publishes both as PDFs per release. scripts/topps/build_set.py turns the
+ * two into the JSON this reads; a new product is an entry in products.py.
  *
  * Idempotent, because CreateCatalogItem upserts on identity_hash — re-running
  * after correcting a name updates that row rather than making a second.
@@ -62,9 +61,7 @@ class ImportToppsSetCommand extends Command
         ));
 
         if ($this->option('dry-run')) {
-            $this->info('Dry run — nothing written.');
-
-            return self::SUCCESS;
+            return $this->preview($import, $data, $withParallels);
         }
 
         $bar = $this->output->createProgressBar($printings);
@@ -85,6 +82,31 @@ class ImportToppsSetCommand extends Command
         return self::SUCCESS;
     }
 
+    /** @param  array<string, mixed>  $data */
+    protected function preview(ImportToppsSet $import, array $data, bool $withParallels): int
+    {
+        $preview = $import->preview($data, $withParallels);
+
+        $this->table(['Insert', 'Cards', 'New rows', 'Already there'], array_map(
+            fn (array $s) => [$s['name'], number_format($s['cards']), number_format($s['new']), number_format($s['existing'])],
+            $preview['subsets'],
+        ));
+
+        $this->line(sprintf(
+            'Total: %s new, %s already there.',
+            number_format(array_sum(array_column($preview['subsets'], 'new'))),
+            number_format(array_sum(array_column($preview['subsets'], 'existing'))),
+        ));
+
+        foreach ($preview['duplicates'] as $duplicate) {
+            $this->warn("Listed twice: {$duplicate}");
+        }
+
+        $this->info('Dry run — nothing written.');
+
+        return $preview['duplicates'] === [] ? self::SUCCESS : self::FAILURE;
+    }
+
     /**
      * @param  array<string, mixed>  $data
      * @return array{0: int, 1: int}
@@ -96,7 +118,7 @@ class ImportToppsSetCommand extends Command
 
         foreach ($data['subsets'] ?? [] as $subset) {
             $n = count($subset['cards'] ?? []);
-            $treatments = 1 + ($withParallels ? count($subset['parallels'] ?? []) : 0);
+            $treatments = count(ImportToppsSet::treatments($subset, $withParallels));
 
             $cards += $n;
             $printings += $n * $treatments;

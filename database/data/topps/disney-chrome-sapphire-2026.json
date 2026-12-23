@@ -1,0 +1,1072 @@
+{
+  "brand": "Topps",
+  "source": "Topps odds sheet (2026 Topps Chrome Disney Sapphire); base cards from the Chrome Disney 2026 checklist",
+  "set": {
+    "name": "Chrome Disney Sapphire 2026",
+    "slug": "chrome-disney-sapphire-2026",
+    "language": "en"
+  },
+  "subsets": [
+    {
+      "key": "base",
+      "name": "Base",
+      "base_finish": "Blue Sapphire",
+      "odds": {
+        "sapphire": "1:1"
+      },
+      "parallels": [
+        {
+          "name": "Green Sapphire",
+          "odds": {
+            "sapphire": "1:5"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Gold Sapphire",
+          "odds": {
+            "sapphire": "1:9"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "White Sapphire",
+          "odds": {
+            "sapphire": "01:14:00"
+          },
+          "print_run": 30
+        },
+        {
+          "name": "Orange Sapphire",
+          "odds": {
+            "sapphire": "1:17"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Sapphire",
+          "odds": {
+            "sapphire": "1:42"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Sapphire",
+          "odds": {
+            "sapphire": "1:84"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Padparadscha Sapphire",
+          "odds": {
+            "sapphire": "1:418"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "1",
+          "name": "Snow White",
+          "franchise": "Snow White and the Seven Dwarfs"
+        },
+        {
+          "number": "2",
+          "name": "Evil Queen",
+          "franchise": "Snow White and the Seven Dwarfs"
+        },
+        {
+          "number": "3",
+          "name": "Mr. Toad",
+          "franchise": "Mr. Toad"
+        },
+        {
+          "number": "4",
+          "name": "Hannah Montana",
+          "franchise": "Hannah Montana"
+        },
+        {
+          "number": "5",
+          "name": "Mirabel",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "6",
+          "name": "Kirby",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "7",
+          "name": "Alex Russo",
+          "franchise": "Wizards of Waverly Place"
+        },
+        {
+          "number": "8",
+          "name": "Thumper",
+          "franchise": "Bambi"
+        },
+        {
+          "number": "9",
+          "name": "Flower",
+          "franchise": "Bambi"
+        },
+        {
+          "number": "10",
+          "name": "Moana",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "11",
+          "name": "Maui",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "12",
+          "name": "Matangi",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "13",
+          "name": "Kotu",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "14",
+          "name": "Jack Sparrow",
+          "franchise": "Pirates of the Caribbean: On Stranger Tides"
+        },
+        {
+          "number": "15",
+          "name": "Blackbeard",
+          "franchise": "Pirates of the Caribbean: On Stranger Tides"
+        },
+        {
+          "number": "16",
+          "name": "Hector Barbossa",
+          "franchise": "Pirates of the Caribbean: On Stranger Tides"
+        },
+        {
+          "number": "17",
+          "name": "Emperor Kuzco",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "18",
+          "name": "Kronk",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "19",
+          "name": "Tex Dinoco",
+          "franchise": "Cars"
+        },
+        {
+          "number": "20",
+          "name": "Lightning McQueen",
+          "franchise": "Cars"
+        },
+        {
+          "number": "21",
+          "name": "Mater",
+          "franchise": "Cars"
+        },
+        {
+          "number": "22",
+          "name": "Sally",
+          "franchise": "Cars"
+        },
+        {
+          "number": "23",
+          "name": "Guido",
+          "franchise": "Cars"
+        },
+        {
+          "number": "24",
+          "name": "Red",
+          "franchise": "Cars"
+        },
+        {
+          "number": "25",
+          "name": "Fillmore",
+          "franchise": "Cars"
+        },
+        {
+          "number": "26",
+          "name": "Sheriff",
+          "franchise": "Cars"
+        },
+        {
+          "number": "27",
+          "name": "Chick Hicks",
+          "franchise": "Cars"
+        },
+        {
+          "number": "28",
+          "name": "Mike Wazowski",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "29",
+          "name": "Sulley",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "30",
+          "name": "Quasimodo",
+          "franchise": "The Hunchback of Notre Dame"
+        },
+        {
+          "number": "31",
+          "name": "Esmeralda",
+          "franchise": "The Hunchback of Notre Dame"
+        },
+        {
+          "number": "32",
+          "name": "Judge Claude Frollo",
+          "franchise": "The Hunchback of Notre Dame"
+        },
+        {
+          "number": "33",
+          "name": "Mitchie Torres",
+          "franchise": "Camp Rock"
+        },
+        {
+          "number": "34",
+          "name": "Sisu",
+          "franchise": "Raya and the Last Dragon"
+        },
+        {
+          "number": "35",
+          "name": "Belle",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "36",
+          "name": "The Beast",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "37",
+          "name": "Gaston",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "38",
+          "name": "Mrs. Potts & Chip",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "39",
+          "name": "Wardrobe",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "40",
+          "name": "Basil of Baker Street",
+          "franchise": "The Great Mouse Detective"
+        },
+        {
+          "number": "41",
+          "name": "Professor Ratigan",
+          "franchise": "The Great Mouse Detective"
+        },
+        {
+          "number": "42",
+          "name": "Olivia Flaversham",
+          "franchise": "The Great Mouse Detective"
+        },
+        {
+          "number": "43",
+          "name": "Asha",
+          "franchise": "Wish"
+        },
+        {
+          "number": "44",
+          "name": "Star",
+          "franchise": "Wish"
+        },
+        {
+          "number": "45",
+          "name": "Tod",
+          "franchise": "The Fox and the Hound"
+        },
+        {
+          "number": "46",
+          "name": "Copper",
+          "franchise": "The Fox and the Hound"
+        },
+        {
+          "number": "47",
+          "name": "Remy",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "48",
+          "name": "Linguini",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "49",
+          "name": "Emile",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "50",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "51",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "52",
+          "name": "Goofy",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "53",
+          "name": "Pluto",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "54",
+          "name": "Daisy Duck",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "55",
+          "name": "Kermit the Frog",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "56",
+          "name": "Fozzie Bear",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "57",
+          "name": "Gonzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "58",
+          "name": "Dr. Bunsen Honeydew",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "59",
+          "name": "Beaker",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "60",
+          "name": "Sam Eagle",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "61",
+          "name": "Miss Piggy",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "62",
+          "name": "Jim Hawkins",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "63",
+          "name": "John Silver",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "64",
+          "name": "B.E.N.",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "65",
+          "name": "Cruella de Vil",
+          "franchise": "One Hundred and One Dalmatians"
+        },
+        {
+          "number": "66",
+          "name": "Judy Hopps",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "67",
+          "name": "Nick Wilde",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "68",
+          "name": "Gary De'Snake",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "69",
+          "name": "Mayor Winddancer",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "70",
+          "name": "Nibbles Maplestick",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "71",
+          "name": "Pawbert Lynxley",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "72",
+          "name": "Dr. Fuzzby",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "73",
+          "name": "Robert Furwin",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "74",
+          "name": "Gazelle",
+          "franchise": "Zootopia 2"
+        },
+        {
+          "number": "75",
+          "name": "Alice",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "76",
+          "name": "Mad Hatter",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "77",
+          "name": "Cheshire Cat",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "78",
+          "name": "Caterpillar",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "79",
+          "name": "March Hare",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "80",
+          "name": "Doorknob",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "81",
+          "name": "Aladdin",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "82",
+          "name": "Jasmine",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "83",
+          "name": "Genie",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "84",
+          "name": "Jafar",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "85",
+          "name": "Dumbo",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "86",
+          "name": "Timothy Q. Mouse",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "87",
+          "name": "Mrs. Jumbo",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "88",
+          "name": "Nemo",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "89",
+          "name": "Marlin",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "90",
+          "name": "Dory",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "91",
+          "name": "Crush",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "92",
+          "name": "Nigel",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "93",
+          "name": "Gill",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "94",
+          "name": "Jacques",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "95",
+          "name": "Pinocchio",
+          "franchise": "Pinocchio (2022)"
+        },
+        {
+          "number": "96",
+          "name": "Geppetto",
+          "franchise": "Pinocchio (2022)"
+        },
+        {
+          "number": "97",
+          "name": "Jose Carioca",
+          "franchise": "The Three Caballeros"
+        },
+        {
+          "number": "98",
+          "name": "Panchito",
+          "franchise": "The Three Caballeros"
+        },
+        {
+          "number": "99",
+          "name": "Donald Duck",
+          "franchise": "The Three Caballeros"
+        },
+        {
+          "number": "100",
+          "name": "Winnie the Pooh",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "101",
+          "name": "Tigger",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "102",
+          "name": "Eeyore",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "103",
+          "name": "Piglet",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "104",
+          "name": "Owl",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "105",
+          "name": "Elliott",
+          "franchise": "Pete's Dragon"
+        },
+        {
+          "number": "106",
+          "name": "Ariel",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "107",
+          "name": "Sebastian",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "108",
+          "name": "Ursula",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "109",
+          "name": "Lizzie McGuire",
+          "franchise": "Lizzie McGuire"
+        },
+        {
+          "number": "110",
+          "name": "Mabel Beaver",
+          "franchise": "Hoppers"
+        },
+        {
+          "number": "111",
+          "name": "King George",
+          "franchise": "Hoppers"
+        },
+        {
+          "number": "112",
+          "name": "Mayor Jerry",
+          "franchise": "Hoppers"
+        },
+        {
+          "number": "113",
+          "name": "Ellen Bear",
+          "franchise": "Hoppers"
+        },
+        {
+          "number": "114",
+          "name": "Tom Lizard",
+          "franchise": "Hoppers"
+        },
+        {
+          "number": "115",
+          "name": "Phineas",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "116",
+          "name": "Ferb",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "117",
+          "name": "Agent P",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "118",
+          "name": "Scrooge McDuck",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "119",
+          "name": "Huey",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "120",
+          "name": "Dewey",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "121",
+          "name": "Louie",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "122",
+          "name": "Miguel",
+          "franchise": "Coco"
+        },
+        {
+          "number": "123",
+          "name": "Dante",
+          "franchise": "Coco"
+        },
+        {
+          "number": "124",
+          "name": "Hector",
+          "franchise": "Coco"
+        },
+        {
+          "number": "125",
+          "name": "Mama Coco",
+          "franchise": "Coco"
+        },
+        {
+          "number": "126",
+          "name": "Mr. Incredible",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "127",
+          "name": "Frozone",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "128",
+          "name": "Edna Mode",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "129",
+          "name": "Mulan",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "130",
+          "name": "Yao",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "131",
+          "name": "Ling",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "132",
+          "name": "Chien-Po",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "133",
+          "name": "The Emperor",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "134",
+          "name": "Wreck-It Ralph",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "135",
+          "name": "Darkwing Duck",
+          "franchise": "Darkwing Duck"
+        },
+        {
+          "number": "136",
+          "name": "Dug",
+          "franchise": "Up"
+        },
+        {
+          "number": "137",
+          "name": "Kevin",
+          "franchise": "Up"
+        },
+        {
+          "number": "138",
+          "name": "Tiana",
+          "franchise": "The Princess and the Frog"
+        },
+        {
+          "number": "139",
+          "name": "Dr. Facilier",
+          "franchise": "The Princess and the Frog"
+        },
+        {
+          "number": "140",
+          "name": "Elio",
+          "franchise": "Elio"
+        },
+        {
+          "number": "141",
+          "name": "Glordon",
+          "franchise": "Elio"
+        },
+        {
+          "number": "142",
+          "name": "Ooooo",
+          "franchise": "Elio"
+        },
+        {
+          "number": "143",
+          "name": "Baymax",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "144",
+          "name": "Captain B. McCrea",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "145",
+          "name": "WALL-E",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "146",
+          "name": "EVE",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "147",
+          "name": "M-O",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "148",
+          "name": "Ares",
+          "franchise": "Tron: Ares"
+        },
+        {
+          "number": "149",
+          "name": "Lilo",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "150",
+          "name": "Stitch",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "151",
+          "name": "Nani",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "152",
+          "name": "David Kawena",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "153",
+          "name": "Jumba",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "154",
+          "name": "Pleakley",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "155",
+          "name": "Captain Gantu",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "156",
+          "name": "Cobra Bubbles",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "157",
+          "name": "Pocahontas",
+          "franchise": "Pocahontas"
+        },
+        {
+          "number": "158",
+          "name": "Giselle",
+          "franchise": "Enchanted"
+        },
+        {
+          "number": "159",
+          "name": "Prince Edward",
+          "franchise": "Enchanted"
+        },
+        {
+          "number": "160",
+          "name": "Robert Philip",
+          "franchise": "Enchanted"
+        },
+        {
+          "number": "161",
+          "name": "Dusty Crophopper",
+          "franchise": "Planes"
+        },
+        {
+          "number": "162",
+          "name": "Simba",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "163",
+          "name": "Scar",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "164",
+          "name": "Mufasa",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "165",
+          "name": "Peter Pan",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "166",
+          "name": "Tinker Bell",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "167",
+          "name": "The Crocodile",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "168",
+          "name": "Elsa",
+          "franchise": "Frozen II"
+        },
+        {
+          "number": "169",
+          "name": "Anna",
+          "franchise": "Frozen II"
+        },
+        {
+          "number": "170",
+          "name": "Olaf",
+          "franchise": "Frozen II"
+        },
+        {
+          "number": "171",
+          "name": "Joy",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "172",
+          "name": "Sadness",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "173",
+          "name": "Anger",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "174",
+          "name": "Fear",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "175",
+          "name": "Disgust",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "176",
+          "name": "Bing Bong",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "177",
+          "name": "Anxiety",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "178",
+          "name": "Nostalgia",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "179",
+          "name": "Cinderella",
+          "franchise": "Cinderella"
+        },
+        {
+          "number": "180",
+          "name": "Fairy Godmother",
+          "franchise": "Cinderella"
+        },
+        {
+          "number": "181",
+          "name": "Gus",
+          "franchise": "Cinderella"
+        },
+        {
+          "number": "182",
+          "name": "Troy Bolton",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "183",
+          "name": "Gabriella Montez",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "184",
+          "name": "Sharpay Evans",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "185",
+          "name": "Ryan Evans",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "186",
+          "name": "Chad Danforth",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "187",
+          "name": "Taylor McKessie",
+          "franchise": "High School Musical"
+        },
+        {
+          "number": "188",
+          "name": "Rapunzel",
+          "franchise": "Tangled"
+        },
+        {
+          "number": "189",
+          "name": "Pascal",
+          "franchise": "Tangled"
+        },
+        {
+          "number": "190",
+          "name": "Combat Carl",
+          "franchise": "Toy Story 4"
+        },
+        {
+          "number": "191",
+          "name": "Melephant Brooks",
+          "franchise": "Toy Story 4"
+        },
+        {
+          "number": "192",
+          "name": "Forky",
+          "franchise": "Toy Story 4"
+        },
+        {
+          "number": "193",
+          "name": "Karen Beverly",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "194",
+          "name": "Woody",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "195",
+          "name": "Jessie",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "196",
+          "name": "Atlas",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "197",
+          "name": "Snappy",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "198",
+          "name": "Smarty Pants",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "199",
+          "name": "Lilypad",
+          "franchise": "Toy Story 5"
+        },
+        {
+          "number": "200",
+          "name": "Hi-Tech Edition Buzz Lightyear",
+          "franchise": "Toy Story 5"
+        }
+      ]
+    }
+  ]
+}

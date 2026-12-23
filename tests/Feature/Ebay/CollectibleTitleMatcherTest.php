@@ -1,9 +1,11 @@
 <?php
 
+use App\Actions\Catalog\ImportToppsSet;
 use App\Models\CatalogItem;
 use App\Models\ProductLine;
 use App\Models\Set;
 use App\Models\Vertical;
+use App\Support\Ebay\CollectibleTitleMatcher;
 use App\Support\Ebay\SoldCompClassifier;
 
 /**
@@ -167,4 +169,33 @@ test('a colour in the character or film is not a parallel', function () {
     expect(($this->takers)($red, '2026 Topps Chrome Disney Red #24 Cars'))->toBe(['Base'])
         ->and(($this->takers)($red, '2026 Topps Chrome Disney Red #24 Red Refractor 3/5'))->toBe(['Red Refractor'])
         ->and(($this->takers)($taran, '2026 Topps Chrome Disney Taran #90 The Black Cauldron'))->toBe(['Base']);
+});
+
+test('an image variation is told from the base card whose number and name it shares', function () {
+    $card = fn (string $key, string $name, array $parallels) => [
+        'key' => $key,
+        'name' => $key === 'base' ? 'Base' : 'Image Variation',
+        'parallels' => $parallels,
+        'cards' => [['number' => '85', 'name' => $name, 'franchise' => 'Dumbo (2019)']],
+    ];
+
+    app(ImportToppsSet::class)([
+        'brand' => 'Topps',
+        'set' => ['name' => 'Chrome Disney 2026', 'slug' => 'chrome-disney-2026'],
+        'subsets' => [
+            $card('base', 'Dumbo', [['name' => 'Refractor'], ['name' => 'Red Refractor', 'print_run' => 5]]),
+            $card('image-variations', 'Dumbo (Image Variation)', [['name' => 'Red Speckle', 'print_run' => 5]]),
+        ],
+    ]);
+
+    $fits = fn (string $title) => CatalogItem::with(['set', 'productLine'])->get()
+        ->filter(fn ($i) => app(CollectibleTitleMatcher::class)->rejectReason($i, $title) === null)
+        ->map(fn ($i) => trim($i->name.' '.($i->attributes['parallel'] ?? '')))->values()->all();
+
+    expect($fits('2026 Topps Chrome Disney Dumbo #85'))->toBe(['Dumbo'])
+        ->and($fits('2026 Topps Chrome Disney Dumbo #85 Refractor'))->toBe(['Dumbo Refractor'])
+        ->and($fits('2026 Topps Chrome Disney Dumbo Image Variation #85'))->toBe(['Dumbo (Image Variation)'])
+        ->and($fits('2026 Topps Chrome Disney Dumbo #85 Red Refractor /5'))->toBe(['Dumbo Red Refractor'])
+        ->and($fits('2026 Topps Chrome Disney Dumbo Image Variation Red Speckle /5 #85'))
+        ->toBe(['Dumbo (Image Variation) Red Speckle']);
 });

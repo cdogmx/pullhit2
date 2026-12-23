@@ -89,6 +89,10 @@ class CollectibleTitleMatcher
             return "listing is from “{$insert}”, this card is not";
         }
 
+        if ($reason = $this->imageVariationContradicts($item, $lower)) {
+            return $reason;
+        }
+
         if ($reason = $this->autographContradicts($item, $lower, $statesOwn && ! ctype_digit($own))) {
             return $reason;
         }
@@ -261,6 +265,23 @@ class CollectibleTitleMatcher
         return null;
     }
 
+    /**
+     * Image variations reuse the base card's number and character, so no code
+     * tells them apart and the title has to. "Dumbo #85" is the base card; the
+     * variation, also #85, sells for many times as much and says so.
+     */
+    private function imageVariationContradicts(CatalogItem $item, string $lower): ?string
+    {
+        $says = preg_match('/\b(?:image|photo)\s+variations?\b/', $lower) === 1;
+        $ours = str_contains(self::fold((string) $this->attribute($item, 'rarity')), 'image variation');
+
+        if ($says === $ours) {
+            return null;
+        }
+
+        return $says ? 'listing is an image variation, this card is not' : 'listing does not say it is an image variation';
+    }
+
     private function autographContradicts(CatalogItem $item, string $lower, bool $statesOwnCode): ?string
     {
         // An insert code settles it: nothing else in the set carries "PA-PO".
@@ -319,7 +340,7 @@ class CollectibleTitleMatcher
         if ($seen === [] && $run === null && ! $saysRefractor) {
             // Nothing names a parallel. "Parallel/Variety" says there is one
             // without saying which, so it is no more a base card than a Gold.
-            return $mine === '' && ! preg_match('/\b(parallel|variation)\b/', $lower);
+            return $mine === '' && ! preg_match('/\b(parallel|variation)\b/', $text);
         }
 
         return $mine !== '' && $this->choose($candidates, $seen, $run, $saysRefractor) === $mine;

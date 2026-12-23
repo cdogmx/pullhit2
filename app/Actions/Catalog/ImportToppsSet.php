@@ -3,9 +3,12 @@
 namespace App\Actions\Catalog;
 
 use App\Enums\ItemType;
+use App\Models\CatalogItem;
 use App\Models\ProductLine;
 use App\Models\Set;
 use App\Models\Vertical;
+use App\Support\Catalog\ItemIdentity;
+use App\Support\Verticals\VerticalRegistry;
 use Illuminate\Support\Str;
 
 /**
@@ -29,7 +32,11 @@ use Illuminate\Support\Str;
  */
 class ImportToppsSet
 {
-    public function __construct(protected CreateCatalogItem $create) {}
+    public function __construct(
+        protected CreateCatalogItem $create,
+        protected VerticalRegistry $registry,
+        protected ItemIdentity $identity,
+    ) {}
 
     /**
      * @param  array<string, mixed>  $data  the checklist + odds, already parsed
@@ -60,23 +67,21 @@ class ImportToppsSet
         $printings = 0;
 
         foreach ($data['subsets'] ?? [] as $subset) {
-            // The base printing is always created; a parallel only when asked
-            // for. Null rather than "Base" so the base card carries no parallel
-            // at all — an absent facet and one set to a placeholder hash
-            // differently, and the placeholder would strand it.
-            $treatments = [null];
-
-            if ($withParallels) {
-                foreach ($subset['parallels'] ?? [] as $parallel) {
-                    $treatments[] = $parallel;
-                }
-            }
+            $treatments = self::treatments($subset, $withParallels);
 
             foreach ($subset['cards'] ?? [] as $card) {
                 $cards++;
 
                 foreach ($treatments as $parallel) {
-                    $this->printing($vertical, $line, $set, $subset, $card, $parallel);
+                    ($this->create)(
+                        vertical: $vertical,
+                        productLine: $line,
+                        set: $set,
+                        itemType: ItemType::Single,
+                        name: $card['name'],
+                        number: (string) $card['number'],
+                        attributes: $this->attributes($line->name, $set->language, $subset, $card, $parallel),
+                    );
                     $printings++;
                 }
             }
@@ -86,28 +91,113 @@ class ImportToppsSet
     }
 
     /**
-     * One row: this card in this printing.
+     * What the import would do, insert by insert, without writing anything.
+     *
+     * Identities are worked out the way CreateCatalogItem does, so "exists" means
+     * that row would be updated in place. A set that is already live should come
+     * back with only its additions as new; anything else is a changed name or
+     * number about to create a second copy of a card.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array{subsets: list<array{name: string, cards: int, new: int, existing: int}>, duplicates: list<string>}
+     */
+    public function preview(array $data, bool $withParallels = true): array
+    {
+        $subsets = [];
+        $seen = [];
+        $duplicates = [];
+
+        foreach ($data['subsets'] ?? [] as $subset) {
+            $hashes = [];
+
+            foreach ($subset['cards'] ?? [] as $card) {
+                foreach (self::treatments($subset, $withParallels) as $parallel) {
+                    $attributes = $this->registry->validate('collectibles', ItemType::Single->value, $this->attributes(
+                        $data['brand'], $data['set']['language'] ?? 'en', $subset, $card, $parallel,
+                    ));
+
+                    $hash = $this->identity->for(
+                        verticalSlug: 'collectibles',
+                        productLineSlug: Str::slug($data['brand']),
+                        setKey: $data['set']['slug'],
+                        itemType: ItemType::Single->value,
+                        name: $card['name'],
+                        number: (string) $card['number'],
+                        attributes: $attributes,
+                    )['identity_hash'];
+
+                    if (isset($seen[$hash])) {
+                        $duplicates[] = trim("{$card['number']} {$card['name']} ".($parallel['name'] ?? ''))
+                            ." ({$seen[$hash]} and {$subset['name']})";
+                    }
+
+                    $seen[$hash] = $subset['name'];
+                    $hashes[$hash] = true;
+                }
+            }
+
+            $existing = collect(array_keys($hashes))->chunk(1000)
+                ->sum(fn ($chunk) => CatalogItem::whereIn('identity_hash', $chunk->values())->count());
+
+            $subsets[] = [
+                'name' => $subset['name'],
+                'cards' => count($subset['cards'] ?? []),
+                'new' => count($hashes) - $existing,
+                'existing' => $existing,
+            ];
+        }
+
+        return ['subsets' => $subsets, 'duplicates' => $duplicates];
+    }
+
+    /**
+     * The printings each card of this insert comes in; null is the plain one.
+     *
+     * Null rather than "Base" so the base card carries no parallel at all — an
+     * absent facet and one set to a placeholder hash differently, and the
+     * placeholder would strand it.
+     *
+     * Some inserts have no plain version: the least of a Goofy Movie autograph is
+     * the Gold Refractor. Those get no base row, since it would be a card nobody
+     * can own, and base-only creates the first (commonest) parallel instead so
+     * the card is still there to find.
+     *
+     * @param  array<string, mixed>  $subset
+     * @return list<array<string, mixed>|null>
+     */
+    public static function treatments(array $subset, bool $withParallels = true): array
+    {
+        $parallels = array_values($subset['parallels'] ?? []);
+
+        if (! empty($subset['no_base']) && $parallels !== []) {
+            return $withParallels ? $parallels : [$parallels[0]];
+        }
+
+        return $withParallels ? [null, ...$parallels] : [null];
+    }
+
+    /**
+     * The facets of one row: this card in this printing.
      *
      * @param  array<string, mixed>  $subset
      * @param  array<string, mixed>  $card
      * @param  array<string, mixed>|null  $parallel  null for the base printing
+     * @return array<string, mixed>
      */
-    protected function printing(
-        Vertical $vertical,
-        ProductLine $line,
-        Set $set,
-        array $subset,
-        array $card,
-        ?array $parallel,
-    ): void {
-        $attributes = array_filter([
-            'language' => $set->language ?: 'en',
+    protected function attributes(string $brand, ?string $language, array $subset, array $card, ?array $parallel): array
+    {
+        // An insert's plain version can be numbered too: a 2025 Scorched is /20
+        // before any parallel of it.
+        $run = $parallel === null ? ($subset['print_run'] ?? null) : ($parallel['print_run'] ?? null);
+
+        return array_filter([
+            'language' => $language ?: 'en',
             'parallel' => $parallel['name'] ?? null,
             // Serial-numbered parallels print a stated run ("/199" on the card).
             // Unnumbered ones carry none at all rather than a 0, which would read
             // as a one-of-none.
-            'print_run' => isset($parallel['print_run']) ? (int) $parallel['print_run'] : null,
-            'manufacturer' => $line->name,
+            'print_run' => $run === null ? null : (int) $run,
+            'manufacturer' => $brand,
             'franchise' => $card['franchise'] ?? null,
             // The insert this card belongs to. Absent on the base set, where
             // "Base" would be noise on every row.
@@ -117,15 +207,5 @@ class ImportToppsSet
             'autograph' => ! empty($subset['autograph']) ?: null,
             'memorabilia' => ! empty($subset['memorabilia']) ?: null,
         ], fn ($v) => $v !== null && $v !== '');
-
-        ($this->create)(
-            vertical: $vertical,
-            productLine: $line,
-            set: $set,
-            itemType: ItemType::Single,
-            name: $card['name'],
-            number: (string) $card['number'],
-            attributes: $attributes,
-        );
     }
 }

@@ -170,3 +170,111 @@ test('the print run does not change the identity of a printing', function () {
         ->and($after->pluck('identity_hash', 'id')->all())->toBe($before->all())
         ->and($after->firstWhere('attributes.parallel', 'Refractor')->attributes['print_run'])->toBe(1299);
 });
+
+test('an insert with no plain version gets no base row', function () {
+    // The least of a Goofy Movie autograph is the Gold Refractor. A base row
+    // would be a card nobody can own.
+    $data = toppsFixture();
+    $data['subsets'] = [[
+        'key' => 'a-goofy-movie-autographs',
+        'name' => 'A Goofy Movie Autograph Variation',
+        'autograph' => true,
+        'no_base' => true,
+        'parallels' => [['name' => 'Gold Refractor', 'print_run' => 50], ['name' => 'Red Refractor', 'print_run' => 5]],
+        'cards' => [['number' => 'AGMA-BF', 'name' => 'Bill Farmer', 'franchise' => 'A Goofy Movie']],
+    ]];
+
+    app(ImportToppsSet::class)($data);
+
+    expect(CatalogItem::pluck('attributes')->pluck('parallel')->sort()->values()->all())
+        ->toBe(['Gold Refractor', 'Red Refractor']);
+});
+
+test('--base-only still creates a card that has no plain version', function () {
+    $data = toppsFixture();
+    $data['subsets'][1]['no_base'] = true;
+
+    app(ImportToppsSet::class)($data, withParallels: false);
+
+    expect(CatalogItem::where('number', 'IM-5')->sole()->attributes['parallel'])->toBe('Red Refractor');
+});
+
+test('a numbered plain version records its print run', function () {
+    // A 2025 Scorched is /20 before any parallel of it.
+    $data = toppsFixture();
+    $data['subsets'][1]['print_run'] = 20;
+
+    app(ImportToppsSet::class)($data);
+
+    $rows = CatalogItem::where('number', 'IM-5')->get();
+
+    expect($rows->first(fn ($c) => ! isset($c->attributes['parallel']))->attributes['print_run'])->toBe(20)
+        ->and($rows->firstWhere('attributes.parallel', 'Red Refractor')->attributes)->not->toHaveKey('print_run');
+});
+
+test('the preview tells new rows from ones already there, and writes nothing', function () {
+    app(ImportToppsSet::class)(toppsFixture());
+
+    $data = toppsFixture();
+    $data['subsets'][1]['parallels'][] = ['name' => 'Superfractor', 'print_run' => 1];
+    $before = CatalogItem::count();
+
+    $preview = app(ImportToppsSet::class)->preview($data);
+
+    expect($preview['subsets'])->toBe([
+        ['name' => 'Base', 'cards' => 2, 'new' => 0, 'existing' => 6],
+        ['name' => 'Iconic Moments', 'cards' => 1, 'new' => 1, 'existing' => 2],
+    ])
+        ->and($preview['duplicates'])->toBe([])
+        ->and(CatalogItem::count())->toBe($before);
+});
+
+test('the preview names a card that would overwrite another', function () {
+    // An image variation reuses the base card's number and character. Filed
+    // under the same name, the second would silently replace the first.
+    $data = toppsFixture();
+    $data['subsets'][1]['cards'][] = ['number' => '50', 'name' => 'Mickey Mouse'];
+
+    expect(app(ImportToppsSet::class)->preview($data)['duplicates'])->toBe(['50 Mickey Mouse (Base and Iconic Moments)']);
+});
+
+/*
+ * The data files themselves, as built from Topps' PDFs by scripts/topps.
+ */
+dataset('topps sets', [
+    'Chrome Disney 2026' => ['disney-chrome-2026.json', 582, 200],
+    'Chrome Disney Sapphire 2026' => ['disney-chrome-sapphire-2026.json', 200, 200],
+    'Disney Neon 2026' => ['disney-neon-2026.json', 653, 200],
+    'Chrome Disney 2025' => ['disney-chrome-2025.json', 487, 200],
+    'Chrome Disney Sapphire 2025' => ['disney-chrome-sapphire-2025.json', 306, 200],
+]);
+
+test('a set file imports every card once and with plausible print runs', function (string $file, int $cards, int $base) {
+    $data = json_decode(file_get_contents(database_path("data/topps/{$file}")), true, flags: JSON_THROW_ON_ERROR);
+    $preview = app(ImportToppsSet::class)->preview($data);
+    $subsets = collect($data['subsets']);
+
+    expect($preview['duplicates'])->toBe([])
+        ->and($subsets->sum(fn ($s) => count($s['cards'])))->toBe($cards)
+        ->and(count($subsets->firstWhere('key', 'base')['cards']))->toBe($base)
+        ->and($subsets->pluck('key')->duplicates()->all())->toBe([])
+        ->and($subsets->pluck('name')->duplicates()->all())->toBe([]);
+
+    foreach ($subsets as $subset) {
+        $runs = collect($subset['parallels'])->pluck('print_run', 'name');
+
+        foreach ($runs as $name => $run) {
+            // One of one, whatever the set calls it.
+            if (preg_match('/superfractor|foilfractor|padparadscha/i', $name)) {
+                expect($run)->toBe(1, "{$subset['name']} {$name}");
+            }
+
+            expect($run === null || ($run >= 1 && $run <= 399))->toBeTrue("{$subset['name']} {$name} /{$run}");
+        }
+
+        foreach ($subset['cards'] as $card) {
+            // A name with a stray column in it, or a trademark sign.
+            expect($card['name'])->toMatch('/^[^®™\x{0}]{2,110}$/u')->not->toMatch('/[a-z][A-Z][a-z]+ [A-Z].*[a-z]{2}[A-Z]/');
+        }
+    }
+})->with('topps sets');

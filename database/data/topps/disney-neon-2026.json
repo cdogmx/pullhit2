@@ -1,0 +1,4696 @@
+{
+  "brand": "Topps",
+  "source": "Topps published checklist and odds sheet (2026 Topps Disney Neon)",
+  "set": {
+    "name": "Disney Neon 2026",
+    "slug": "disney-neon-2026",
+    "language": "en"
+  },
+  "subsets": [
+    {
+      "key": "base",
+      "name": "Base",
+      "odds": {
+        "hobby": "1:1",
+        "value_box_se": "1:1",
+        "value_box_ea": "1:1",
+        "value_box_cee": "1:1",
+        "mega_box_se": "1:1",
+        "mega_box_ea": "1:1",
+        "mega_box_cee": "1:1"
+      },
+      "parallels": [
+        {
+          "name": "Rainbow Foilboard",
+          "odds": {
+            "hobby": "1:2",
+            "value_box_se": "1:3",
+            "value_box_ea": "1:3",
+            "value_box_cee": "1:3",
+            "mega_box_se": "1:2",
+            "mega_box_ea": "1:2",
+            "mega_box_cee": "1:2"
+          }
+        },
+        {
+          "name": "Snow Caps",
+          "odds": {
+            "mega_box_se": "1:3",
+            "mega_box_ea": "1:3",
+            "mega_box_cee": "1:3"
+          }
+        },
+        {
+          "name": "Diamante",
+          "odds": {
+            "value_box_se": "1:3",
+            "value_box_ea": "1:3",
+            "value_box_cee": "1:3"
+          }
+        },
+        {
+          "name": "Green",
+          "odds": {
+            "hobby": "1:44",
+            "value_box_se": "1:330",
+            "value_box_ea": "1:331",
+            "value_box_cee": "1:330",
+            "mega_box_se": "1:235",
+            "mega_box_ea": "1:235",
+            "mega_box_cee": "1:235"
+          },
+          "print_run": 199
+        },
+        {
+          "name": "Pink/Green/Blue",
+          "odds": {
+            "hobby": "1:58",
+            "value_box_se": "1:436",
+            "value_box_ea": "1:436",
+            "value_box_cee": "1:436",
+            "mega_box_se": "1:310",
+            "mega_box_ea": "1:310",
+            "mega_box_cee": "1:309"
+          },
+          "print_run": 150
+        },
+        {
+          "name": "Purple/Yellow/Blue",
+          "odds": {
+            "hobby": "1:87",
+            "value_box_se": "1:660",
+            "value_box_ea": "1:661",
+            "value_box_cee": "1:660",
+            "mega_box_se": "1:469",
+            "mega_box_ea": "1:469",
+            "mega_box_cee": "1:469"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:172",
+            "value_box_se": "1:1,306",
+            "value_box_ea": "1:1,303",
+            "value_box_cee": "1:1,303",
+            "mega_box_se": "1:927",
+            "mega_box_ea": "1:928",
+            "mega_box_cee": "1:927"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Diamante",
+          "odds": {
+            "hobby": "1:343",
+            "value_box_se": "1:2,611",
+            "value_box_ea": "1:2,605",
+            "value_box_cee": "1:2,605",
+            "mega_box_se": "1:1,857",
+            "mega_box_ea": "1:1,862",
+            "mega_box_cee": "1:1,862"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Pink Diamante",
+          "odds": {
+            "hobby": "1:572",
+            "value_box_se": "1:4,360",
+            "value_box_ea": "1:4,347",
+            "value_box_cee": "1:4,347",
+            "mega_box_se": "1:3,088",
+            "mega_box_ea": "1:3,109",
+            "mega_box_cee": "1:3,061"
+          },
+          "print_run": 15
+        },
+        {
+          "name": "Black Diamante",
+          "odds": {
+            "hobby": "1:858",
+            "value_box_se": "1:6,520",
+            "value_box_ea": "1:6,520",
+            "value_box_cee": "1:6,520",
+            "mega_box_se": "1:4,663",
+            "mega_box_ea": "1:4,555",
+            "mega_box_cee": "1:4,663"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Diamante",
+          "odds": {
+            "hobby": "1:1,715",
+            "value_box_se": "1:13,040",
+            "value_box_ea": "1:13,040",
+            "value_box_cee": "1:13,040",
+            "mega_box_se": "1:9,178",
+            "mega_box_ea": "1:9,326",
+            "mega_box_cee": "1:9,012"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {
+            "hobby": "1:8,547",
+            "value_box_se": "1:65,393",
+            "value_box_ea": "1:64,355",
+            "value_box_cee": "1:64,355",
+            "mega_box_se": "1:46,161",
+            "mega_box_ea": "1:46,160",
+            "mega_box_cee": "1:46,160"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "1",
+          "name": "Phineas",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "2",
+          "name": "Ferb",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "3",
+          "name": "Isabella",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "4",
+          "name": "Dr. Doofenshmirtz",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "5",
+          "name": "Perry the Platypus",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "6",
+          "name": "Candace",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "7",
+          "name": "Tigger",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "8",
+          "name": "Peter Pan",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "9",
+          "name": "Captain Hook",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "10",
+          "name": "Mr. Smee",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "11",
+          "name": "The Beast",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "12",
+          "name": "Gaston",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "13",
+          "name": "Lumière",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "14",
+          "name": "Stitch",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "15",
+          "name": "Lilo",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "16",
+          "name": "Jumba",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "17",
+          "name": "Pleakley",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "18",
+          "name": "Captain Gantu",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "19",
+          "name": "WALL-E",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "20",
+          "name": "Eve",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "21",
+          "name": "Moana",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "22",
+          "name": "Moni",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "23",
+          "name": "Loto",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "24",
+          "name": "Kele",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "25",
+          "name": "Matangi",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "26",
+          "name": "Maui",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "27",
+          "name": "The Kakamora",
+          "franchise": "Moana 2"
+        },
+        {
+          "number": "28",
+          "name": "Aladdin",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "29",
+          "name": "Genie",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "30",
+          "name": "Jafar",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "31",
+          "name": "Buzz Lightyear",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "32",
+          "name": "Woody",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "33",
+          "name": "Jessie",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "34",
+          "name": "Zurg",
+          "franchise": "Toy Story 2"
+        },
+        {
+          "number": "35",
+          "name": "Duke Caboom",
+          "franchise": "Toy Story 4"
+        },
+        {
+          "number": "36",
+          "name": "Ducky & Bunny",
+          "franchise": "Toy Story 4"
+        },
+        {
+          "number": "37",
+          "name": "Kuzco",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "38",
+          "name": "Yzma",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "39",
+          "name": "Kronk",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "40",
+          "name": "Mufasa",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "41",
+          "name": "Simba",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "42",
+          "name": "Nala",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "43",
+          "name": "Scar",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "44",
+          "name": "Joe Gardner",
+          "franchise": "Soul"
+        },
+        {
+          "number": "45",
+          "name": "22",
+          "franchise": "Soul"
+        },
+        {
+          "number": "46",
+          "name": "Moonwind",
+          "franchise": "Soul"
+        },
+        {
+          "number": "47",
+          "name": "Terry",
+          "franchise": "Soul"
+        },
+        {
+          "number": "48",
+          "name": "Dorothea Williams",
+          "franchise": "Soul"
+        },
+        {
+          "number": "49",
+          "name": "Dez",
+          "franchise": "Soul"
+        },
+        {
+          "number": "50",
+          "name": "Bruni",
+          "franchise": "Frozen 2"
+        },
+        {
+          "number": "51",
+          "name": "Mr. Incredible",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "52",
+          "name": "Mrs. Incredible",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "53",
+          "name": "Syndrome",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "54",
+          "name": "Dash Parr",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "55",
+          "name": "Violet Parr",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "56",
+          "name": "Frozone",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "57",
+          "name": "Mirage",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "58",
+          "name": "The Underminer",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "59",
+          "name": "Screenslaver",
+          "franchise": "Incredibles 2"
+        },
+        {
+          "number": "60",
+          "name": "Flynn Rider",
+          "franchise": "Tangled"
+        },
+        {
+          "number": "61",
+          "name": "Nick Wilde",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "62",
+          "name": "Judy Hopps",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "63",
+          "name": "Flash",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "64",
+          "name": "Gazelle",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "65",
+          "name": "Miguel",
+          "franchise": "Coco"
+        },
+        {
+          "number": "66",
+          "name": "Héctor",
+          "franchise": "Coco"
+        },
+        {
+          "number": "67",
+          "name": "Ernesto de la Cruz",
+          "franchise": "Coco"
+        },
+        {
+          "number": "68",
+          "name": "Chicharrón",
+          "franchise": "Coco"
+        },
+        {
+          "number": "69",
+          "name": "Pepita",
+          "franchise": "Coco"
+        },
+        {
+          "number": "70",
+          "name": "Alebrije Dante",
+          "franchise": "Coco"
+        },
+        {
+          "number": "71",
+          "name": "Remy",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "72",
+          "name": "Linguini",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "73",
+          "name": "Anton Ego",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "74",
+          "name": "Gusteau",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "75",
+          "name": "Mulan",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "76",
+          "name": "Mushu",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "77",
+          "name": "Li Shang",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "78",
+          "name": "Shan Yu",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "79",
+          "name": "Nemo",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "80",
+          "name": "Marlin",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "81",
+          "name": "Dory",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "82",
+          "name": "Crush & Squirt",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "83",
+          "name": "Bruce",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "84",
+          "name": "Gill",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "85",
+          "name": "Hank",
+          "franchise": "Finding Dory"
+        },
+        {
+          "number": "86",
+          "name": "Pinocchio",
+          "franchise": "Pinocchio"
+        },
+        {
+          "number": "87",
+          "name": "Jiminy Cricket",
+          "franchise": "Pinocchio"
+        },
+        {
+          "number": "88",
+          "name": "Cruz Ramirez",
+          "franchise": "Cars 3"
+        },
+        {
+          "number": "89",
+          "name": "Mater",
+          "franchise": "Cars"
+        },
+        {
+          "number": "90",
+          "name": "Chick Hicks",
+          "franchise": "Cars"
+        },
+        {
+          "number": "91",
+          "name": "Jackson Storm",
+          "franchise": "Cars 3"
+        },
+        {
+          "number": "92",
+          "name": "Ramone",
+          "franchise": "Cars"
+        },
+        {
+          "number": "93",
+          "name": "The King",
+          "franchise": "Cars"
+        },
+        {
+          "number": "94",
+          "name": "Francesco Bernoulli",
+          "franchise": "Cars 2"
+        },
+        {
+          "number": "95",
+          "name": "Lightning McQueen",
+          "franchise": "Cars"
+        },
+        {
+          "number": "96",
+          "name": "Wingo",
+          "franchise": "Cars"
+        },
+        {
+          "number": "97",
+          "name": "Snot Rod",
+          "franchise": "Cars"
+        },
+        {
+          "number": "98",
+          "name": "Boost",
+          "franchise": "Cars"
+        },
+        {
+          "number": "99",
+          "name": "DJ",
+          "franchise": "Cars"
+        },
+        {
+          "number": "100",
+          "name": "Maleficent",
+          "franchise": "Sleeping Beauty"
+        },
+        {
+          "number": "101",
+          "name": "Powerline",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "102",
+          "name": "Goofy",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "103",
+          "name": "Pete",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "104",
+          "name": "P.J.",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "105",
+          "name": "Max Goof",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "106",
+          "name": "Roxanne",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "107",
+          "name": "Ralph",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "108",
+          "name": "Felix",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "109",
+          "name": "Vanellope von Schweetz",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "110",
+          "name": "King Candy",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "111",
+          "name": "Sergeant Calhoun",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "112",
+          "name": "Sour Bill",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "113",
+          "name": "Shank",
+          "franchise": "Ralph Breaks the Internet"
+        },
+        {
+          "number": "114",
+          "name": "Yesss",
+          "franchise": "Ralph Breaks the Internet"
+        },
+        {
+          "number": "115",
+          "name": "Chicken Little",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "116",
+          "name": "Fish Out of Water",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "117",
+          "name": "Kirby",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "118",
+          "name": "Sulley",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "119",
+          "name": "Mike Wazowski",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "120",
+          "name": "Randall Boggs",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "121",
+          "name": "Art",
+          "franchise": "Monsters University"
+        },
+        {
+          "number": "122",
+          "name": "Squishy",
+          "franchise": "Monsters University"
+        },
+        {
+          "number": "123",
+          "name": "Darkwing Duck",
+          "franchise": "Darkwing Duck"
+        },
+        {
+          "number": "124",
+          "name": "Launchpad McQuack",
+          "franchise": "Darkwing Duck"
+        },
+        {
+          "number": "125",
+          "name": "Baymax",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "126",
+          "name": "Hiro Hamada",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "127",
+          "name": "Yokai",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "128",
+          "name": "Bolt",
+          "franchise": "Bolt"
+        },
+        {
+          "number": "129",
+          "name": "Carl Fredricksen",
+          "franchise": "Up"
+        },
+        {
+          "number": "130",
+          "name": "Russell",
+          "franchise": "Up"
+        },
+        {
+          "number": "131",
+          "name": "Hercules",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "132",
+          "name": "Hades",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "133",
+          "name": "Megara",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "134",
+          "name": "Goliath",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "135",
+          "name": "Demona",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "136",
+          "name": "Hudson",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "137",
+          "name": "Brooklyn",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "138",
+          "name": "Broadway",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "139",
+          "name": "Lexington",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "140",
+          "name": "Lewis",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "141",
+          "name": "Wilbur Robinson",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "142",
+          "name": "Bowler Hat Guy & DOR-15",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "143",
+          "name": "Carl the Robot",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "144",
+          "name": "Tiny",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "145",
+          "name": "Merlin",
+          "franchise": "The Sword in the Stone"
+        },
+        {
+          "number": "146",
+          "name": "Elio Solís",
+          "franchise": "Elio"
+        },
+        {
+          "number": "147",
+          "name": "Glordon",
+          "franchise": "Elio"
+        },
+        {
+          "number": "148",
+          "name": "Lord Grigon",
+          "franchise": "Elio"
+        },
+        {
+          "number": "149",
+          "name": "Jim Hawkins",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "150",
+          "name": "B.E.N.",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "151",
+          "name": "Scrooge McDuck",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "152",
+          "name": "Huey, Dewey, Louie",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "153",
+          "name": "Chernabog",
+          "franchise": "Fantasia"
+        },
+        {
+          "number": "154",
+          "name": "Ian Lightfoot",
+          "franchise": "Onward"
+        },
+        {
+          "number": "155",
+          "name": "Barley Lightfoot",
+          "franchise": "Onward"
+        },
+        {
+          "number": "156",
+          "name": "Mal",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "157",
+          "name": "Evie",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "158",
+          "name": "Jay",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "159",
+          "name": "Carlos",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "160",
+          "name": "Uma",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "161",
+          "name": "Red",
+          "franchise": "Descendants"
+        },
+        {
+          "number": "162",
+          "name": "Elliott",
+          "franchise": "Pete's Dragon"
+        },
+        {
+          "number": "163",
+          "name": "Joy",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "164",
+          "name": "Fear",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "165",
+          "name": "Anger",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "166",
+          "name": "Sadness",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "167",
+          "name": "Disgust",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "168",
+          "name": "Bing Bong",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "169",
+          "name": "Anxiety",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "170",
+          "name": "Embarrassment",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "171",
+          "name": "Ennui",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "172",
+          "name": "Bloofy & Pouchy",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "173",
+          "name": "Lance Slashblade",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "174",
+          "name": "Milo",
+          "franchise": "Atlantis: The Lost Empire"
+        },
+        {
+          "number": "175",
+          "name": "Kida",
+          "franchise": "Atlantis: The Lost Empire"
+        },
+        {
+          "number": "176",
+          "name": "Ursula",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "177",
+          "name": "King Triton",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "178",
+          "name": "Chef Louis",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "179",
+          "name": "Flotsam and Jetsam",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "180",
+          "name": "Sebastian",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "181",
+          "name": "Ember Lumen",
+          "franchise": "Elemental"
+        },
+        {
+          "number": "182",
+          "name": "Wade Ripple",
+          "franchise": "Elemental"
+        },
+        {
+          "number": "183",
+          "name": "Cruella de Vil",
+          "franchise": "One Hundred and One Dalmatians"
+        },
+        {
+          "number": "184",
+          "name": "Timothy Q. Mouse",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "185",
+          "name": "Dumbo",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "186",
+          "name": "Kermit",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "187",
+          "name": "Miss Piggy",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "188",
+          "name": "Pepé",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "189",
+          "name": "Rizzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "190",
+          "name": "Swedish Chef",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "191",
+          "name": "Gonzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "192",
+          "name": "Fozzie Bear",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "193",
+          "name": "Dr. Bunsen Honeydew & Beaker",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "194",
+          "name": "Animal",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "195",
+          "name": "Sam Eagle",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "196",
+          "name": "Donald Duck",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "197",
+          "name": "Daisy Duck",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "198",
+          "name": "Pluto",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "199",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "200",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey & Friends"
+        }
+      ]
+    },
+    {
+      "key": "family-first",
+      "name": "Family First",
+      "odds": {
+        "hobby": "1:2",
+        "value_box_se": "1:3",
+        "value_box_ea": "1:3",
+        "value_box_cee": "1:3",
+        "mega_box_se": "1:3",
+        "mega_box_ea": "1:3",
+        "mega_box_cee": "1:3"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:980",
+            "value_box_se": "1:7,445",
+            "value_box_ea": "1:7,445",
+            "value_box_cee": "1:7,445",
+            "mega_box_se": "1:5,287",
+            "mega_box_ea": "1:5,337",
+            "mega_box_cee": "1:5,233"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "odds": {
+            "hobby": "1:1,960",
+            "value_box_se": "1:14,889",
+            "value_box_ea": "1:14,889",
+            "value_box_cee": "1:14,889",
+            "mega_box_se": "1:10,612",
+            "mega_box_ea": "1:10,612",
+            "mega_box_cee": "1:10,612"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "odds": {
+            "hobby": "1:4,899",
+            "value_box_se": "1:37,859",
+            "value_box_ea": "1:36,945",
+            "value_box_cee": "1:39,760",
+            "mega_box_se": "1:26,378",
+            "mega_box_ea": "1:26,378",
+            "mega_box_cee": "1:26,378"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "odds": {
+            "hobby": "1:9,798",
+            "value_box_se": "1:73,889",
+            "value_box_ea": "1:73,889",
+            "value_box_cee": "1:73,889",
+            "mega_box_se": "1:54,306",
+            "mega_box_ea": "1:54,306",
+            "mega_box_cee": "1:54,306"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {
+            "hobby": "1:48,202",
+            "value_box_se": "1:399,000",
+            "value_box_ea": "1:399,000",
+            "value_box_cee": "1:399,000",
+            "mega_box_se": "1:230,801",
+            "mega_box_ea": "1:230,800",
+            "mega_box_cee": "1:230,801"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "FF-1",
+          "name": "Mirabel and Abuela Alma"
+        },
+        {
+          "number": "FF-2",
+          "name": "Miguel and Héctor"
+        },
+        {
+          "number": "FF-3",
+          "name": "Wendy and John & Michael"
+        },
+        {
+          "number": "FF-4",
+          "name": "Geppetto and Pinocchio"
+        },
+        {
+          "number": "FF-5",
+          "name": "Simba and Mufasa"
+        },
+        {
+          "number": "FF-6",
+          "name": "Mulan and Fa Zhou"
+        },
+        {
+          "number": "FF-7",
+          "name": "Bernard and Miss Bianca"
+        },
+        {
+          "number": "FF-8",
+          "name": "Mowgli and Baloo"
+        },
+        {
+          "number": "FF-9",
+          "name": "Hercules and Hera"
+        },
+        {
+          "number": "FF-10",
+          "name": "Lewis and Wilbur Robinson"
+        },
+        {
+          "number": "FF-11",
+          "name": "Tweedle Dee and Tweedle Dum"
+        },
+        {
+          "number": "FF-12",
+          "name": "Lady and Tramp"
+        },
+        {
+          "number": "FF-13",
+          "name": "Belle and Maurice"
+        },
+        {
+          "number": "FF-14",
+          "name": "Pongo and Perdita"
+        },
+        {
+          "number": "FF-15",
+          "name": "Ian Lightfoot and Barley Lightfoot"
+        },
+        {
+          "number": "FF-16",
+          "name": "Bambi and Mother"
+        },
+        {
+          "number": "FF-17",
+          "name": "Merida and Queen Elinor"
+        },
+        {
+          "number": "FF-18",
+          "name": "Chicken Little and Buck Cluck"
+        },
+        {
+          "number": "FF-19",
+          "name": "Ariel and King Triton"
+        },
+        {
+          "number": "FF-20",
+          "name": "Jaq and Gus"
+        },
+        {
+          "number": "FF-21",
+          "name": "Kanga and Roo"
+        },
+        {
+          "number": "FF-22",
+          "name": "Lilo and Nani"
+        },
+        {
+          "number": "FF-23",
+          "name": "Goofy and Max Goof"
+        },
+        {
+          "number": "FF-24",
+          "name": "Pacha and Chicha"
+        },
+        {
+          "number": "FF-25",
+          "name": "Dumbo and Mrs. Jumbo"
+        },
+        {
+          "number": "FF-26",
+          "name": "Elsa and Anna"
+        },
+        {
+          "number": "FF-27",
+          "name": "Remy and Emile"
+        },
+        {
+          "number": "FF-28",
+          "name": "Mei Lee and Ming Lee"
+        },
+        {
+          "number": "FF-29",
+          "name": "Anastasia and Drizella"
+        },
+        {
+          "number": "FF-30",
+          "name": "Phineas and Ferb"
+        },
+        {
+          "number": "FF-31",
+          "name": "Mrs. Potts and Chip"
+        },
+        {
+          "number": "FF-32",
+          "name": "Nemo and Marlin"
+        },
+        {
+          "number": "FF-33",
+          "name": "Violet Parr and Dash Parr"
+        },
+        {
+          "number": "FF-34",
+          "name": "Mal and Maleficent"
+        },
+        {
+          "number": "FF-35",
+          "name": "Perdita and Her Puppies"
+        }
+      ]
+    },
+    {
+      "key": "family-first-rivals",
+      "name": "Family First Rivals Variation",
+      "print_run": 99,
+      "odds": {
+        "hobby": "1:495",
+        "value_box_se": "1:3,776",
+        "value_box_ea": "1:3,758",
+        "value_box_cee": "1:3,787",
+        "mega_box_se": "1:2,676",
+        "mega_box_ea": "1:2,684",
+        "mega_box_cee": "1:2,660"
+      },
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:980",
+            "value_box_se": "1:7,445",
+            "value_box_ea": "1:7,445",
+            "value_box_cee": "1:7,445",
+            "mega_box_se": "1:5,287",
+            "mega_box_ea": "1:5,337",
+            "mega_box_cee": "1:5,233"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:1,960",
+            "value_box_se": "1:14,889",
+            "value_box_ea": "1:14,889",
+            "value_box_cee": "1:14,889",
+            "mega_box_se": "1:10,612",
+            "mega_box_ea": "1:10,612",
+            "mega_box_cee": "1:10,612"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:4,899",
+            "value_box_se": "1:37,859",
+            "value_box_ea": "1:36,945",
+            "value_box_cee": "1:39,760",
+            "mega_box_se": "1:26,378",
+            "mega_box_ea": "1:26,378",
+            "mega_box_cee": "1:26,378"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:9,798",
+            "value_box_se": "1:73,889",
+            "value_box_ea": "1:73,889",
+            "value_box_cee": "1:73,889",
+            "mega_box_se": "1:54,306",
+            "mega_box_ea": "1:54,306",
+            "mega_box_cee": "1:54,306"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:48,202",
+            "value_box_se": "1:399,000",
+            "value_box_ea": "1:399,000",
+            "value_box_cee": "1:399,000",
+            "mega_box_se": "1:230,801",
+            "mega_box_ea": "1:230,800",
+            "mega_box_cee": "1:230,801"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "FFR-1",
+          "name": "Snow White and Evil Queen"
+        },
+        {
+          "number": "FFR-2",
+          "name": "Sulley and Randall Boggs"
+        },
+        {
+          "number": "FFR-3",
+          "name": "Buzz Lightyear and Zurg"
+        },
+        {
+          "number": "FFR-4",
+          "name": "Robin Hood and Prince John"
+        },
+        {
+          "number": "FFR-5",
+          "name": "Tiana and Dr. Facilier"
+        },
+        {
+          "number": "FFR-6",
+          "name": "Stitch and Captain Gantu"
+        },
+        {
+          "number": "FFR-7",
+          "name": "Mr. Incredible and Syndrome"
+        },
+        {
+          "number": "FFR-8",
+          "name": "Peter Pan and Captain Hook"
+        },
+        {
+          "number": "FFR-9",
+          "name": "Mowgli and Shere Khan"
+        },
+        {
+          "number": "FFR-10",
+          "name": "Alice and Queen of Hearts"
+        },
+        {
+          "number": "FFR-11",
+          "name": "Hercules and Hades"
+        },
+        {
+          "number": "FFR-12",
+          "name": "Winnie the Pooh and Heffalumps"
+        },
+        {
+          "number": "FFR-13",
+          "name": "Belle and Gaston"
+        },
+        {
+          "number": "FFR-14",
+          "name": "Quasimodo and Judge Claude Frollo"
+        },
+        {
+          "number": "FFR-15",
+          "name": "Vanellope von Schweetz and King Candy"
+        },
+        {
+          "number": "FFR-16",
+          "name": "Aladdin and Jafar"
+        },
+        {
+          "number": "FFR-17",
+          "name": "Ariel and Ursula"
+        },
+        {
+          "number": "FFR-18",
+          "name": "Lewis Robinson and Bowler Hat Guy"
+        },
+        {
+          "number": "FFR-19",
+          "name": "Asha and King Magnifico"
+        },
+        {
+          "number": "FFR-20",
+          "name": "Mufasa and Scar"
+        },
+        {
+          "number": "FFR-21",
+          "name": "Flik and Hopper"
+        },
+        {
+          "number": "FFR-22",
+          "name": "Aurora and Maleficent"
+        },
+        {
+          "number": "FFR-23",
+          "name": "The Dalmatians and Cruella de Vil"
+        },
+        {
+          "number": "FFR-24",
+          "name": "Cinderella and Lady Tremaine"
+        },
+        {
+          "number": "FFR-25",
+          "name": "Linguini & Remy and Anton Ego"
+        },
+        {
+          "number": "FFR-26",
+          "name": "Rapunzel and Mother Gothel"
+        },
+        {
+          "number": "FFR-27",
+          "name": "Jaq & Gus and Lucifer"
+        },
+        {
+          "number": "FFR-28",
+          "name": "Anna and Prince Hans"
+        },
+        {
+          "number": "FFR-29",
+          "name": "Pocahontas and Governor Ratcliffe"
+        },
+        {
+          "number": "FFR-30",
+          "name": "Mulan and Shan Yu"
+        },
+        {
+          "number": "FFR-31",
+          "name": "Hiro Hamada and Yokai"
+        },
+        {
+          "number": "FFR-32",
+          "name": "Kuzco and Yzma"
+        },
+        {
+          "number": "FFR-33",
+          "name": "Mickey and Pete"
+        },
+        {
+          "number": "FFR-34",
+          "name": "Carl Fredricksen and Charles F. Muntz"
+        },
+        {
+          "number": "FFR-35",
+          "name": "Woody and Lotso"
+        }
+      ]
+    },
+    {
+      "key": "phineas-and-ferb",
+      "name": "Phineas and Ferb",
+      "odds": {
+        "hobby": "1:5",
+        "value_box_se": "1:5",
+        "value_box_ea": "1:5",
+        "value_box_cee": "1:5",
+        "mega_box_se": "1:5",
+        "mega_box_ea": "1:5",
+        "mega_box_cee": "1:5"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:1,715",
+            "value_box_se": "1:13,079",
+            "value_box_ea": "1:13,238",
+            "value_box_cee": "1:13,254",
+            "mega_box_se": "1:9,178",
+            "mega_box_ea": "1:9,110",
+            "mega_box_cee": "1:9,012"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "odds": {
+            "hobby": "1:3,434",
+            "value_box_se": "1:26,158",
+            "value_box_ea": "1:26,476",
+            "value_box_cee": "1:26,507",
+            "mega_box_se": "1:18,356",
+            "mega_box_ea": "1:20,040",
+            "mega_box_cee": "1:18,023"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "odds": {
+            "hobby": "1:8,547",
+            "value_box_se": "1:65,393",
+            "value_box_ea": "1:59,570",
+            "value_box_cee": "1:63,616",
+            "mega_box_se": "1:47,200",
+            "mega_box_ea": "1:61,547",
+            "mega_box_cee": "1:40,550"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "odds": {
+            "hobby": "1:17,215",
+            "value_box_se": "1:130,786",
+            "value_box_ea": "1:119,140",
+            "value_box_cee": "1:159,040",
+            "mega_box_se": "1:94,400",
+            "mega_box_ea": "1:131,886",
+            "mega_box_cee": "1:81,100"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {
+            "hobby": "1:86,075",
+            "value_box_se": "1:719,320",
+            "value_box_ea": "1:997,501",
+            "value_box_cee": "1:997,501",
+            "mega_box_se": "1:461,601",
+            "mega_box_ea": "1:461,600",
+            "mega_box_cee": "1:461,601"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "P&F-1",
+          "name": "Phineas",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-2",
+          "name": "Ferb",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-3",
+          "name": "Baljeet",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-4",
+          "name": "Buford",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-5",
+          "name": "Perry the Platypus",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-6",
+          "name": "Isabella",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-7",
+          "name": "Linda Flynn-Fletcher",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-8",
+          "name": "Lawrence Fletcher",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-9",
+          "name": "Jeremy Johnson",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-10",
+          "name": "Candace",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-11",
+          "name": "Stacy",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-12",
+          "name": "Balloony",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-13",
+          "name": "Charlene Doofenshmirtz",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-14",
+          "name": "Vanessa Doofenshmirtz",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-15",
+          "name": "Dr. Doofenshmirtz",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-16",
+          "name": "Major Monogram",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-17",
+          "name": "Carl the Intern",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-18",
+          "name": "Meap",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-19",
+          "name": "Peter the Panda",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "P&F-20",
+          "name": "Agent P",
+          "franchise": "Phineas and Ferb"
+        }
+      ]
+    },
+    {
+      "key": "manga-madness",
+      "name": "Manga Madness",
+      "odds": {
+        "hobby": "1:7",
+        "value_box_se": "1:9",
+        "value_box_ea": "1:9",
+        "value_box_cee": "1:9",
+        "mega_box_se": "1:7",
+        "mega_box_ea": "1:7",
+        "mega_box_cee": "1:7"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:2,856",
+            "value_box_se": "1:21,685",
+            "value_box_ea": "1:21,685",
+            "value_box_cee": "1:21,685",
+            "mega_box_se": "1:15,368",
+            "mega_box_ea": "1:14,315",
+            "mega_box_cee": "1:14,746"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "odds": {
+            "hobby": "1:5,739",
+            "value_box_se": "1:43,370",
+            "value_box_ea": "1:43,370",
+            "value_box_cee": "1:43,370",
+            "mega_box_se": "1:30,774",
+            "mega_box_ea": "1:30,774",
+            "mega_box_cee": "1:30,774"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "odds": {
+            "hobby": "1:14,346",
+            "value_box_se": "1:110,834",
+            "value_box_ea": "1:110,834",
+            "value_box_cee": "1:110,834",
+            "mega_box_se": "1:76,934",
+            "mega_box_ea": "1:76,934",
+            "mega_box_cee": "1:76,934"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "odds": {
+            "hobby": "1:28,692",
+            "value_box_se": "1:221,667",
+            "value_box_ea": "1:221,667",
+            "value_box_cee": "1:221,667",
+            "mega_box_se": "1:153,867",
+            "mega_box_ea": "1:153,867",
+            "mega_box_cee": "1:153,867"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {
+            "hobby": "1:133,894",
+            "value_box_se": "1:997,501",
+            "value_box_ea": "1:997,501",
+            "value_box_cee": "1:997,501",
+            "mega_box_se": "1:923,201",
+            "mega_box_ea": "1:923,200",
+            "mega_box_cee": "1:923,201"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MM-1",
+          "name": "Woody"
+        },
+        {
+          "number": "MM-2",
+          "name": "Jessie"
+        },
+        {
+          "number": "MM-3",
+          "name": "Bo Peep"
+        },
+        {
+          "number": "MM-4",
+          "name": "Rex"
+        },
+        {
+          "number": "MM-5",
+          "name": "Buzz Lightyear"
+        },
+        {
+          "number": "MM-6",
+          "name": "Snot Rod"
+        },
+        {
+          "number": "MM-7",
+          "name": "Boost"
+        },
+        {
+          "number": "MM-8",
+          "name": "DJ"
+        },
+        {
+          "number": "MM-9",
+          "name": "Wingo"
+        },
+        {
+          "number": "MM-10",
+          "name": "Lightning Mcqueen"
+        },
+        {
+          "number": "MM-11",
+          "name": "Aladdin"
+        },
+        {
+          "number": "MM-12",
+          "name": "Prince Charming"
+        },
+        {
+          "number": "MM-13",
+          "name": "Rapunzel"
+        },
+        {
+          "number": "MM-14",
+          "name": "Snow White"
+        },
+        {
+          "number": "MM-15",
+          "name": "Evil Queen"
+        }
+      ]
+    },
+    {
+      "key": "a-goofy-movie",
+      "name": "A Goofy Movie 30th Anniversary",
+      "odds": {
+        "hobby": "1:7",
+        "value_box_se": "1:9",
+        "value_box_ea": "1:9",
+        "value_box_cee": "1:9",
+        "mega_box_se": "1:7",
+        "mega_box_ea": "1:7",
+        "mega_box_cee": "1:7"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:2,856",
+            "value_box_se": "1:21,685",
+            "value_box_ea": "1:21,685",
+            "value_box_cee": "1:21,685",
+            "mega_box_se": "1:15,368",
+            "mega_box_ea": "1:14,315",
+            "mega_box_cee": "1:14,746"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange",
+          "odds": {
+            "hobby": "1:5,739",
+            "value_box_se": "1:43,370",
+            "value_box_ea": "1:43,370",
+            "value_box_cee": "1:43,370",
+            "mega_box_se": "1:30,774",
+            "mega_box_ea": "1:30,774",
+            "mega_box_cee": "1:30,774"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black",
+          "odds": {
+            "hobby": "1:14,346",
+            "value_box_se": "1:110,834",
+            "value_box_ea": "1:110,834",
+            "value_box_cee": "1:110,834",
+            "mega_box_se": "1:76,934",
+            "mega_box_ea": "1:76,934",
+            "mega_box_cee": "1:76,934"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red",
+          "odds": {
+            "hobby": "1:28,692",
+            "value_box_se": "1:221,667",
+            "value_box_ea": "1:221,667",
+            "value_box_cee": "1:221,667",
+            "mega_box_se": "1:153,867",
+            "mega_box_ea": "1:153,867",
+            "mega_box_cee": "1:153,867"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {
+            "hobby": "1:133,894",
+            "value_box_se": "1:997,501",
+            "value_box_ea": "1:997,501",
+            "value_box_cee": "1:997,501",
+            "mega_box_se": "1:923,201",
+            "mega_box_ea": "1:923,200",
+            "mega_box_cee": "1:923,201"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "AGM-1",
+          "name": "Goofy",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-2",
+          "name": "Pete",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-3",
+          "name": "P.J.",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-4",
+          "name": "Roxanne",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-5",
+          "name": "Max Goof",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-6",
+          "name": "Bobby Zimuruski",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-7",
+          "name": "Bigfoot",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-8",
+          "name": "Powerline",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-9",
+          "name": "Goofy",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-10",
+          "name": "Max Goof",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-11",
+          "name": "Goofy",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "AGM-12",
+          "name": "Powerline",
+          "franchise": "A Goofy Movie"
+        }
+      ]
+    },
+    {
+      "key": "epic-mickey",
+      "name": "Epic Mickey",
+      "odds": {
+        "hobby": "1:7",
+        "value_box_se": "1:12",
+        "value_box_ea": "1:12",
+        "value_box_cee": "1:12",
+        "mega_box_se": "1:8",
+        "mega_box_ea": "1:8",
+        "mega_box_cee": "1:8"
+      },
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:1,481",
+            "value_box_se": "1:11,510",
+            "value_box_ea": "1:11,347",
+            "value_box_cee": "1:11,360",
+            "mega_box_se": "1:8,260",
+            "mega_box_ea": "1:8,350",
+            "mega_box_cee": "1:8,110"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:2,961",
+            "value_box_se": "1:23,204",
+            "value_box_ea": "1:23,828",
+            "value_box_cee": "1:22,720",
+            "mega_box_se": "1:16,520",
+            "mega_box_ea": "1:16,700",
+            "mega_box_cee": "1:16,220"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:7,393",
+            "value_box_se": "1:57,546",
+            "value_box_ea": "1:59,570",
+            "value_box_cee": "1:52,501",
+            "mega_box_se": "1:41,300",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:40,550"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:14,878",
+            "value_box_se": "1:119,887",
+            "value_box_ea": "1:105,000",
+            "value_box_cee": "1:105,001",
+            "mega_box_se": "1:82,600",
+            "mega_box_ea": "1:76,934",
+            "mega_box_cee": "1:76,934"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:70,885",
+            "value_box_se": "1:498,751",
+            "value_box_ea": "1:498,751",
+            "value_box_cee": "1:498,751",
+            "mega_box_se": "1:330,400",
+            "mega_box_ea": "1:461,600",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "EM-1",
+          "name": "Mickey Mouse",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-2",
+          "name": "Horace Horsecollar",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-3",
+          "name": "Clarabelle Cow",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-4",
+          "name": "Abner",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-5",
+          "name": "Oswald the Lucky Rabbit",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-6",
+          "name": "Ortensia",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-7",
+          "name": "Witch Tanker Beetleworx",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-8",
+          "name": "Tomorrow City Tanker Beetleworx",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-9",
+          "name": "Captain Basher Beetleworx",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-10",
+          "name": "Steamboat Willie",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-11",
+          "name": "Pirate Moody",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-12",
+          "name": "Brave Little Tailor",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-13",
+          "name": "Small Pete",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-14",
+          "name": "Gus the Gremlin",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-15",
+          "name": "Animatronic Donald",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-16",
+          "name": "Animatronic Daisy",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-17",
+          "name": "Spladoosh Blotling",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-18",
+          "name": "Spatter Blotling",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-19",
+          "name": "Seer Blotling",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-20",
+          "name": "Mickey Mouse",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-21",
+          "name": "Tanker Beetleworx",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-22",
+          "name": "Basher Beetleworx",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-23",
+          "name": "Clock Tower",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-24",
+          "name": "Clock Tower",
+          "franchise": "Epic Mickey"
+        },
+        {
+          "number": "EM-25",
+          "name": "Shadow Blot",
+          "franchise": "Epic Mickey"
+        }
+      ]
+    },
+    {
+      "key": "the-muppets-puzzle",
+      "name": "The Muppets Puzzle",
+      "odds": {
+        "mega_box_se": "1:3",
+        "mega_box_ea": "1:3",
+        "mega_box_cee": "1:3"
+      },
+      "parallels": [],
+      "cards": [
+        {
+          "number": "MP-1",
+          "name": "Animal",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-2",
+          "name": "Beaker",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-3",
+          "name": "Camilla the Chicken",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-4",
+          "name": "Dr. Bunsen Honeydew",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-5",
+          "name": "Dr. Teeth",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-6",
+          "name": "Floyd Pepper",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-7",
+          "name": "Fozzie Bear",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-8",
+          "name": "Gonzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-9",
+          "name": "Janice",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-10",
+          "name": "Kermit",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-11",
+          "name": "Miss Piggy",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-12",
+          "name": "Pepé",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-13",
+          "name": "Rizzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-14",
+          "name": "Rowlf the Dog",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-15",
+          "name": "Sam Eagle",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-16",
+          "name": "Scooter",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-17",
+          "name": "Statler",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-18",
+          "name": "The Swedish Chef",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-19",
+          "name": "Waldorf",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-20",
+          "name": "Walter",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "MP-21",
+          "name": "Zoot",
+          "franchise": "The Muppets"
+        }
+      ]
+    },
+    {
+      "key": "neon-petg-lights",
+      "name": "Neon PETG Lights",
+      "odds": {
+        "hobby": "1:20",
+        "value_box_se": "1:140",
+        "value_box_ea": "1:140",
+        "value_box_cee": "1:140",
+        "mega_box_se": "1:10",
+        "mega_box_ea": "1:10",
+        "mega_box_cee": "1:10"
+      },
+      "parallels": [],
+      "cards": [
+        {
+          "number": "NPL-1",
+          "name": "Alice"
+        },
+        {
+          "number": "NPL-2",
+          "name": "Angel"
+        },
+        {
+          "number": "NPL-3",
+          "name": "Ariel"
+        },
+        {
+          "number": "NPL-4",
+          "name": "Belle"
+        },
+        {
+          "number": "NPL-5",
+          "name": "Buzz Lightyear"
+        },
+        {
+          "number": "NPL-6",
+          "name": "Daisy Duck"
+        },
+        {
+          "number": "NPL-7",
+          "name": "Donald Duck"
+        },
+        {
+          "number": "NPL-8",
+          "name": "Elsa"
+        },
+        {
+          "number": "NPL-9",
+          "name": "Genie"
+        },
+        {
+          "number": "NPL-10",
+          "name": "Goofy"
+        },
+        {
+          "number": "NPL-11",
+          "name": "Hercules"
+        },
+        {
+          "number": "NPL-12",
+          "name": "Joy"
+        },
+        {
+          "number": "NPL-13",
+          "name": "Lightning McQueen"
+        },
+        {
+          "number": "NPL-14",
+          "name": "Mickey Mouse"
+        },
+        {
+          "number": "NPL-15",
+          "name": "Minnie Mouse"
+        },
+        {
+          "number": "NPL-16",
+          "name": "Mirabel"
+        },
+        {
+          "number": "NPL-17",
+          "name": "Moana"
+        },
+        {
+          "number": "NPL-18",
+          "name": "Peter Pan"
+        },
+        {
+          "number": "NPL-19",
+          "name": "Pinocchio"
+        },
+        {
+          "number": "NPL-20",
+          "name": "Pluto"
+        },
+        {
+          "number": "NPL-21",
+          "name": "Simba"
+        },
+        {
+          "number": "NPL-22",
+          "name": "Stitch"
+        },
+        {
+          "number": "NPL-23",
+          "name": "Sulley"
+        },
+        {
+          "number": "NPL-24",
+          "name": "Tinker Bell"
+        },
+        {
+          "number": "NPL-25",
+          "name": "Wreck-It Ralph"
+        }
+      ]
+    },
+    {
+      "key": "mickey-shorts",
+      "name": "Mickey Shorts Short Prints",
+      "base_finish": "Wave",
+      "odds": {
+        "hobby": "1:240",
+        "value_box_se": "1:1,401",
+        "value_box_ea": "1:1,400",
+        "value_box_cee": "1:1,400",
+        "mega_box_se": "1:200",
+        "mega_box_ea": "1:200",
+        "mega_box_cee": "1:200"
+      },
+      "parallels": [
+        {
+          "name": "Gold Wave",
+          "odds": {
+            "hobby": "1:1,481",
+            "value_box_se": "1:11,510",
+            "value_box_ea": "1:11,347",
+            "value_box_cee": "1:11,360",
+            "mega_box_se": "1:8,260",
+            "mega_box_ea": "1:8,350",
+            "mega_box_cee": "1:8,110"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Wave",
+          "odds": {
+            "hobby": "1:2,961",
+            "value_box_se": "1:23,204",
+            "value_box_ea": "1:23,828",
+            "value_box_cee": "1:22,720",
+            "mega_box_se": "1:16,520",
+            "mega_box_ea": "1:16,700",
+            "mega_box_cee": "1:16,220"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Wave",
+          "odds": {
+            "hobby": "1:7,393",
+            "value_box_se": "1:57,546",
+            "value_box_ea": "1:59,570",
+            "value_box_cee": "1:53,014",
+            "mega_box_se": "1:41,300",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:40,550"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Wave",
+          "odds": {
+            "hobby": "1:14,878",
+            "value_box_se": "1:119,887",
+            "value_box_ea": "1:119,140",
+            "value_box_cee": "1:106,027",
+            "mega_box_se": "1:82,600",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:81,100"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MSSP-1",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-2",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-3",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-4",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-5",
+          "name": "Mickey & Minnie Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-6",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-7",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-8",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-9",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-10",
+          "name": "Donald Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-11",
+          "name": "Donald Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-12",
+          "name": "Donald Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-13",
+          "name": "Donald Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-14",
+          "name": "Daisy Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-15",
+          "name": "Daisy Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-16",
+          "name": "Daisy Duck",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-17",
+          "name": "Goofy",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-18",
+          "name": "Goofy",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-19",
+          "name": "Goofy",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-20",
+          "name": "Goofy",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-21",
+          "name": "Pluto",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-22",
+          "name": "Pluto",
+          "franchise": "Mickey Shorts"
+        },
+        {
+          "number": "MSSP-23",
+          "name": "Pluto",
+          "franchise": "Mickey Shorts"
+        }
+      ]
+    },
+    {
+      "key": "magic-carpet-ride",
+      "name": "Magic Carpet Ride",
+      "odds": {
+        "hobby": "1:1,200",
+        "value_box_se": "1:8,400",
+        "value_box_ea": "1:8,400",
+        "value_box_cee": "1:8,400",
+        "mega_box_se": "1:2,000",
+        "mega_box_ea": "1:2,000",
+        "mega_box_cee": "1:2,000"
+      },
+      "parallels": [],
+      "cards": [
+        {
+          "number": "MCR-1",
+          "name": "Magic Carpet",
+          "franchise": "Aladdin"
+        }
+      ]
+    },
+    {
+      "key": "neon-villains",
+      "name": "Neon Villains",
+      "base_finish": "Lava",
+      "print_run": 99,
+      "odds": {
+        "hobby": "1:2,470",
+        "value_box_se": "1:18,821",
+        "value_box_ea": "1:18,821",
+        "value_box_cee": "1:18,821",
+        "mega_box_se": "1:13,380",
+        "mega_box_ea": "1:13,380",
+        "mega_box_cee": "1:13,380"
+      },
+      "parallels": [
+        {
+          "name": "Gold Lava",
+          "odds": {
+            "hobby": "1:4,899",
+            "value_box_se": "1:37,859",
+            "value_box_ea": "1:39,714",
+            "value_box_cee": "1:39,760",
+            "mega_box_se": "1:26,378",
+            "mega_box_ea": "1:26,378",
+            "mega_box_cee": "1:26,378"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Lava",
+          "odds": {
+            "hobby": "1:9,798",
+            "value_box_se": "1:73,889",
+            "value_box_ea": "1:73,889",
+            "value_box_cee": "1:73,889",
+            "mega_box_se": "1:54,306",
+            "mega_box_ea": "1:54,306",
+            "mega_box_cee": "1:54,306"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Lava",
+          "odds": {
+            "hobby": "1:24,593",
+            "value_box_se": "1:181,364",
+            "value_box_ea": "1:181,364",
+            "value_box_cee": "1:181,364",
+            "mega_box_se": "1:131,886",
+            "mega_box_ea": "1:131,886",
+            "mega_box_cee": "1:131,886"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Lava",
+          "odds": {
+            "hobby": "1:48,202",
+            "value_box_se": "1:399,000",
+            "value_box_ea": "1:399,000",
+            "value_box_cee": "1:399,000",
+            "mega_box_se": "1:230,801",
+            "mega_box_ea": "1:230,800",
+            "mega_box_cee": "1:230,801"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:241,008",
+            "value_box_se": "1:1,995,001",
+            "value_box_ea": "1:1,995,001",
+            "value_box_cee": "1:1,995,001",
+            "mega_box_se": "1:923,201",
+            "mega_box_ea": "1:923,200",
+            "mega_box_cee": "1:923,201"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "NV-1",
+          "name": "Ursula"
+        },
+        {
+          "number": "NV-2",
+          "name": "Hades"
+        },
+        {
+          "number": "NV-3",
+          "name": "Dr. Facilier"
+        },
+        {
+          "number": "NV-4",
+          "name": "Chernabog"
+        },
+        {
+          "number": "NV-5",
+          "name": "Evil Queen"
+        },
+        {
+          "number": "NV-6",
+          "name": "Scar"
+        },
+        {
+          "number": "NV-7",
+          "name": "Maleficent"
+        }
+      ]
+    },
+    {
+      "key": "chrome-neon-etch",
+      "name": "Chrome Neon Etch",
+      "odds": {
+        "hobby": "1:7"
+      },
+      "parallels": [
+        {
+          "name": "Refractor",
+          "odds": {
+            "hobby": "1:86",
+            "value_box_se": "1:657",
+            "value_box_ea": "1:657",
+            "value_box_cee": "1:656",
+            "mega_box_se": "1:467",
+            "mega_box_ea": "1:467",
+            "mega_box_cee": "1:467"
+          },
+          "print_run": 199
+        },
+        {
+          "name": "Green Lazer",
+          "odds": {
+            "hobby": "1:172",
+            "value_box_se": "1:1,320",
+            "value_box_ea": "1:1,316",
+            "value_box_cee": "1:1,320",
+            "mega_box_se": "1:936",
+            "mega_box_ea": "1:941",
+            "mega_box_cee": "1:941"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Gold Shimmer",
+          "odds": {
+            "hobby": "1:253"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Wave",
+          "odds": {
+            "hobby": "1:682",
+            "value_box_se": "1:5,232",
+            "value_box_ea": "1:5,209",
+            "value_box_cee": "1:5,209",
+            "mega_box_se": "1:3,723",
+            "mega_box_ea": "1:3,723",
+            "mega_box_cee": "1:3,723"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Speckle",
+          "odds": {
+            "hobby": "1:1,262"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Lava",
+          "odds": {
+            "hobby": "1:2,527"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:17,215",
+            "value_box_se": "1:133,000",
+            "value_box_ea": "1:133,000",
+            "value_box_cee": "1:133,000",
+            "mega_box_se": "1:92,321",
+            "mega_box_ea": "1:92,320",
+            "mega_box_cee": "1:92,320"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "CNE-1",
+          "name": "Phineas",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "CNE-2",
+          "name": "Ferb",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "CNE-4",
+          "name": "Dr. Doofenshmirtz",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "CNE-5",
+          "name": "Perry the Platypus",
+          "franchise": "Phineas and Ferb"
+        },
+        {
+          "number": "CNE-7",
+          "name": "Tigger",
+          "franchise": "Winnie the Pooh"
+        },
+        {
+          "number": "CNE-8",
+          "name": "Peter Pan",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "CNE-9",
+          "name": "Captain Hook",
+          "franchise": "Peter Pan"
+        },
+        {
+          "number": "CNE-11",
+          "name": "The Beast",
+          "franchise": "Beauty and the Beast"
+        },
+        {
+          "number": "CNE-14",
+          "name": "Stitch",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "CNE-15",
+          "name": "Lilo",
+          "franchise": "Lilo & Stitch"
+        },
+        {
+          "number": "CNE-19",
+          "name": "WALL-E",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "CNE-20",
+          "name": "Eve",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "CNE-28",
+          "name": "Aladdin",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "CNE-29",
+          "name": "Genie",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "CNE-30",
+          "name": "Jafar",
+          "franchise": "Aladdin"
+        },
+        {
+          "number": "CNE-31",
+          "name": "Buzz Lightyear",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "CNE-32",
+          "name": "Woody",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "CNE-33",
+          "name": "Jessie",
+          "franchise": "Toy Story"
+        },
+        {
+          "number": "CNE-34",
+          "name": "Zurg",
+          "franchise": "Toy Story 2"
+        },
+        {
+          "number": "CNE-37",
+          "name": "Kuzco",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "CNE-38",
+          "name": "Yzma",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "CNE-39",
+          "name": "Kronk",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "CNE-40",
+          "name": "Mufasa",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "CNE-41",
+          "name": "Simba",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "CNE-42",
+          "name": "Nala",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "CNE-43",
+          "name": "Scar",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "CNE-51",
+          "name": "Mr. Incredible",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "CNE-52",
+          "name": "Mrs. Incredible",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "CNE-53",
+          "name": "Syndrome",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "CNE-56",
+          "name": "Frozone",
+          "franchise": "The Incredibles"
+        },
+        {
+          "number": "CNE-60",
+          "name": "Flynn Rider",
+          "franchise": "Tangled"
+        },
+        {
+          "number": "CNE-61",
+          "name": "Nick Wilde",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "CNE-62",
+          "name": "Judy Hopps",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "CNE-65",
+          "name": "Miguel",
+          "franchise": "Coco"
+        },
+        {
+          "number": "CNE-66",
+          "name": "Héctor",
+          "franchise": "Coco"
+        },
+        {
+          "number": "CNE-67",
+          "name": "Ernesto de la Cruz",
+          "franchise": "Coco"
+        },
+        {
+          "number": "CNE-69",
+          "name": "Pepita",
+          "franchise": "Coco"
+        },
+        {
+          "number": "CNE-70",
+          "name": "Alebrije Dante",
+          "franchise": "Coco"
+        },
+        {
+          "number": "CNE-71",
+          "name": "Remy",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "CNE-72",
+          "name": "Linguini",
+          "franchise": "Ratatouille"
+        },
+        {
+          "number": "CNE-75",
+          "name": "Mulan",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "CNE-76",
+          "name": "Mushu",
+          "franchise": "Mulan"
+        },
+        {
+          "number": "CNE-79",
+          "name": "Nemo",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "CNE-80",
+          "name": "Marlin",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "CNE-81",
+          "name": "Dory",
+          "franchise": "Finding Nemo"
+        },
+        {
+          "number": "CNE-86",
+          "name": "Pinocchio",
+          "franchise": "Pinocchio"
+        },
+        {
+          "number": "CNE-87",
+          "name": "Jiminy Cricket",
+          "franchise": "Pinocchio"
+        },
+        {
+          "number": "CNE-89",
+          "name": "Mater",
+          "franchise": "Cars"
+        },
+        {
+          "number": "CNE-95",
+          "name": "Lightning McQueen",
+          "franchise": "Cars"
+        },
+        {
+          "number": "CNE-100",
+          "name": "Maleficent",
+          "franchise": "Sleeping Beauty"
+        },
+        {
+          "number": "CNE-101",
+          "name": "Powerline",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "CNE-102",
+          "name": "Goofy",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "CNE-105",
+          "name": "Max Goof",
+          "franchise": "A Goofy Movie"
+        },
+        {
+          "number": "CNE-107",
+          "name": "Ralph",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "CNE-108",
+          "name": "Felix",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "CNE-109",
+          "name": "Vanellope von Schweetz",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "CNE-115",
+          "name": "Chicken Little",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "CNE-117",
+          "name": "Kirby",
+          "franchise": "Chicken Little"
+        },
+        {
+          "number": "CNE-118",
+          "name": "Sulley",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "CNE-119",
+          "name": "Mike Wazowski",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "CNE-120",
+          "name": "Randall Boggs",
+          "franchise": "Monsters, Inc."
+        },
+        {
+          "number": "CNE-123",
+          "name": "Darkwing Duck",
+          "franchise": "Darkwing Duck"
+        },
+        {
+          "number": "CNE-125",
+          "name": "Baymax",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "CNE-126",
+          "name": "Hiro Hamada",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "CNE-128",
+          "name": "Bolt",
+          "franchise": "Bolt"
+        },
+        {
+          "number": "CNE-130",
+          "name": "Russell",
+          "franchise": "Up"
+        },
+        {
+          "number": "CNE-131",
+          "name": "Hercules",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "CNE-132",
+          "name": "Hades",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "CNE-133",
+          "name": "Megara",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "CNE-134",
+          "name": "Goliath",
+          "franchise": "Gargoyles"
+        },
+        {
+          "number": "CNE-140",
+          "name": "Lewis",
+          "franchise": "Meet the Robinsons"
+        },
+        {
+          "number": "CNE-145",
+          "name": "Merlin",
+          "franchise": "The Sword in the Stone"
+        },
+        {
+          "number": "CNE-146",
+          "name": "Elio Solís",
+          "franchise": "Elio"
+        },
+        {
+          "number": "CNE-147",
+          "name": "Glordon",
+          "franchise": "Elio"
+        },
+        {
+          "number": "CNE-150",
+          "name": "B.E.N.",
+          "franchise": "Treasure Planet"
+        },
+        {
+          "number": "CNE-151",
+          "name": "Scrooge McDuck",
+          "franchise": "Ducktales"
+        },
+        {
+          "number": "CNE-153",
+          "name": "Chernabog",
+          "franchise": "Fantasia"
+        },
+        {
+          "number": "CNE-162",
+          "name": "Elliott",
+          "franchise": "Pete's Dragon"
+        },
+        {
+          "number": "CNE-163",
+          "name": "Joy",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-164",
+          "name": "Fear",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-165",
+          "name": "Anger",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-166",
+          "name": "Sadness",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-167",
+          "name": "Disgust",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-168",
+          "name": "Bing Bong",
+          "franchise": "Inside Out"
+        },
+        {
+          "number": "CNE-169",
+          "name": "Anxiety",
+          "franchise": "Inside Out 2"
+        },
+        {
+          "number": "CNE-174",
+          "name": "Milo",
+          "franchise": "Atlantis: The Lost Empire"
+        },
+        {
+          "number": "CNE-175",
+          "name": "Kida",
+          "franchise": "Atlantis: The Lost Empire"
+        },
+        {
+          "number": "CNE-176",
+          "name": "Ursula",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "CNE-180",
+          "name": "Sebastian",
+          "franchise": "The Little Mermaid"
+        },
+        {
+          "number": "CNE-181",
+          "name": "Ember Lumen",
+          "franchise": "Elemental"
+        },
+        {
+          "number": "CNE-185",
+          "name": "Dumbo",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "CNE-186",
+          "name": "Kermit",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "CNE-187",
+          "name": "Miss Piggy",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "CNE-191",
+          "name": "Gonzo",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "CNE-194",
+          "name": "Animal",
+          "franchise": "The Muppets"
+        },
+        {
+          "number": "CNE-196",
+          "name": "Donald Duck",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "CNE-197",
+          "name": "Daisy Duck",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "CNE-198",
+          "name": "Pluto",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "CNE-199",
+          "name": "Minnie Mouse",
+          "franchise": "Mickey & Friends"
+        },
+        {
+          "number": "CNE-200",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey & Friends"
+        }
+      ]
+    },
+    {
+      "key": "mickey-mouse-comic-cuts",
+      "name": "Mickey Mouse Comic Cuts",
+      "memorabilia": true,
+      "odds": {
+        "hobby": "1:7,552"
+      },
+      "parallels": [],
+      "cards": [
+        {
+          "number": "MM-CC",
+          "name": "Mickey Mouse",
+          "franchise": "Mickey & Friends"
+        }
+      ]
+    },
+    {
+      "key": "scrooges-money-bin",
+      "name": "Scrooge's Money Bin",
+      "memorabilia": true,
+      "odds": {
+        "hobby": "1:302",
+        "mega_box_se": "1:370",
+        "mega_box_ea": "1:370",
+        "mega_box_cee": "1:370"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:63,424",
+            "mega_box_se": "1:31,835",
+            "mega_box_ea": "1:31,835",
+            "mega_box_cee": "1:31,835"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Rose Gold",
+          "odds": {
+            "hobby": "1:133,894",
+            "mega_box_se": "1:61,547",
+            "mega_box_ea": "1:61,547",
+            "mega_box_cee": "1:61,547"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Foilfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "SMB-1",
+          "name": "Scrooge McDuck",
+          "franchise": "Ducktales"
+        }
+      ]
+    },
+    {
+      "key": "scrooges-money-bin-cut-signature",
+      "name": "Scrooge's Money Bin Cut Signature",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Foilfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "SMBA-AY",
+          "name": "Alan Young",
+          "franchise": "Ducktales",
+          "character": "Scrooge McDuck"
+        }
+      ]
+    },
+    {
+      "key": "neon-autographs-petg",
+      "name": "Topps Neon Autographs PETG",
+      "autograph": true,
+      "odds": {
+        "hobby": "1:1,092",
+        "value_box_se": "1:3,718",
+        "value_box_ea": "1:3,724",
+        "value_box_cee": "1:3,743",
+        "mega_box_se": "1:3,713",
+        "mega_box_ea": "1:3,712",
+        "mega_box_cee": "1:3,773"
+      },
+      "parallels": [
+        {
+          "name": "Gold",
+          "odds": {
+            "hobby": "1:1,440",
+            "value_box_se": "1:4,894",
+            "value_box_ea": "1:4,965",
+            "value_box_cee": "1:4,894",
+            "mega_box_se": "1:4,895",
+            "mega_box_ea": "1:5,010",
+            "mega_box_cee": "1:4,916"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Red",
+          "odds": {
+            "hobby": "1:14,346",
+            "value_box_se": "1:49,609",
+            "value_box_ea": "1:59,570",
+            "value_box_cee": "1:53,014",
+            "mega_box_se": "1:50,831",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:54,067"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Pink",
+          "odds": {
+            "hobby": "1:70,885",
+            "value_box_se": "1:287,728",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:318,080",
+            "mega_box_se": "1:330,400",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "TNA-AB",
+          "name": "Albert Brooks",
+          "franchise": "Finding Nemo",
+          "character": "Marlin"
+        },
+        {
+          "number": "TNA-AG",
+          "name": "Alexander Gould",
+          "franchise": "Finding Nemo",
+          "character": "Nemo"
+        },
+        {
+          "number": "TNA-ANR",
+          "name": "Anika Noni Rose",
+          "franchise": "The Princess and the Frog",
+          "character": "Tiana"
+        },
+        {
+          "number": "TNA-AC",
+          "name": "Auli'i Cravalho",
+          "franchise": "Moana",
+          "character": "Moana"
+        },
+        {
+          "number": "TNA-BB",
+          "name": "Benjamin Bratt",
+          "franchise": "Coco",
+          "character": "Ernesto de la Cruz"
+        },
+        {
+          "number": "TNA-BC",
+          "name": "Billy Crystal",
+          "franchise": "Monsters Inc.",
+          "character": "Mike Wazowski"
+        },
+        {
+          "number": "TNA-CE",
+          "name": "Chris Evans",
+          "franchise": "Lightyear",
+          "character": "Buzz Lightyear"
+        },
+        {
+          "number": "TNA-CPI",
+          "name": "Chris Pine",
+          "franchise": "Wish",
+          "character": "King Magnifico"
+        },
+        {
+          "number": "TNA-CDB",
+          "name": "Christopher Daniel Barnes",
+          "franchise": "The Little Mermaid",
+          "character": "Prince Eric"
+        },
+        {
+          "number": "TNA-GB",
+          "name": "Gael García Bernal",
+          "franchise": "Coco",
+          "character": "Héctor"
+        },
+        {
+          "number": "TNA-IM",
+          "name": "Idina Menzel",
+          "franchise": "Frozen",
+          "character": "Elsa"
+        },
+        {
+          "number": "TNA-IB",
+          "name": "Irene Bedard",
+          "franchise": "Pocahontas",
+          "character": "Pocahontas"
+        },
+        {
+          "number": "TNA-JB",
+          "name": "Jodi Benson",
+          "franchise": "The Little Mermaid",
+          "character": "Ariel"
+        },
+        {
+          "number": "TNA-GO",
+          "name": "John Goodman",
+          "franchise": "Monsters Inc.",
+          "character": "Sulley"
+        },
+        {
+          "number": "TNA-JF",
+          "name": "Jonathan Freeman",
+          "franchise": "Aladdin",
+          "character": "Jafar"
+        },
+        {
+          "number": "TNA-JGF",
+          "name": "Jonathan Groff",
+          "franchise": "Frozen",
+          "character": "Kristoff"
+        },
+        {
+          "number": "TNA-JG",
+          "name": "Josh Gad",
+          "franchise": "Frozen",
+          "character": "Olaf"
+        },
+        {
+          "number": "TNA-KM",
+          "name": "Kelly Macdonald",
+          "franchise": "Brave",
+          "character": "Merida"
+        },
+        {
+          "number": "TNA-LL",
+          "name": "Linda Larkin",
+          "franchise": "Aladdin",
+          "character": "Jasmine"
+        },
+        {
+          "number": "TNA-MK",
+          "name": "Margaret Kerry",
+          "franchise": "Peter Pan",
+          "character": "Tinker Bell"
+        },
+        {
+          "number": "TNA-MNW",
+          "name": "Ming-Na Wen",
+          "franchise": "Mulan",
+          "character": "Mulan"
+        },
+        {
+          "number": "TNA-POH",
+          "name": "Paige O'Hara",
+          "franchise": "Beauty and the Beast",
+          "character": "Belle"
+        },
+        {
+          "number": "TNA-PO",
+          "name": "Patton Oswalt",
+          "franchise": "Ratatouille",
+          "character": "Remy"
+        },
+        {
+          "number": "TNA-PS",
+          "name": "Phyllis Smith",
+          "franchise": "Inside Out",
+          "character": "Sadness"
+        },
+        {
+          "number": "TNA-RW",
+          "name": "Richard White",
+          "franchise": "Beauty and the Beast",
+          "character": "Gaston"
+        },
+        {
+          "number": "TNA-SB",
+          "name": "Stephanie Beatriz",
+          "franchise": "Encanto",
+          "character": "Mirabel"
+        },
+        {
+          "number": "TNA-SE",
+          "name": "Susan Egan",
+          "franchise": "Hercules",
+          "character": "Megara"
+        },
+        {
+          "number": "TNA-TA",
+          "name": "Tim Allen",
+          "franchise": "Toy Story",
+          "character": "Buzz Lightyear"
+        },
+        {
+          "number": "TNA-TH",
+          "name": "Tom Hanks",
+          "franchise": "Toy Story",
+          "character": "Woody"
+        },
+        {
+          "number": "TNA-TAN",
+          "name": "Tony Anselmo",
+          "franchise": "Mickey & Friends",
+          "character": "Donald Duck"
+        }
+      ]
+    },
+    {
+      "key": "phineas-and-ferb-autographs",
+      "name": "Phineas and Ferb Autograph Variation",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:6,180",
+            "value_box_se": "1:21,157",
+            "value_box_ea": "1:21,662",
+            "value_box_cee": "1:21,206",
+            "mega_box_se": "1:21,317",
+            "mega_box_ea": "1:25,050",
+            "mega_box_cee": "1:23,172"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:12,297",
+            "value_box_se": "1:43,596",
+            "value_box_ea": "1:47,656",
+            "value_box_cee": "1:45,440",
+            "mega_box_se": "1:44,054",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:54,067"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:30,899",
+            "value_box_se": "1:110,665",
+            "value_box_ea": "1:119,140",
+            "value_box_cee": "1:106,027",
+            "mega_box_se": "1:110,134",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:60,252",
+            "value_box_se": "1:205,520",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:318,080",
+            "mega_box_se": "1:330,400",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "P&FA-VM",
+          "name": "Vincent Martella",
+          "franchise": "Phineas and Ferb",
+          "character": "Phineas"
+        },
+        {
+          "number": "P&FA-DEJ",
+          "name": "David Errigo Jr.",
+          "franchise": "Phineas and Ferb",
+          "character": "Ferb"
+        },
+        {
+          "number": "P&FA-DP",
+          "name": "Dan Povenmire",
+          "franchise": "Phineas and Ferb",
+          "character": "Dr. Doofenshmirtz"
+        },
+        {
+          "number": "P&FA-JSM",
+          "name": "Jeff \"Swampy\" Marsh",
+          "franchise": "Phineas and Ferb",
+          "character": "Major Monogram"
+        },
+        {
+          "number": "P&FA-DBB",
+          "name": "Dee Bradley Baker",
+          "franchise": "Phineas and Ferb",
+          "character": "Perry the Platypus"
+        },
+        {
+          "number": "P&FA-AS",
+          "name": "Alyson Stoner",
+          "franchise": "Phineas and Ferb",
+          "character": "Isabella"
+        },
+        {
+          "number": "P&FA-KH",
+          "name": "Kelly Hu",
+          "franchise": "Phineas and Ferb",
+          "character": "Stacy"
+        }
+      ]
+    },
+    {
+      "key": "a-goofy-movie-autographs",
+      "name": "A Goofy Movie Autograph Variation",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:7,216",
+            "value_box_se": "1:24,805",
+            "value_box_ea": "1:26,476",
+            "value_box_cee": "1:26,507",
+            "mega_box_se": "1:24,475",
+            "mega_box_ea": "1:25,050",
+            "mega_box_cee": "1:27,034"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:14,346",
+            "value_box_se": "1:49,609",
+            "value_box_ea": "1:59,570",
+            "value_box_cee": "1:53,014",
+            "mega_box_se": "1:50,831",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:54,067"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:36,517",
+            "value_box_se": "1:130,786",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:159,040",
+            "mega_box_se": "1:132,160",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:70,885",
+            "value_box_se": "1:287,728",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:318,080",
+            "mega_box_se": "1:330,400",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "AGMA-BF",
+          "name": "Bill Farmer",
+          "franchise": "A Goofy Movie",
+          "character": "Goofy"
+        },
+        {
+          "number": "AGMA-JC",
+          "name": "Jim Cummings",
+          "franchise": "A Goofy Movie",
+          "character": "Pete"
+        },
+        {
+          "number": "AGMA-RP",
+          "name": "Rob Paulsen",
+          "franchise": "A Goofy Movie",
+          "character": "P.J."
+        },
+        {
+          "number": "AGMA-KM",
+          "name": "Kellie Martin",
+          "franchise": "A Goofy Movie",
+          "character": "Roxanne"
+        },
+        {
+          "number": "AGMA-PS",
+          "name": "Pauly Shore",
+          "franchise": "A Goofy Movie",
+          "character": "Bobby Zimuruski"
+        },
+        {
+          "number": "AGMA-FW",
+          "name": "Frank Welker",
+          "franchise": "A Goofy Movie",
+          "character": "Bigfoot"
+        }
+      ]
+    },
+    {
+      "key": "mickey-shorts-autographs",
+      "name": "Mickey Shorts Autograph Variation",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Gold Wave",
+          "odds": {
+            "hobby": "1:6,180",
+            "value_box_se": "1:21,157",
+            "value_box_ea": "1:21,662",
+            "value_box_cee": "1:21,206",
+            "mega_box_se": "1:21,317",
+            "mega_box_ea": "1:25,050",
+            "mega_box_cee": "1:23,172"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Wave",
+          "odds": {
+            "hobby": "1:12,297",
+            "value_box_se": "1:43,596",
+            "value_box_ea": "1:47,656",
+            "value_box_cee": "1:45,440",
+            "mega_box_se": "1:44,054",
+            "mega_box_ea": "1:50,100",
+            "mega_box_cee": "1:54,067"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Wave",
+          "odds": {
+            "hobby": "1:30,899",
+            "value_box_se": "1:110,665",
+            "value_box_ea": "1:119,140",
+            "value_box_cee": "1:106,027",
+            "mega_box_se": "1:110,134",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Wave",
+          "odds": {
+            "hobby": "1:60,252",
+            "value_box_se": "1:205,520",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:318,080",
+            "mega_box_se": "1:330,400",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MSA-CD",
+          "name": "Chris Diamantopoulos",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse"
+        },
+        {
+          "number": "MSA-CDI",
+          "name": "Chris Diamantopoulos",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse"
+        },
+        {
+          "number": "MSA-KR",
+          "name": "Kaitlyn Robrock",
+          "franchise": "Mickey Shorts",
+          "character": "Minnie Mouse"
+        },
+        {
+          "number": "MSA-KRB",
+          "name": "Kaitlyn Robrock",
+          "franchise": "Mickey Shorts",
+          "character": "Minnie Mouse"
+        },
+        {
+          "number": "MSA-TA",
+          "name": "Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Donald Duck"
+        },
+        {
+          "number": "MSA-BFG",
+          "name": "Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Goofy"
+        },
+        {
+          "number": "MSA-BFAP",
+          "name": "Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Pluto"
+        }
+      ]
+    },
+    {
+      "key": "mickey-shorts-dual-autographs",
+      "name": "Mickey Shorts Dual Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Black Wave",
+          "odds": {
+            "hobby": "1:21,910",
+            "value_box_se": "1:75,718",
+            "value_box_ea": "1:79,427",
+            "value_box_cee": "1:79,520",
+            "mega_box_se": "1:73,423",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:81,100"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Wave",
+          "odds": {
+            "hobby": "1:43,038",
+            "value_box_se": "1:143,864",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:159,040",
+            "mega_box_se": "1:165,200",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MSDA-DR",
+          "name": "Chris Diamantopoulos and Kaitlyn Robrock",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse and Minnie Mouse"
+        },
+        {
+          "number": "MSDA-DA",
+          "name": "Chris Diamantopoulos and Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse and Donald Duck"
+        },
+        {
+          "number": "MSDA-DFG",
+          "name": "Chris Diamantopoulos and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse and Goofy"
+        },
+        {
+          "number": "MSDA-DFP",
+          "name": "Chris Diamantopoulos and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse and Pluto"
+        },
+        {
+          "number": "MSDA-RA",
+          "name": "Kaitlyn Robrock and Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Minnie Mouse and Donald Duck"
+        },
+        {
+          "number": "MSDA-RFG",
+          "name": "Kaitlyn Robrock and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Minnie Mouse and Goofy"
+        },
+        {
+          "number": "MSDA-RFP",
+          "name": "Kaitlyn Robrock and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Minnie Mouse and Pluto"
+        },
+        {
+          "number": "MSDA-AFG",
+          "name": "Tony Anselmo and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Donald Duck and Goofy"
+        },
+        {
+          "number": "MSDA-AFP",
+          "name": "Tony Anselmo and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Donald Duck and Pluto"
+        },
+        {
+          "number": "MSDA-BF",
+          "name": "Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Goofy and Pluto"
+        }
+      ]
+    },
+    {
+      "key": "triple-booklet-autographs",
+      "name": "Triple Booklet Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Superfractor",
+          "odds": {},
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "TBS-DRF",
+          "name": "Chris Diamantopoulos, Kaitlyn Robrock and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse, Minnie Mouse and Goofy"
+        },
+        {
+          "number": "TBS-DRA",
+          "name": "Chris Diamantopoulos, Kaitlyn Robrock and Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse, Minnie Mouse and Donald Duck"
+        },
+        {
+          "number": "TBS-DFR",
+          "name": "Chris Diamantopoulos, Bill Farmer and Kaitlyn Robrock",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse, Pluto and Minnie Mouse"
+        },
+        {
+          "number": "TBS-DFF",
+          "name": "Chris Diamantopoulos and Bill Farmer",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse, Goofy and Pluto"
+        },
+        {
+          "number": "TBS-DFA",
+          "name": "Chris Diamantopoulos, Bill Farmer and Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Mickey Mouse, Goofy and Donald Duck"
+        },
+        {
+          "number": "TBS-FAF",
+          "name": "Bill Farmer and Tony Anselmo",
+          "franchise": "Mickey Shorts",
+          "character": "Goofy, Donald Duck and Pluto"
+        },
+        {
+          "number": "TBS-IRF",
+          "name": "Bret Iwan, Kaitlyn Robrock and Bill Farmer",
+          "franchise": "Classic",
+          "character": "Mickey Mouse, Minnie Mouse and Goofy"
+        },
+        {
+          "number": "TBS-IRA",
+          "name": "Bret Iwan, Kaitlyn Robrock and Tony Anselmo",
+          "franchise": "Classic",
+          "character": "Mickey Mouse, Minnie Mouse and Donald Duck"
+        },
+        {
+          "number": "TBS-IFR",
+          "name": "Bret Iwan, Bill Farmer and Kaitlyn Robrock",
+          "franchise": "Classic",
+          "character": "Mickey Mouse, Pluto and Minnie Mouse"
+        },
+        {
+          "number": "TBS-IFF",
+          "name": "Bret Iwan and Bill Farmer",
+          "franchise": "Classic",
+          "character": "Mickey Mouse, Goofy and Pluto"
+        },
+        {
+          "number": "TBS-IFA",
+          "name": "Bret Iwan, Bill Farmer and Tony Anselmo",
+          "franchise": "Classic",
+          "character": "Mickey Mouse, Goofy and Donald Duck"
+        }
+      ]
+    },
+    {
+      "key": "chrome-neon-etch-autographs",
+      "name": "Chrome Neon Etch Autographs",
+      "autograph": true,
+      "odds": {
+        "hobby": "1:301",
+        "value_box_se": "1:1,021",
+        "value_box_ea": "1:1,023",
+        "value_box_cee": "1:1,023",
+        "mega_box_se": "1:1,022",
+        "mega_box_ea": "1:1,023",
+        "mega_box_cee": "1:1,021"
+      },
+      "parallels": [
+        {
+          "name": "Gold Shimmer",
+          "odds": {
+            "hobby": "1:786",
+            "value_box_se": "1:2,675",
+            "value_box_ea": "1:2,678",
+            "value_box_cee": "1:2,673",
+            "mega_box_se": "1:2,676",
+            "mega_box_ea": "1:2,709",
+            "mega_box_cee": "1:2,704"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Orange Wave",
+          "odds": {
+            "hobby": "1:1,516",
+            "value_box_se": "1:5,157",
+            "value_box_ea": "1:5,180",
+            "value_box_cee": "1:5,215",
+            "mega_box_se": "1:5,163",
+            "mega_box_ea": "1:5,274",
+            "mega_box_cee": "1:5,233"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Speckle",
+          "odds": {
+            "hobby": "1:3,545",
+            "value_box_se": "1:12,090",
+            "value_box_ea": "1:12,542",
+            "value_box_cee": "1:12,234",
+            "mega_box_se": "1:12,015",
+            "mega_box_ea": "1:12,525",
+            "mega_box_cee": "1:12,477"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Lava",
+          "odds": {
+            "hobby": "1:7,089",
+            "value_box_se": "1:24,384",
+            "value_box_ea": "1:26,476",
+            "value_box_cee": "1:24,468",
+            "mega_box_se": "1:24,475",
+            "mega_box_ea": "1:25,050",
+            "mega_box_cee": "1:27,034"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:35,443",
+            "value_box_se": "1:130,786",
+            "value_box_ea": "1:238,280",
+            "value_box_cee": "1:159,040",
+            "mega_box_se": "1:132,160",
+            "mega_box_ea": "1:100,200",
+            "mega_box_cee": "1:162,200"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "CNA-VM",
+          "name": "Vincent Martella",
+          "franchise": "Phineas and Ferb",
+          "character": "Phineas"
+        },
+        {
+          "number": "CNA-DEJ",
+          "name": "David Errigo Jr.",
+          "franchise": "Phineas and Ferb",
+          "character": "Ferb"
+        },
+        {
+          "number": "CNA-AST",
+          "name": "Alyson Stoner",
+          "franchise": "Phineas and Ferb",
+          "character": "Isabella"
+        },
+        {
+          "number": "CNA-DP",
+          "name": "Dan Povenmire",
+          "franchise": "Phineas and Ferb",
+          "character": "Dr. Doofenshmirtz"
+        },
+        {
+          "number": "CNA-DBB",
+          "name": "Dee Bradley Baker",
+          "franchise": "Phineas and Ferb",
+          "character": "Perry the Platypus"
+        },
+        {
+          "number": "CNA-JC",
+          "name": "Jim Cummings",
+          "franchise": "Winnie the Pooh",
+          "character": "Tigger"
+        },
+        {
+          "number": "CNA-RB",
+          "name": "Robby Benson",
+          "franchise": "Beauty and the Beast",
+          "character": "Beast"
+        },
+        {
+          "number": "CNA-RW",
+          "name": "Richard White",
+          "franchise": "Beauty and the Beast",
+          "character": "Gaston"
+        },
+        {
+          "number": "CNA-CS",
+          "name": "Chris Sanders",
+          "franchise": "Lilo & Stitch",
+          "character": "Stitch"
+        },
+        {
+          "number": "CNA-SB",
+          "name": "Stephanie Beatriz",
+          "franchise": "Encanto",
+          "character": "Mirabel"
+        },
+        {
+          "number": "CNA-BB",
+          "name": "Ben Burtt",
+          "franchise": "WALL-E",
+          "character": "WALL-E"
+        },
+        {
+          "number": "CNA-AC",
+          "name": "Auli'i Cravalho",
+          "franchise": "Moana 2",
+          "character": "Moana"
+        },
+        {
+          "number": "CNA-SW",
+          "name": "Scott Weinger",
+          "franchise": "Aladdin",
+          "character": "Aladdin"
+        },
+        {
+          "number": "CNA-JF",
+          "name": "Jonathan Freeman",
+          "franchise": "Aladdin",
+          "character": "Jafar"
+        },
+        {
+          "number": "CNA-TA",
+          "name": "Tim Allen",
+          "franchise": "Toy Story",
+          "character": "Buzz Lightyear"
+        },
+        {
+          "number": "CNA-THX",
+          "name": "Tom Hanks",
+          "franchise": "Toy Story",
+          "character": "Woody"
+        },
+        {
+          "number": "CNA-AS",
+          "name": "Andrew Stanton",
+          "franchise": "Toy Story 2",
+          "character": "Zurg"
+        },
+        {
+          "number": "CNA-DS",
+          "name": "David Spade",
+          "franchise": "The Emperor's New Groove",
+          "character": "Kuzco"
+        },
+        {
+          "number": "CNA-PW",
+          "name": "Patrick Warburton",
+          "franchise": "The Emperor's New Groove",
+          "character": "Kronk"
+        },
+        {
+          "number": "CNA-MB",
+          "name": "Matthew Broderick",
+          "franchise": "The Lion King",
+          "character": "Simba"
+        },
+        {
+          "number": "CNA-DM",
+          "name": "Donna Murphy",
+          "franchise": "Tangled",
+          "character": "Mother Gothel"
+        },
+        {
+          "number": "CNA-IM",
+          "name": "Idina Menzel",
+          "franchise": "Frozen",
+          "character": "Elsa"
+        },
+        {
+          "number": "CNA-HH",
+          "name": "Holly Hunter",
+          "franchise": "The Incredibles",
+          "character": "Mrs. Incredible"
+        },
+        {
+          "number": "CNA-SF",
+          "name": "Spencer Fox",
+          "franchise": "The Incredibles",
+          "character": "Dash Parr"
+        },
+        {
+          "number": "CNA-HM",
+          "name": "Huckleberry Milner",
+          "franchise": "The Incredibles",
+          "character": "Dash Parr"
+        },
+        {
+          "number": "CNA-SLJ",
+          "name": "Samuel L. Jackson",
+          "franchise": "The Incredibles",
+          "character": "Frozone"
+        },
+        {
+          "number": "CNA-JR",
+          "name": "John Ratzenberger",
+          "franchise": "The Incredibles",
+          "character": "The Underminer"
+        },
+        {
+          "number": "CNA-AGN",
+          "name": "Anthony Gonzalez",
+          "franchise": "Coco",
+          "character": "Miguel"
+        },
+        {
+          "number": "CNA-GGB",
+          "name": "Gael Garcia Bernal",
+          "franchise": "Coco",
+          "character": "Héctor"
+        },
+        {
+          "number": "CNA-BBR",
+          "name": "Benjamin Bratt",
+          "franchise": "Coco",
+          "character": "Ernesto de la Cruz"
+        },
+        {
+          "number": "CNA-PO",
+          "name": "Patton Oswalt",
+          "franchise": "Ratatouille",
+          "character": "Remy"
+        },
+        {
+          "number": "CNA-BG",
+          "name": "Brad Garrett",
+          "franchise": "Ratatouille",
+          "character": "Gusteau"
+        },
+        {
+          "number": "CNA-MNW",
+          "name": "Ming-Na Wen",
+          "franchise": "Mulan",
+          "character": "Mulan"
+        },
+        {
+          "number": "CNA-BDW",
+          "name": "BD Wong",
+          "franchise": "Mulan",
+          "character": "Li Shang"
+        },
+        {
+          "number": "CNA-AG",
+          "name": "Alexander Gould",
+          "franchise": "Finding Nemo",
+          "character": "Nemo"
+        },
+        {
+          "number": "CNA-AB",
+          "name": "Albert Brooks",
+          "franchise": "Finding Nemo",
+          "character": "Marlin"
+        },
+        {
+          "number": "CNA-LCG",
+          "name": "Larry the Cable Guy",
+          "franchise": "Cars",
+          "character": "Tow Mater"
+        },
+        {
+          "number": "CNA-OW",
+          "name": "Owen Wilson",
+          "franchise": "Cars",
+          "character": "Lightning McQueen"
+        },
+        {
+          "number": "CNA-BF",
+          "name": "Bill Farmer",
+          "franchise": "A Goofy Movie",
+          "character": "Goofy"
+        },
+        {
+          "number": "CNA-JCM",
+          "name": "Jim Cummings",
+          "franchise": "A Goofy Movie",
+          "character": "Pete"
+        },
+        {
+          "number": "CNA-RP",
+          "name": "Rob Paulsen",
+          "franchise": "A Goofy Movie",
+          "character": "P.J."
+        },
+        {
+          "number": "CNA-KM",
+          "name": "Kellie Martin",
+          "franchise": "A Goofy Movie",
+          "character": "Roxanne"
+        },
+        {
+          "number": "CNA-JG",
+          "name": "John Goodman",
+          "franchise": "Monsters, Inc.",
+          "character": "Sulley"
+        },
+        {
+          "number": "CNA-BC",
+          "name": "Billy Crystal",
+          "franchise": "Monsters, Inc.",
+          "character": "Mike Wazowski"
+        },
+        {
+          "number": "CNA-TD",
+          "name": "Tate Donovan",
+          "franchise": "Hercules",
+          "character": "Hercules"
+        },
+        {
+          "number": "CNA-SE",
+          "name": "Susan Egan",
+          "franchise": "Hercules",
+          "character": "Megara"
+        },
+        {
+          "number": "CNA-BGR",
+          "name": "Brad Garrett",
+          "franchise": "Elio",
+          "character": "Lord Grigon"
+        },
+        {
+          "number": "CNA-THL",
+          "name": "Tony Hale",
+          "franchise": "Inside Out",
+          "character": "Fear"
+        },
+        {
+          "number": "CNA-LB",
+          "name": "Lewis Black",
+          "franchise": "Inside Out",
+          "character": "Anger"
+        },
+        {
+          "number": "CNA-PS",
+          "name": "Phyllis Smith",
+          "franchise": "Inside Out",
+          "character": "Sadness"
+        },
+        {
+          "number": "CNA-LL",
+          "name": "Liza Lapira",
+          "franchise": "Inside Out",
+          "character": "Disgust"
+        },
+        {
+          "number": "CNA-RK",
+          "name": "Richard Kind",
+          "franchise": "Inside Out",
+          "character": "Bing Bong"
+        },
+        {
+          "number": "CNA-CP",
+          "name": "Chris Pine",
+          "franchise": "Wish",
+          "character": "King Magnifico"
+        },
+        {
+          "number": "CNA-LLW",
+          "name": "Leah Lewis",
+          "franchise": "Elemental",
+          "character": "Ember Lumen"
+        },
+        {
+          "number": "CNA-MA",
+          "name": "Mamoudou Athie",
+          "franchise": "Elemental",
+          "character": "Wade Ripple"
+        },
+        {
+          "number": "CNA-TAN",
+          "name": "Tony Anselmo",
+          "franchise": "Mickey & Friends",
+          "character": "Donald Duck"
+        },
+        {
+          "number": "CNA-BFR",
+          "name": "Bill Farmer",
+          "franchise": "Mickey & Friends",
+          "character": "Pluto"
+        },
+        {
+          "number": "CNA-KR",
+          "name": "Kaitlyn Robrock",
+          "franchise": "Mickey & Friends",
+          "character": "Minnie Mouse"
+        },
+        {
+          "number": "CNA-BI",
+          "name": "Bret Iwan",
+          "franchise": "Mickey & Friends",
+          "character": "Mickey Mouse"
+        },
+        {
+          "number": "CNA-BS",
+          "name": "Booboo Stewart",
+          "franchise": "Descendants",
+          "character": "Jay"
+        }
+      ]
+    }
+  ]
+}

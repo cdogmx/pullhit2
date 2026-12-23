@@ -1,0 +1,3574 @@
+{
+  "brand": "Topps",
+  "source": "Topps published checklist (2025 Disney Chrome) and odds sheet (2025 Topps Disney Chrome Odds)",
+  "set": {
+    "name": "Chrome Disney 2025",
+    "slug": "chrome-disney-2025",
+    "language": "en"
+  },
+  "subsets": [
+    {
+      "key": "base",
+      "name": "Base",
+      "parallels": [
+        {
+          "name": "Refractor",
+          "odds": {
+            "hobby": "6 PER BOX",
+            "value_box": "2 PER BOX",
+            "mega_box": "3 PER BOX"
+          }
+        },
+        {
+          "name": "Prism Refractor",
+          "odds": {
+            "hobby": "4 PER BOX"
+          }
+        },
+        {
+          "name": "Yellow Mini Diamond",
+          "odds": {
+            "value_box": "2 PER BOX"
+          }
+        },
+        {
+          "name": "Mini Diamond",
+          "odds": {
+            "mega_box": "4 PER BOX"
+          }
+        },
+        {
+          "name": "Teal Refractor",
+          "odds": {
+            "hobby": "1:27",
+            "value_box": "1:88",
+            "mega_box": "1:113"
+          },
+          "print_run": 299
+        },
+        {
+          "name": "Yellow Refractor",
+          "odds": {
+            "hobby": "1:27",
+            "value_box": "1:106",
+            "mega_box": "1:128"
+          },
+          "print_run": 275
+        },
+        {
+          "name": "Pink Refractor",
+          "odds": {
+            "hobby": "1:30",
+            "value_box": "1:116",
+            "mega_box": "1:141"
+          },
+          "print_run": 250
+        },
+        {
+          "name": "Aqua Refractor",
+          "odds": {
+            "hobby": "1:30",
+            "value_box": "1:198",
+            "mega_box": "1:235"
+          },
+          "print_run": 199
+        },
+        {
+          "name": "Aqua Mini Diamond",
+          "odds": {
+            "mega_box": "1:37"
+          },
+          "print_run": 199
+        },
+        {
+          "name": "Blue Refractor",
+          "odds": {
+            "hobby": "1:32",
+            "value_box": "1:436",
+            "mega_box": "1:641"
+          },
+          "print_run": 150
+        },
+        {
+          "name": "Blue Mini Diamond",
+          "odds": {
+            "value_box": "1:52"
+          },
+          "print_run": 150
+        },
+        {
+          "name": "Mickey Mouse Black and White Shimmer",
+          "odds": {
+            "hobby": "1:53",
+            "value_box": "1:463",
+            "mega_box": "1:671"
+          },
+          "print_run": 101
+        },
+        {
+          "name": "Green Refractor",
+          "odds": {
+            "hobby": "1:53",
+            "value_box": "1:494",
+            "mega_box": "1:705"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Green Wave",
+          "odds": {
+            "hobby": "1:40"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "odds": {
+            "hobby": "1:64",
+            "value_box": "1:1058",
+            "mega_box": "1:1007"
+          },
+          "print_run": 75
+        },
+        {
+          "name": "Purple Wave",
+          "odds": {
+            "hobby": "1:52"
+          },
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:103",
+            "value_box": "1:1235",
+            "mega_box": "1:1175"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Gold Wave",
+          "odds": {
+            "hobby": "1:77"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Gold Mini Diamond",
+          "odds": {
+            "value_box": "1:155"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "White Refractor",
+          "odds": {
+            "hobby": "1:209",
+            "value_box": "1:1347",
+            "mega_box": "1:1282"
+          },
+          "print_run": 30
+        },
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:227",
+            "value_box": "1:1411",
+            "mega_box": "1:1343"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:266",
+            "value_box": "1:1482",
+            "mega_box": "1:1410"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Orange Wave",
+          "odds": {
+            "hobby": "1:155"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Toy Story 3 15th Anniversary Red and Orange Incinerator Lava",
+          "odds": {
+            "hobby": "1:258"
+          },
+          "print_run": 15
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:435",
+            "value_box": "1:16283",
+            "mega_box": "1:11752"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Black Wave",
+          "odds": {
+            "hobby": "1:387"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Black Mini Diamond",
+          "odds": {
+            "mega_box": "1:738"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:835",
+            "value_box": "1:74088",
+            "mega_box": "1:28206"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Red Wave",
+          "odds": {
+            "hobby": "1:774"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:4105",
+            "value_box": "1:370440",
+            "mega_box": "1:201471"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "1",
+          "name": "Mickey Mouse"
+        },
+        {
+          "number": "2",
+          "name": "William Turner"
+        },
+        {
+          "number": "3",
+          "name": "Jack Sparrow"
+        },
+        {
+          "number": "4",
+          "name": "Elizabeth Swann"
+        },
+        {
+          "number": "5",
+          "name": "Sulley"
+        },
+        {
+          "number": "6",
+          "name": "Mike Wazowski"
+        },
+        {
+          "number": "7",
+          "name": "Bambi"
+        },
+        {
+          "number": "8",
+          "name": "Baymax"
+        },
+        {
+          "number": "9",
+          "name": "Hiro Hamada"
+        },
+        {
+          "number": "10",
+          "name": "Moana"
+        },
+        {
+          "number": "11",
+          "name": "Simea"
+        },
+        {
+          "number": "12",
+          "name": "Loto"
+        },
+        {
+          "number": "13",
+          "name": "Kele"
+        },
+        {
+          "number": "14",
+          "name": "Moni"
+        },
+        {
+          "number": "15",
+          "name": "Maui"
+        },
+        {
+          "number": "16",
+          "name": "Gramma Tala"
+        },
+        {
+          "number": "17",
+          "name": "Chief Tui"
+        },
+        {
+          "number": "18",
+          "name": "Tamatoa"
+        },
+        {
+          "number": "19",
+          "name": "Heihei"
+        },
+        {
+          "number": "20",
+          "name": "Chicken Little"
+        },
+        {
+          "number": "21",
+          "name": "Pacha"
+        },
+        {
+          "number": "22",
+          "name": "Kronk"
+        },
+        {
+          "number": "23",
+          "name": "Bucky the Squirrel"
+        },
+        {
+          "number": "24",
+          "name": "Yzma"
+        },
+        {
+          "number": "25",
+          "name": "Emperor Kuzco"
+        },
+        {
+          "number": "26",
+          "name": "Chip"
+        },
+        {
+          "number": "27",
+          "name": "Dale"
+        },
+        {
+          "number": "28",
+          "name": "Minnie Mouse"
+        },
+        {
+          "number": "29",
+          "name": "Izzy Hawthorne"
+        },
+        {
+          "number": "30",
+          "name": "Pocahontas"
+        },
+        {
+          "number": "31",
+          "name": "Dr. Facilier"
+        },
+        {
+          "number": "32",
+          "name": "Goofy"
+        },
+        {
+          "number": "33",
+          "name": "Max Goof"
+        },
+        {
+          "number": "34",
+          "name": "Donald Duck"
+        },
+        {
+          "number": "35",
+          "name": "Powerline"
+        },
+        {
+          "number": "36",
+          "name": "Joe Gardner"
+        },
+        {
+          "number": "37",
+          "name": "22"
+        },
+        {
+          "number": "38",
+          "name": "Moonwind"
+        },
+        {
+          "number": "39",
+          "name": "Terry"
+        },
+        {
+          "number": "40",
+          "name": "Daisy Duck"
+        },
+        {
+          "number": "41",
+          "name": "Li Shang"
+        },
+        {
+          "number": "42",
+          "name": "Shan-Yu"
+        },
+        {
+          "number": "43",
+          "name": "Nemo"
+        },
+        {
+          "number": "44",
+          "name": "Hercules"
+        },
+        {
+          "number": "45",
+          "name": "Megara"
+        },
+        {
+          "number": "46",
+          "name": "Philoctetes"
+        },
+        {
+          "number": "47",
+          "name": "Pain and Panic"
+        },
+        {
+          "number": "48",
+          "name": "The Muses"
+        },
+        {
+          "number": "49",
+          "name": "Zeus"
+        },
+        {
+          "number": "50",
+          "name": "Lightning McQueen"
+        },
+        {
+          "number": "51",
+          "name": "Cruz Ramirez"
+        },
+        {
+          "number": "52",
+          "name": "Ramone"
+        },
+        {
+          "number": "53",
+          "name": "Flo"
+        },
+        {
+          "number": "54",
+          "name": "Doc Hudson"
+        },
+        {
+          "number": "55",
+          "name": "Sarge"
+        },
+        {
+          "number": "56",
+          "name": "Tow Mater"
+        },
+        {
+          "number": "57",
+          "name": "Strip \"The King\" Weathers"
+        },
+        {
+          "number": "58",
+          "name": "Ariel"
+        },
+        {
+          "number": "59",
+          "name": "Sebastian"
+        },
+        {
+          "number": "60",
+          "name": "Flounder"
+        },
+        {
+          "number": "61",
+          "name": "King Triton"
+        },
+        {
+          "number": "62",
+          "name": "Ursula"
+        },
+        {
+          "number": "63",
+          "name": "Ariel (Live Action)"
+        },
+        {
+          "number": "64",
+          "name": "Sebastian (Live Action)"
+        },
+        {
+          "number": "65",
+          "name": "Wreck-It Ralph"
+        },
+        {
+          "number": "66",
+          "name": "Fix-It Felix"
+        },
+        {
+          "number": "67",
+          "name": "Vanellope von Schweetz"
+        },
+        {
+          "number": "68",
+          "name": "WALL-E"
+        },
+        {
+          "number": "69",
+          "name": "EVE"
+        },
+        {
+          "number": "70",
+          "name": "Lady"
+        },
+        {
+          "number": "71",
+          "name": "Tramp"
+        },
+        {
+          "number": "72",
+          "name": "Miguel"
+        },
+        {
+          "number": "73",
+          "name": "Ernesto De La Cruz"
+        },
+        {
+          "number": "74",
+          "name": "Pepita"
+        },
+        {
+          "number": "75",
+          "name": "Cinderella"
+        },
+        {
+          "number": "76",
+          "name": "Prince Charming"
+        },
+        {
+          "number": "77",
+          "name": "Lady Tremaine"
+        },
+        {
+          "number": "78",
+          "name": "Flik"
+        },
+        {
+          "number": "79",
+          "name": "Princess Atta"
+        },
+        {
+          "number": "80",
+          "name": "P.T. Flea"
+        },
+        {
+          "number": "81",
+          "name": "Joy"
+        },
+        {
+          "number": "82",
+          "name": "Riley"
+        },
+        {
+          "number": "83",
+          "name": "Sadness"
+        },
+        {
+          "number": "84",
+          "name": "Anxiety"
+        },
+        {
+          "number": "85",
+          "name": "Pinocchio"
+        },
+        {
+          "number": "86",
+          "name": "Jiminy Cricket"
+        },
+        {
+          "number": "87",
+          "name": "Figaro"
+        },
+        {
+          "number": "88",
+          "name": "Dumbo"
+        },
+        {
+          "number": "89",
+          "name": "Woody"
+        },
+        {
+          "number": "90",
+          "name": "Buzz Lightyear"
+        },
+        {
+          "number": "91",
+          "name": "Slinky Dog"
+        },
+        {
+          "number": "92",
+          "name": "Rex"
+        },
+        {
+          "number": "93",
+          "name": "Hamm"
+        },
+        {
+          "number": "94",
+          "name": "Jessie"
+        },
+        {
+          "number": "95",
+          "name": "Pluto"
+        },
+        {
+          "number": "96",
+          "name": "Mufasa"
+        },
+        {
+          "number": "97",
+          "name": "Nala"
+        },
+        {
+          "number": "98",
+          "name": "Timon"
+        },
+        {
+          "number": "99",
+          "name": "Pumbaa"
+        },
+        {
+          "number": "100",
+          "name": "Simba"
+        },
+        {
+          "number": "101",
+          "name": "Pongo"
+        },
+        {
+          "number": "102",
+          "name": "Perdita"
+        },
+        {
+          "number": "103",
+          "name": "Cruella de Vil"
+        },
+        {
+          "number": "104",
+          "name": "Mowgli (Live Action)"
+        },
+        {
+          "number": "105",
+          "name": "Mowgli"
+        },
+        {
+          "number": "106",
+          "name": "Baloo"
+        },
+        {
+          "number": "107",
+          "name": "Bagheera"
+        },
+        {
+          "number": "108",
+          "name": "King Louie"
+        },
+        {
+          "number": "109",
+          "name": "Kaa"
+        },
+        {
+          "number": "110",
+          "name": "Colonel Hathi"
+        },
+        {
+          "number": "111",
+          "name": "Elsa"
+        },
+        {
+          "number": "112",
+          "name": "Sven"
+        },
+        {
+          "number": "113",
+          "name": "Olaf"
+        },
+        {
+          "number": "114",
+          "name": "Oaken"
+        },
+        {
+          "number": "115",
+          "name": "Marshmallow"
+        },
+        {
+          "number": "116",
+          "name": "Rapunzel"
+        },
+        {
+          "number": "117",
+          "name": "Remy"
+        },
+        {
+          "number": "118",
+          "name": "Chef Gusteau"
+        },
+        {
+          "number": "119",
+          "name": "Maleficent"
+        },
+        {
+          "number": "120",
+          "name": "Princess Aurora"
+        },
+        {
+          "number": "121",
+          "name": "Prince Phillip"
+        },
+        {
+          "number": "122",
+          "name": "Kermit the Frog"
+        },
+        {
+          "number": "123",
+          "name": "Miss Piggy"
+        },
+        {
+          "number": "124",
+          "name": "Animal"
+        },
+        {
+          "number": "125",
+          "name": "Belle"
+        },
+        {
+          "number": "126",
+          "name": "Beast"
+        },
+        {
+          "number": "127",
+          "name": "Gaston"
+        },
+        {
+          "number": "128",
+          "name": "LeFou"
+        },
+        {
+          "number": "129",
+          "name": "Belle (Live Action)"
+        },
+        {
+          "number": "130",
+          "name": "Beast (Live Action)"
+        },
+        {
+          "number": "131",
+          "name": "Gaston (Live Action)"
+        },
+        {
+          "number": "132",
+          "name": "LeFou (Live Action)"
+        },
+        {
+          "number": "133",
+          "name": "Elio Solís"
+        },
+        {
+          "number": "134",
+          "name": "Ambassador Questa"
+        },
+        {
+          "number": "135",
+          "name": "Lord Grigon"
+        },
+        {
+          "number": "136",
+          "name": "Major Olga Solís"
+        },
+        {
+          "number": "137",
+          "name": "Ambassador Turais"
+        },
+        {
+          "number": "138",
+          "name": "Ambassador Tegmen"
+        },
+        {
+          "number": "139",
+          "name": "Ambassador Helix"
+        },
+        {
+          "number": "140",
+          "name": "Glordon"
+        },
+        {
+          "number": "141",
+          "name": "Winnie the Pooh"
+        },
+        {
+          "number": "142",
+          "name": "Tigger"
+        },
+        {
+          "number": "143",
+          "name": "Eeyore"
+        },
+        {
+          "number": "144",
+          "name": "Piglet"
+        },
+        {
+          "number": "145",
+          "name": "Rabbit"
+        },
+        {
+          "number": "146",
+          "name": "Kanga and Roo"
+        },
+        {
+          "number": "147",
+          "name": "Christopher Robin"
+        },
+        {
+          "number": "148",
+          "name": "Frozone"
+        },
+        {
+          "number": "149",
+          "name": "Elastigirl"
+        },
+        {
+          "number": "150",
+          "name": "Mr. Incredible"
+        },
+        {
+          "number": "151",
+          "name": "Dash Parr"
+        },
+        {
+          "number": "152",
+          "name": "Violet Parr"
+        },
+        {
+          "number": "153",
+          "name": "Jack-Jack Parr"
+        },
+        {
+          "number": "154",
+          "name": "Edna Mode"
+        },
+        {
+          "number": "155",
+          "name": "Peter Pan (Live Action)"
+        },
+        {
+          "number": "156",
+          "name": "Wendy Darling (Live Action)"
+        },
+        {
+          "number": "157",
+          "name": "Peter Pan"
+        },
+        {
+          "number": "158",
+          "name": "Wendy Darling"
+        },
+        {
+          "number": "159",
+          "name": "Tinker Bell"
+        },
+        {
+          "number": "160",
+          "name": "Captain Hook"
+        },
+        {
+          "number": "161",
+          "name": "Mr. Smee"
+        },
+        {
+          "number": "162",
+          "name": "Mirabel"
+        },
+        {
+          "number": "163",
+          "name": "Luisa"
+        },
+        {
+          "number": "164",
+          "name": "Mei Lee"
+        },
+        {
+          "number": "165",
+          "name": "Clarabelle Cow"
+        },
+        {
+          "number": "166",
+          "name": "Horace Horsecollar"
+        },
+        {
+          "number": "167",
+          "name": "Nick Wilde"
+        },
+        {
+          "number": "168",
+          "name": "Judy Hopps"
+        },
+        {
+          "number": "169",
+          "name": "Benjamin Clawhauser"
+        },
+        {
+          "number": "170",
+          "name": "Mayor Lionheart"
+        },
+        {
+          "number": "171",
+          "name": "Flash"
+        },
+        {
+          "number": "172",
+          "name": "Gazelle"
+        },
+        {
+          "number": "173",
+          "name": "Carl Fredricksen"
+        },
+        {
+          "number": "174",
+          "name": "Russell"
+        },
+        {
+          "number": "175",
+          "name": "Alice (Live Action)"
+        },
+        {
+          "number": "176",
+          "name": "Alice"
+        },
+        {
+          "number": "177",
+          "name": "Mad Hatter"
+        },
+        {
+          "number": "178",
+          "name": "Cheshire Cat"
+        },
+        {
+          "number": "179",
+          "name": "Tweedledum and Tweedledee"
+        },
+        {
+          "number": "180",
+          "name": "The White Rabbit"
+        },
+        {
+          "number": "181",
+          "name": "Luca Paguro"
+        },
+        {
+          "number": "182",
+          "name": "Alberto Scorfano"
+        },
+        {
+          "number": "183",
+          "name": "Genie"
+        },
+        {
+          "number": "184",
+          "name": "Aladdin"
+        },
+        {
+          "number": "185",
+          "name": "Princess Jasmine"
+        },
+        {
+          "number": "186",
+          "name": "Genie (Live Action)"
+        },
+        {
+          "number": "187",
+          "name": "Aladdin (Live Action)"
+        },
+        {
+          "number": "188",
+          "name": "Princess Jasmine (Live Action)"
+        },
+        {
+          "number": "189",
+          "name": "Magic Broom"
+        },
+        {
+          "number": "190",
+          "name": "Sorcerer's Apprentice Mickey"
+        },
+        {
+          "number": "191",
+          "name": "Yen Sid"
+        },
+        {
+          "number": "192",
+          "name": "Raya"
+        },
+        {
+          "number": "193",
+          "name": "Sisu"
+        },
+        {
+          "number": "194",
+          "name": "Quasimodo"
+        },
+        {
+          "number": "195",
+          "name": "Simba (Live Action)"
+        },
+        {
+          "number": "196",
+          "name": "Rafiki (Live Action)"
+        },
+        {
+          "number": "197",
+          "name": "Taka (Live Action)"
+        },
+        {
+          "number": "198",
+          "name": "Mufasa (Live Action)"
+        },
+        {
+          "number": "199",
+          "name": "Lilo"
+        },
+        {
+          "number": "200",
+          "name": "Stitch (Live Action)"
+        }
+      ]
+    },
+    {
+      "key": "disney-icons",
+      "name": "Disney Icons",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:1192",
+            "value_box": "1:6735",
+            "mega_box": "1:6131"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:1199",
+            "value_box": "1:10584",
+            "mega_box": "1:7086"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:2955",
+            "value_box": "1:24696",
+            "mega_box": "1:19587"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:6157",
+            "value_box": "1:47798",
+            "mega_box": "1:35257"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:23089",
+            "value_box": "1:740880",
+            "mega_box": "1:282060"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "DI-1",
+          "name": "Mickey Mouse"
+        },
+        {
+          "number": "DI-2",
+          "name": "Peter Pan"
+        },
+        {
+          "number": "DI-3",
+          "name": "Kuzco"
+        },
+        {
+          "number": "DI-4",
+          "name": "Bambi"
+        },
+        {
+          "number": "DI-5",
+          "name": "Lightning McQueen"
+        },
+        {
+          "number": "DI-6",
+          "name": "Frozone"
+        },
+        {
+          "number": "DI-7",
+          "name": "Elastigirl"
+        },
+        {
+          "number": "DI-8",
+          "name": "Nemo"
+        },
+        {
+          "number": "DI-9",
+          "name": "Remy"
+        },
+        {
+          "number": "DI-10",
+          "name": "Snow White"
+        },
+        {
+          "number": "DI-11",
+          "name": "Cinderella"
+        },
+        {
+          "number": "DI-12",
+          "name": "Princess Aurora"
+        },
+        {
+          "number": "DI-13",
+          "name": "Belle"
+        },
+        {
+          "number": "DI-14",
+          "name": "Ralph"
+        },
+        {
+          "number": "DI-15",
+          "name": "Mowgli"
+        },
+        {
+          "number": "DI-16",
+          "name": "Pinocchio"
+        },
+        {
+          "number": "DI-17",
+          "name": "Alice"
+        },
+        {
+          "number": "DI-18",
+          "name": "Stitch"
+        },
+        {
+          "number": "DI-19",
+          "name": "Winnie the Pooh"
+        },
+        {
+          "number": "DI-20",
+          "name": "Sulley"
+        },
+        {
+          "number": "DI-21",
+          "name": "Mike Wazowski"
+        },
+        {
+          "number": "DI-22",
+          "name": "Moana"
+        },
+        {
+          "number": "DI-23",
+          "name": "Kermit"
+        },
+        {
+          "number": "DI-24",
+          "name": "Elsa"
+        },
+        {
+          "number": "DI-25",
+          "name": "Woody"
+        },
+        {
+          "number": "DI-26",
+          "name": "Forky"
+        },
+        {
+          "number": "DI-27",
+          "name": "Simba"
+        },
+        {
+          "number": "DI-28",
+          "name": "Ariel"
+        },
+        {
+          "number": "DI-29",
+          "name": "Ursula"
+        },
+        {
+          "number": "DI-30",
+          "name": "Genie"
+        },
+        {
+          "number": "DI-31",
+          "name": "Aladdin"
+        },
+        {
+          "number": "DI-32",
+          "name": "Jasmine"
+        },
+        {
+          "number": "DI-33",
+          "name": "Daisy Duck"
+        },
+        {
+          "number": "DI-34",
+          "name": "Pluto"
+        },
+        {
+          "number": "DI-35",
+          "name": "Donald Duck"
+        },
+        {
+          "number": "DI-36",
+          "name": "Minnie Mouse"
+        },
+        {
+          "number": "DI-37",
+          "name": "Joy"
+        },
+        {
+          "number": "DI-38",
+          "name": "Anxiety"
+        },
+        {
+          "number": "DI-39",
+          "name": "Dumbo"
+        },
+        {
+          "number": "DI-40",
+          "name": "WALL-E"
+        }
+      ]
+    },
+    {
+      "key": "iconic-moments",
+      "name": "Iconic Moments",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:2212",
+            "value_box": "1:18552",
+            "mega_box": "1:11752"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:1959",
+            "value_box": "1:49392",
+            "mega_box": "1:20147"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:4618",
+            "value_box": "1:148176",
+            "mega_box": "1:67157"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:9353",
+            "value_box": "1:296352",
+            "mega_box": "1:128209"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:46179",
+            "value_box": "1:1481760",
+            "mega_box": "1:705150"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "IM-1",
+          "name": "Hakuna Matata",
+          "franchise": "The Lion King"
+        },
+        {
+          "number": "IM-2",
+          "name": "It's Dinner Time!",
+          "franchise": "The Emperor's New Groove"
+        },
+        {
+          "number": "IM-3",
+          "name": "Pink Elephants on Parade",
+          "franchise": "Dumbo"
+        },
+        {
+          "number": "IM-4",
+          "name": "Vanellope's Driving Lesson",
+          "franchise": "Wreck-It Ralph"
+        },
+        {
+          "number": "IM-5",
+          "name": "Pongo and Perdita Meet",
+          "franchise": "101 Dalmatians"
+        },
+        {
+          "number": "IM-6",
+          "name": "Joe Gets in the Zone",
+          "franchise": "Soul"
+        },
+        {
+          "number": "IM-7",
+          "name": "We Were Voyagers!",
+          "franchise": "Moana"
+        },
+        {
+          "number": "IM-8",
+          "name": "Once Upon a Dream",
+          "franchise": "Sleeping Beauty"
+        },
+        {
+          "number": "IM-9",
+          "name": "Mad Tea Party",
+          "franchise": "Alice in Wonderland"
+        },
+        {
+          "number": "IM-10",
+          "name": "Arthur Pulls Excalibur",
+          "franchise": "Sword and the Stone"
+        },
+        {
+          "number": "IM-11",
+          "name": "The Bare Necessities",
+          "franchise": "The Jungle Book"
+        },
+        {
+          "number": "IM-12",
+          "name": "Navigating the DMV",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "IM-13",
+          "name": "WALL-E and EVE's Space Walk",
+          "franchise": "WALL-E"
+        },
+        {
+          "number": "IM-14",
+          "name": "Pocahontas Visits Grandmother Willow",
+          "franchise": "Pocahontas"
+        },
+        {
+          "number": "IM-15",
+          "name": "Zero to Hero",
+          "franchise": "Hercules"
+        },
+        {
+          "number": "IM-16",
+          "name": "Bella Notte Spaghetti",
+          "franchise": "Lady and the Tramp"
+        },
+        {
+          "number": "IM-17",
+          "name": "Only Un Poco Loco",
+          "franchise": "Coco"
+        },
+        {
+          "number": "IM-18",
+          "name": "Mother Knows Best",
+          "franchise": "Tangled"
+        },
+        {
+          "number": "IM-19",
+          "name": "Baymax Wanders Through San Fransokyo",
+          "franchise": "Big Hero 6"
+        },
+        {
+          "number": "IM-20",
+          "name": "Woody Introduces Forky to the Gang",
+          "franchise": "Toy Story 4"
+        }
+      ]
+    },
+    {
+      "key": "future-stars",
+      "name": "Future Stars",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:3823",
+            "value_box": "1:49392",
+            "mega_box": "1:31340"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:4015",
+            "value_box": "1:74088",
+            "mega_box": "1:40294"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:10865",
+            "value_box": "1:148176",
+            "mega_box": "1:82958"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:20524",
+            "value_box": "1:296352",
+            "mega_box": "1:201471"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:92358",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "FS-1",
+          "name": "Elio Solís"
+        },
+        {
+          "number": "FS-2",
+          "name": "22"
+        },
+        {
+          "number": "FS-3",
+          "name": "Wade"
+        },
+        {
+          "number": "FS-4",
+          "name": "Loto"
+        },
+        {
+          "number": "FS-5",
+          "name": "Destiny"
+        },
+        {
+          "number": "FS-6",
+          "name": "Piglet"
+        },
+        {
+          "number": "FS-7",
+          "name": "Dot"
+        },
+        {
+          "number": "FS-8",
+          "name": "Forky"
+        },
+        {
+          "number": "FS-9",
+          "name": "M-O"
+        },
+        {
+          "number": "FS-10",
+          "name": "Izzy Hawthorne"
+        }
+      ]
+    },
+    {
+      "key": "pluto-95th",
+      "name": "Pluto 95th Anniversary",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:3828",
+            "value_box": "1:49392",
+            "mega_box": "1:28206"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:3909",
+            "value_box": "1:74088",
+            "mega_box": "1:40294"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:10865",
+            "value_box": "1:148176",
+            "mega_box": "1:82958"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:20524",
+            "value_box": "1:296352",
+            "mega_box": "1:201471"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:92358",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "PL-1",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-2",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-3",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-4",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-5",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-6",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-7",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-8",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-9",
+          "name": "Pluto"
+        },
+        {
+          "number": "PL-10",
+          "name": "Pluto"
+        }
+      ]
+    },
+    {
+      "key": "emperors-new-groove-25th",
+      "name": "The Emperor's New Groove 25th Anniversary",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:4104",
+            "value_box": "1:59270",
+            "mega_box": "1:24315"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:4174",
+            "value_box": "1:98784",
+            "mega_box": "1:33578"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:9596",
+            "value_box": "1:148176",
+            "mega_box": "1:117525"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:20524",
+            "value_box": "1:296352",
+            "mega_box": "1:201471"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:92358",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "EMP-1",
+          "name": "Emperor Kuzco"
+        },
+        {
+          "number": "EMP-2",
+          "name": "Yzma"
+        },
+        {
+          "number": "EMP-3",
+          "name": "Kronk"
+        },
+        {
+          "number": "EMP-4",
+          "name": "Pacha"
+        },
+        {
+          "number": "EMP-5",
+          "name": "Kuzco"
+        },
+        {
+          "number": "EMP-6",
+          "name": "Theme Song Guy"
+        },
+        {
+          "number": "EMP-7",
+          "name": "Waitress"
+        },
+        {
+          "number": "EMP-8",
+          "name": "Rudy"
+        },
+        {
+          "number": "EMP-9",
+          "name": "Chicha"
+        },
+        {
+          "number": "EMP-10",
+          "name": "Bucky the Squirrel"
+        }
+      ]
+    },
+    {
+      "key": "pocahontas-30th",
+      "name": "Pocahontas 30th Anniversary",
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:5316",
+            "value_box": "1:49392",
+            "mega_box": "1:31340"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:4926",
+            "value_box": "1:74088",
+            "mega_box": "1:67157"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:14777",
+            "value_box": "1:246960",
+            "mega_box": "1:82958"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:27365",
+            "value_box": "1:296352",
+            "mega_box": "1:201471"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:123144",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "PH-1",
+          "name": "Pocahontas"
+        },
+        {
+          "number": "PH-2",
+          "name": "Meeko"
+        },
+        {
+          "number": "PH-3",
+          "name": "Flit"
+        },
+        {
+          "number": "PH-4",
+          "name": "Chief Powhatan"
+        },
+        {
+          "number": "PH-5",
+          "name": "John Smith"
+        },
+        {
+          "number": "PH-6",
+          "name": "Governor Ratcliffe"
+        },
+        {
+          "number": "PH-7",
+          "name": "Nakoma"
+        },
+        {
+          "number": "PH-8",
+          "name": "Grandmother Willow"
+        }
+      ]
+    },
+    {
+      "key": "chicken-little-20th",
+      "name": "Chicken Little 20th Anniversary",
+      "odds": {
+        "value_box": "1 PER BOX"
+      },
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "value_box": "1:5528"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "value_box": "1:6199"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "value_box": "1:15597"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "value_box": "1:30870"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "value_box": "1:148176"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "CL-1",
+          "name": "Chicken Little"
+        },
+        {
+          "number": "CL-2",
+          "name": "Abby Mallard"
+        },
+        {
+          "number": "CL-3",
+          "name": "Runt of the Litter"
+        },
+        {
+          "number": "CL-4",
+          "name": "Fish Out of Water"
+        },
+        {
+          "number": "CL-5",
+          "name": "Kirby"
+        },
+        {
+          "number": "CL-6",
+          "name": "Buck Cluck"
+        },
+        {
+          "number": "CL-7",
+          "name": "Foxy Loxy"
+        },
+        {
+          "number": "CL-8",
+          "name": "Goosey Loosey"
+        },
+        {
+          "number": "CL-9",
+          "name": "Mayor Turkey Lurkey"
+        },
+        {
+          "number": "CL-10",
+          "name": "Melvin and Tina"
+        }
+      ]
+    },
+    {
+      "key": "zootopia-icons",
+      "name": "Zootopia Icons",
+      "odds": {
+        "mega_box": "2 PER BOX"
+      },
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "mega_box": "1:6590"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "mega_box": "1:7383"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "mega_box": "1:18315"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "mega_box": "1:36161"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "mega_box": "1:176287"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "ZI-1",
+          "name": "Judy Hopps",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-2",
+          "name": "Chief Bogo",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-3",
+          "name": "Officer Benjamin Clawhauser",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-4",
+          "name": "Mayor Lionheart",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-5",
+          "name": "Nick Wilde",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-6",
+          "name": "Flash",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-7",
+          "name": "Duke Weaselton",
+          "franchise": "Zootopia"
+        },
+        {
+          "number": "ZI-8",
+          "name": "Gazelle",
+          "franchise": "Zootopia"
+        }
+      ]
+    },
+    {
+      "key": "lady-and-the-tramp-70th",
+      "name": "Lady and the Tramp 70th Anniversary",
+      "odds": {
+        "hobby": "1:72",
+        "value_box": "1:336",
+        "mega_box": "1:360"
+      },
+      "parallels": [
+        {
+          "name": "Spaghetti-Fractor",
+          "odds": {
+            "hobby": "1:1620",
+            "value_box": "1:21168",
+            "mega_box": "1:9931"
+          },
+          "print_run": 70
+        },
+        {
+          "name": "Orange Spaghetti-Fractor",
+          "odds": {
+            "hobby": "1:4127",
+            "value_box": "1:74088",
+            "mega_box": "1:35257"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Spaghetti-Fractor",
+          "odds": {
+            "hobby": "1:9352",
+            "value_box": "1:296352",
+            "mega_box": "1:128209"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Spaghetti-Fractor",
+          "odds": {
+            "hobby": "1:18945",
+            "value_box": "1:493920",
+            "mega_box": "1:235050"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:105552",
+            "value_box": "1:1481760",
+            "mega_box": "1:705150"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "LT-1",
+          "name": "Lady"
+        },
+        {
+          "number": "LT-2",
+          "name": "Si and Am"
+        },
+        {
+          "number": "LT-3",
+          "name": "Annette, Collette and Danielle"
+        },
+        {
+          "number": "LT-4",
+          "name": "Trusty"
+        },
+        {
+          "number": "LT-5",
+          "name": "Tramp"
+        },
+        {
+          "number": "LT-6",
+          "name": "Jock"
+        },
+        {
+          "number": "LT-7",
+          "name": "Peg"
+        },
+        {
+          "number": "LT-8",
+          "name": "Bull"
+        },
+        {
+          "number": "LT-9",
+          "name": "Tony and Joe"
+        },
+        {
+          "number": "LT-10",
+          "name": "Scamp"
+        }
+      ]
+    },
+    {
+      "key": "image-variations",
+      "name": "Image Variation",
+      "base_finish": "Speckle",
+      "print_run": 265,
+      "odds": {
+        "hobby": "1:180",
+        "value_box": "1:2470",
+        "mega_box": "1:2351"
+      },
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:1641",
+            "value_box": "1:37993",
+            "mega_box": "1:31340"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:1819",
+            "value_box": "1:44901",
+            "mega_box": "1:37113"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:4925",
+            "value_box": "1:74088",
+            "mega_box": "1:67157"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:9235",
+            "value_box": "1:211680",
+            "mega_box": "1:176287"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:49257",
+            "value_box": "1:740880",
+            "mega_box": "1:705150"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "1",
+          "name": "Mickey Mouse (Image Variation)"
+        },
+        {
+          "number": "5",
+          "name": "Sulley (Image Variation)"
+        },
+        {
+          "number": "6",
+          "name": "Mike Wazowski (Image Variation)"
+        },
+        {
+          "number": "8",
+          "name": "Baymax (Image Variation)"
+        },
+        {
+          "number": "15",
+          "name": "Maui (Image Variation)"
+        },
+        {
+          "number": "28",
+          "name": "Minnie Mouse (Image Variation)"
+        },
+        {
+          "number": "36",
+          "name": "Joe Gardner (Image Variation)"
+        },
+        {
+          "number": "50",
+          "name": "Lightning McQueen (Image Variation)"
+        },
+        {
+          "number": "65",
+          "name": "Wreck-It Ralph (Image Variation)"
+        },
+        {
+          "number": "85",
+          "name": "Pinocchio (Image Variation)"
+        },
+        {
+          "number": "90",
+          "name": "Buzz Lightyear (Image Variation)"
+        },
+        {
+          "number": "95",
+          "name": "Pluto (Image Variation)"
+        },
+        {
+          "number": "118",
+          "name": "Chef Gusteau (Image Variation)"
+        },
+        {
+          "number": "150",
+          "name": "Mr. Incredible (Image Variation)"
+        },
+        {
+          "number": "153",
+          "name": "Jack-Jack Parr (Image Variation)"
+        },
+        {
+          "number": "164",
+          "name": "Mei Lee (Image Variation)"
+        },
+        {
+          "number": "178",
+          "name": "Cheshire Cat (Image Variation)"
+        },
+        {
+          "number": "181",
+          "name": "Luca Paguro (Image Variation)"
+        },
+        {
+          "number": "183",
+          "name": "Genie (Image Variation)"
+        },
+        {
+          "number": "193",
+          "name": "Sisu (Image Variation)"
+        }
+      ]
+    },
+    {
+      "key": "elio-first-edition",
+      "name": "Elio First Edition",
+      "base_finish": "Speckle",
+      "print_run": 99,
+      "odds": {
+        "hobby": "1:2875",
+        "value_box": "1:5927",
+        "mega_box": "1:5641"
+      },
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:10262",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:21732",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:105552",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "EL-1",
+          "name": "Elio Solís",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-2",
+          "name": "Ambassador Questa",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-3",
+          "name": "Ambassador Tegmen",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-4",
+          "name": "Ambassador Helix",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-5",
+          "name": "Major Olga Solís",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-6",
+          "name": "Ambassador Turais",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-7",
+          "name": "Lord Grigon",
+          "franchise": "Elio"
+        },
+        {
+          "number": "EL-8",
+          "name": "Glordon",
+          "franchise": "Elio"
+        }
+      ]
+    },
+    {
+      "key": "scorched",
+      "name": "Scorched",
+      "base_finish": "Speckle",
+      "print_run": 20,
+      "odds": {
+        "hobby": "1:14777",
+        "value_box": "1:74088",
+        "mega_box": "1:56412"
+      },
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:17182",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:38887",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "SC-1",
+          "name": "Cruz Ramirez"
+        },
+        {
+          "number": "SC-2",
+          "name": "Aladdin"
+        },
+        {
+          "number": "SC-3",
+          "name": "Frozone"
+        },
+        {
+          "number": "SC-4",
+          "name": "Vanellope Von Schweetz"
+        },
+        {
+          "number": "SC-5",
+          "name": "Ariel"
+        }
+      ]
+    },
+    {
+      "key": "disney-villains",
+      "name": "Disney Villains",
+      "base_finish": "Speckle",
+      "print_run": 20,
+      "odds": {
+        "hobby": "1:14777",
+        "value_box": "1:74088",
+        "mega_box": "1:56412"
+      },
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:17182",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:38887",
+            "value_box": "1:740880",
+            "mega_box": "1:470100"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "DV-1",
+          "name": "Evil Queen"
+        },
+        {
+          "number": "DV-2",
+          "name": "Gaston"
+        },
+        {
+          "number": "DV-3",
+          "name": "Hades"
+        },
+        {
+          "number": "DV-4",
+          "name": "Jafar"
+        },
+        {
+          "number": "DV-5",
+          "name": "Queen of Hearts"
+        }
+      ]
+    },
+    {
+      "key": "mlb-home-jersey",
+      "name": "Mickey & Friends MLB Home Jersey Set",
+      "base_finish": "Refractor",
+      "odds": {
+        "hobby": "1:924",
+        "value_box": "1:4234",
+        "mega_box": "1:4029"
+      },
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:4618",
+            "value_box": "1:24291",
+            "mega_box": "1:21696"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:7389",
+            "value_box": "1:74088",
+            "mega_box": "1:61317"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:32124",
+            "value_box": "1:493920",
+            "mega_box": "1:470100"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MLBH-1",
+          "name": "Mickey Mouse",
+          "franchise": "Los Angeles Dodgers"
+        },
+        {
+          "number": "MLBH-2",
+          "name": "Mickey Mouse",
+          "franchise": "San Diego Padres"
+        },
+        {
+          "number": "MLBH-3",
+          "name": "Mickey Mouse",
+          "franchise": "San Francisco Giants"
+        },
+        {
+          "number": "MLBH-4",
+          "name": "Mickey Mouse",
+          "franchise": "Arizona Diamondbacks"
+        },
+        {
+          "number": "MLBH-5",
+          "name": "Mickey Mouse",
+          "franchise": "Colorado Rockies"
+        },
+        {
+          "number": "MLBH-6",
+          "name": "Mickey Mouse",
+          "franchise": "Angels"
+        },
+        {
+          "number": "MLBH-7",
+          "name": "Mickey Mouse",
+          "franchise": "Athletics"
+        },
+        {
+          "number": "MLBH-8",
+          "name": "Mickey Mouse",
+          "franchise": "Houston Astros"
+        },
+        {
+          "number": "MLBH-9",
+          "name": "Mickey Mouse",
+          "franchise": "Seattle Mariners"
+        },
+        {
+          "number": "MLBH-10",
+          "name": "Mickey Mouse",
+          "franchise": "Texas Rangers"
+        },
+        {
+          "number": "MLBH-11",
+          "name": "Donald Duck",
+          "franchise": "Cleveland Guardians"
+        },
+        {
+          "number": "MLBH-12",
+          "name": "Donald Duck",
+          "franchise": "Chicago White Sox"
+        },
+        {
+          "number": "MLBH-13",
+          "name": "Donald Duck",
+          "franchise": "Detroit Tigers"
+        },
+        {
+          "number": "MLBH-14",
+          "name": "Donald Duck",
+          "franchise": "Kansas City Royals"
+        },
+        {
+          "number": "MLBH-15",
+          "name": "Donald Duck",
+          "franchise": "Minnesota Twins"
+        },
+        {
+          "number": "MLBH-16",
+          "name": "Donald Duck",
+          "franchise": "St. Louis Cardinals"
+        },
+        {
+          "number": "MLBH-17",
+          "name": "Donald Duck",
+          "franchise": "Milwaukee Brewers"
+        },
+        {
+          "number": "MLBH-18",
+          "name": "Donald Duck",
+          "franchise": "Chicago Cubs"
+        },
+        {
+          "number": "MLBH-19",
+          "name": "Donald Duck",
+          "franchise": "Cincinnati Reds"
+        },
+        {
+          "number": "MLBH-20",
+          "name": "Donald Duck",
+          "franchise": "Pittsburgh Pirates"
+        },
+        {
+          "number": "MLBH-21",
+          "name": "Goofy",
+          "franchise": "Atlanta Braves"
+        },
+        {
+          "number": "MLBH-22",
+          "name": "Goofy",
+          "franchise": "New York Mets"
+        },
+        {
+          "number": "MLBH-23",
+          "name": "Goofy",
+          "franchise": "Washington Nationals"
+        },
+        {
+          "number": "MLBH-24",
+          "name": "Goofy",
+          "franchise": "Miami Marlins"
+        },
+        {
+          "number": "MLBH-25",
+          "name": "Goofy",
+          "franchise": "Philadelphia Phillies"
+        },
+        {
+          "number": "MLBH-26",
+          "name": "Goofy",
+          "franchise": "Toronto Blue Jays"
+        },
+        {
+          "number": "MLBH-27",
+          "name": "Goofy",
+          "franchise": "Tampa Bay Rays"
+        },
+        {
+          "number": "MLBH-28",
+          "name": "Goofy",
+          "franchise": "Boston Red Sox"
+        },
+        {
+          "number": "MLBH-29",
+          "name": "Goofy",
+          "franchise": "Baltimore Orioles"
+        },
+        {
+          "number": "MLBH-30",
+          "name": "Goofy",
+          "franchise": "New York Yankees"
+        }
+      ]
+    },
+    {
+      "key": "super-strength-chrome",
+      "name": "Super Strength Chrome",
+      "base_finish": "Speckle",
+      "print_run": 20,
+      "odds": {
+        "hobby": "1:7777"
+      },
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:15393"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:30786"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:147772"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "ST-1",
+          "name": "Hercules"
+        },
+        {
+          "number": "ST-2",
+          "name": "Arthur"
+        },
+        {
+          "number": "ST-3",
+          "name": "Quasimodo"
+        },
+        {
+          "number": "ST-4",
+          "name": "Gaston"
+        },
+        {
+          "number": "ST-5",
+          "name": "Maui"
+        }
+      ]
+    },
+    {
+      "key": "pinocchio-85th",
+      "name": "Pinocchio 85th Anniversary",
+      "base_finish": "Speckle",
+      "odds": {
+        "hobby": "1:9121"
+      },
+      "parallels": [
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:147772"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:738864"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "PN-1",
+          "name": "Pinocchio"
+        }
+      ]
+    },
+    {
+      "key": "casa-madrigal",
+      "name": "Casa Madrigal",
+      "base_finish": "Speckle",
+      "print_run": 40,
+      "odds": {
+        "hobby": "1:2414"
+      },
+      "parallels": [
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:3868"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:9595"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:18945"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:92358"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "CM-1",
+          "name": "Mirabel",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-2",
+          "name": "Abuela Alma",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-3",
+          "name": "Isabela",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-4",
+          "name": "Luisa",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-5",
+          "name": "Julieta",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-6",
+          "name": "Dolores",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-7",
+          "name": "Camilo",
+          "franchise": "Encanto"
+        },
+        {
+          "number": "CM-8",
+          "name": "Antonio",
+          "franchise": "Encanto"
+        }
+      ]
+    },
+    {
+      "key": "magical-mickey",
+      "name": "Magical Mickey",
+      "base_finish": "Speckle",
+      "print_run": 85,
+      "odds": {
+        "hobby": "1:9121"
+      },
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:27365"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:30786"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:73886"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:147772"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:738864"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "MM-1",
+          "name": "Mickey Mouse"
+        }
+      ]
+    },
+    {
+      "key": "the-glass-slipper",
+      "name": "The Glass Slipper",
+      "base_finish": "Speckle",
+      "print_run": 75,
+      "odds": {
+        "hobby": "1:10262"
+      },
+      "parallels": [
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:738864"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "GS-1",
+          "name": "Glass Slipper",
+          "franchise": "Cinderella"
+        }
+      ]
+    },
+    {
+      "key": "air-disney",
+      "name": "Air Disney",
+      "base_finish": "Speckle",
+      "print_run": 40,
+      "odds": {
+        "hobby": "1:1934"
+      },
+      "parallels": [
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:3091"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:7777"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:15393"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:73886"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "AIR-1",
+          "name": "Peter Pan"
+        },
+        {
+          "number": "AIR-2",
+          "name": "Dumbo"
+        },
+        {
+          "number": "AIR-3",
+          "name": "Genie"
+        },
+        {
+          "number": "AIR-4",
+          "name": "Flit"
+        },
+        {
+          "number": "AIR-5",
+          "name": "Iago"
+        },
+        {
+          "number": "AIR-6",
+          "name": "Pegasus"
+        },
+        {
+          "number": "AIR-7",
+          "name": "Scuttle"
+        },
+        {
+          "number": "AIR-8",
+          "name": "Zazu"
+        },
+        {
+          "number": "AIR-9",
+          "name": "Dusty Crophopper"
+        },
+        {
+          "number": "AIR-10",
+          "name": "Buzz Lightyear"
+        }
+      ]
+    },
+    {
+      "key": "the-one-and-only",
+      "name": "The One and Only",
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "OO-1",
+          "name": "Scar"
+        },
+        {
+          "number": "OO-2",
+          "name": "Dory"
+        },
+        {
+          "number": "OO-3",
+          "name": "We can't talk about him"
+        },
+        {
+          "number": "OO-4",
+          "name": "Mulan"
+        },
+        {
+          "number": "OO-5",
+          "name": "Anna"
+        }
+      ]
+    },
+    {
+      "key": "the-one-and-only-walt",
+      "name": "The One and Only Walt",
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:738864"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "OOW-1",
+          "name": "Walt Disney"
+        }
+      ]
+    },
+    {
+      "key": "disney-reflections",
+      "name": "Disney Reflections",
+      "base_finish": "Refractor",
+      "odds": {
+        "hobby": "1:720"
+      },
+      "parallels": [
+        {
+          "name": "Kaleidoscope",
+          "odds": {
+            "hobby": "1:6208"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Shimmer",
+          "odds": {
+            "hobby": "1:15393"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Raywave",
+          "odds": {
+            "hobby": "1:30786"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:147772"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "R-1",
+          "name": "Snow White and The Evil Queen"
+        },
+        {
+          "number": "R-2",
+          "name": "Captain Hook and Peter Pan"
+        },
+        {
+          "number": "R-3",
+          "name": "Mickey Mouse and Minnie Mouse"
+        },
+        {
+          "number": "R-4",
+          "name": "Buzz Lightyear and Zurg"
+        },
+        {
+          "number": "R-5",
+          "name": "Linguini and Remy"
+        }
+      ]
+    },
+    {
+      "key": "facsimile-autographs",
+      "name": "Disney Chrome Facsimile Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:3358",
+            "value_box": "1:18522",
+            "mega_box": "1:13826"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:3694",
+            "value_box": "1:21168",
+            "mega_box": "1:16026"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:9235",
+            "value_box": "1:49392",
+            "mega_box": "1:42736"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:15078",
+            "value_box": "1:164640",
+            "mega_box": "1:100735"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:52776",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "FA-1",
+          "name": "Goofy"
+        },
+        {
+          "number": "FA-2",
+          "name": "Lightning McQueen"
+        },
+        {
+          "number": "FA-3",
+          "name": "Mickey Mouse"
+        },
+        {
+          "number": "FA-4",
+          "name": "Minnie Mouse"
+        },
+        {
+          "number": "FA-5",
+          "name": "Tinker Bell"
+        },
+        {
+          "number": "FA-6",
+          "name": "Remy"
+        },
+        {
+          "number": "FA-7",
+          "name": "Baloo"
+        },
+        {
+          "number": "FA-8",
+          "name": "Donald Duck"
+        },
+        {
+          "number": "FA-9",
+          "name": "Peter Pan"
+        },
+        {
+          "number": "FA-10",
+          "name": "Hercules"
+        },
+        {
+          "number": "FA-11",
+          "name": "Ralph"
+        },
+        {
+          "number": "FA-12",
+          "name": "Mowgli"
+        },
+        {
+          "number": "FA-13",
+          "name": "Simba"
+        },
+        {
+          "number": "FA-14",
+          "name": "Winnie the Pooh"
+        },
+        {
+          "number": "FA-15",
+          "name": "Elsa"
+        }
+      ]
+    },
+    {
+      "key": "facsimile-dual-autographs",
+      "name": "Disney Chrome Facsimile Dual Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:12314",
+            "value_box": "1:42336",
+            "mega_box": "1:36161"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:14777",
+            "value_box": "1:51095",
+            "mega_box": "1:35257"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:36943",
+            "value_box": "1:105840",
+            "mega_box": "1:100735"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:49257",
+            "value_box": "1:370440",
+            "mega_box": "1:282060"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "DL-1",
+          "name": "Chip and Dale"
+        },
+        {
+          "number": "DL-2",
+          "name": "Angel and Stitch"
+        },
+        {
+          "number": "DL-3",
+          "name": "Remy and Emile"
+        },
+        {
+          "number": "DL-4",
+          "name": "Aladdin and Jasmine"
+        },
+        {
+          "number": "DL-5",
+          "name": "Alice and Mad Hatter"
+        }
+      ]
+    },
+    {
+      "key": "facsimile-triple-autographs",
+      "name": "Disney Chrome Facsimile Triple Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:12314",
+            "value_box": "1:42336",
+            "mega_box": "1:36161"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:14777",
+            "value_box": "1:51095",
+            "mega_box": "1:35257"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:36943",
+            "value_box": "1:105840",
+            "mega_box": "1:100735"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:49257",
+            "value_box": "1:370440",
+            "mega_box": "1:282060"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "TR-1",
+          "name": "Donald Duck, José Carioca and Panchito"
+        },
+        {
+          "number": "TR-2",
+          "name": "Carl Fredricksen, Russell and Dug"
+        },
+        {
+          "number": "TR-3",
+          "name": "Hercules, Ralph and Pinocchio"
+        },
+        {
+          "number": "TR-4",
+          "name": "Aladdin, The Beast and Flynn Rider"
+        },
+        {
+          "number": "TR-5",
+          "name": "Winnie the Pooh, Simba and Stitch"
+        }
+      ]
+    },
+    {
+      "key": "facsimile-quad-autographs",
+      "name": "Disney Chrome Facsimile Quad Autographs",
+      "autograph": true,
+      "no_base": true,
+      "parallels": [
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:184716",
+            "value_box": "1:493920",
+            "mega_box": "1:470100"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:246288",
+            "value_box": "1:1481760",
+            "mega_box": "1:1410300"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:738864"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "QD-1",
+          "name": "Mickey Mouse, Minnie Mouse, Donald Duck and Daisy Duck"
+        }
+      ]
+    },
+    {
+      "key": "authentic-autographs",
+      "name": "Authentic Autographs",
+      "autograph": true,
+      "base_finish": "Refractor",
+      "odds": {
+        "hobby": "1:599",
+        "value_box": "1:1743",
+        "mega_box": "1:1566"
+      },
+      "parallels": [
+        {
+          "name": "Green Refractor",
+          "odds": {
+            "hobby": "1:614",
+            "value_box": "1:6174",
+            "mega_box": "1:4780"
+          },
+          "print_run": 99
+        },
+        {
+          "name": "Purple Refractor",
+          "odds": {
+            "hobby": "1:796",
+            "value_box": "1:7840",
+            "mega_box": "1:7050"
+          },
+          "print_run": 75
+        },
+        {
+          "name": "Gold Refractor",
+          "odds": {
+            "hobby": "1:1153",
+            "value_box": "1:12884",
+            "mega_box": "1:11557"
+          },
+          "print_run": 50
+        },
+        {
+          "name": "Mickey Mouse Red and Black Refractor",
+          "odds": {
+            "hobby": "1:1231",
+            "value_box": "1:14817",
+            "mega_box": "1:11849"
+          },
+          "print_run": 28
+        },
+        {
+          "name": "Orange Refractor",
+          "odds": {
+            "hobby": "1:1343",
+            "value_box": "1:16840",
+            "mega_box": "1:15161"
+          },
+          "print_run": 25
+        },
+        {
+          "name": "Black Refractor",
+          "odds": {
+            "hobby": "1:3079",
+            "value_box": "1:67363",
+            "mega_box": "1:47000"
+          },
+          "print_run": 10
+        },
+        {
+          "name": "Red Refractor",
+          "odds": {
+            "hobby": "1:6007",
+            "value_box": "1:148200",
+            "mega_box": "1:100714"
+          },
+          "print_run": 5
+        },
+        {
+          "name": "Superfractor",
+          "odds": {
+            "hobby": "1:32125",
+            "value_box": "1:494000",
+            "mega_box": "1:470000"
+          },
+          "print_run": 1
+        }
+      ],
+      "cards": [
+        {
+          "number": "AA-TH",
+          "name": "Tom Hanks",
+          "character": "Woody"
+        },
+        {
+          "number": "AA-SLJ",
+          "name": "Samuel L. Jackson",
+          "character": "Frozone"
+        },
+        {
+          "number": "AA-KN",
+          "name": "Keira Knightley",
+          "character": "Elizabeth Swann"
+        },
+        {
+          "number": "AA-CE",
+          "name": "Chris Evans",
+          "character": "Buzz Lightyear"
+        },
+        {
+          "number": "AA-TA",
+          "name": "Tim Allen",
+          "character": "Buzz Lightyear"
+        },
+        {
+          "number": "AA-BC",
+          "name": "Billy Crystal",
+          "character": "Mike Wazowski"
+        },
+        {
+          "number": "AA-MMC",
+          "name": "Melissa McCarthy",
+          "character": "Ursula (Live Action)"
+        },
+        {
+          "number": "AA-OB",
+          "name": "Orlando Bloom",
+          "character": "William Turner"
+        },
+        {
+          "number": "AA-CPI",
+          "name": "Chris Pine",
+          "character": "King Magnifico"
+        },
+        {
+          "number": "AA-GO",
+          "name": "John Goodman",
+          "character": "Sulley"
+        },
+        {
+          "number": "AA-AB",
+          "name": "Albert Brooks",
+          "character": "Marlin"
+        },
+        {
+          "number": "AA-JC",
+          "name": "Jim Cummings",
+          "character": "Winnie the Pooh"
+        },
+        {
+          "number": "AA-JB",
+          "name": "Jodi Benson",
+          "character": "Ariel"
+        },
+        {
+          "number": "AA-AC",
+          "name": "Auli'i Cravalho",
+          "character": "Moana"
+        },
+        {
+          "number": "AA-DS",
+          "name": "Dan Stevens",
+          "character": "The Beast (Live Action)"
+        },
+        {
+          "number": "AA-LL",
+          "name": "Linda Larkin",
+          "character": "Jasmine"
+        },
+        {
+          "number": "AA-LE",
+          "name": "Luke Evans",
+          "character": "Gaston (Live Action)"
+        },
+        {
+          "number": "AA-NS",
+          "name": "Naomi Scott",
+          "character": "Jasmine (Live Action)"
+        },
+        {
+          "number": "AA-BG",
+          "name": "Brad Garrett",
+          "character": "Lord Grigon"
+        },
+        {
+          "number": "AA-JJ",
+          "name": "Jameela Jamil",
+          "character": "Ambassador Questa"
+        },
+        {
+          "number": "AA-IB",
+          "name": "Irene Bedard",
+          "character": "Pocahontas"
+        },
+        {
+          "number": "AA-PS",
+          "name": "Phyllis Smith",
+          "character": "Sadness"
+        },
+        {
+          "number": "AA-SF",
+          "name": "Santino Fontana",
+          "character": "Hans"
+        },
+        {
+          "number": "AA-RB",
+          "name": "Robby Benson",
+          "character": "The Beast"
+        },
+        {
+          "number": "AA-DF",
+          "name": "Dave Foley",
+          "character": "Flik"
+        },
+        {
+          "number": "AA-MK",
+          "name": "Margaret Kerry",
+          "character": "Tinker Bell"
+        },
+        {
+          "number": "AA-SE",
+          "name": "Susan Egan",
+          "character": "Megara"
+        },
+        {
+          "number": "AA-TAN",
+          "name": "Tony Anselmo",
+          "character": "Donald Duck"
+        },
+        {
+          "number": "AA-RK",
+          "name": "Richard Kind",
+          "character": "Bing Bong"
+        },
+        {
+          "number": "AA-AG",
+          "name": "Alexander Gould",
+          "character": "Nemo"
+        }
+      ]
+    }
+  ]
+}
