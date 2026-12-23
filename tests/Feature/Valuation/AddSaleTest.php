@@ -1,6 +1,7 @@
 <?php
 
 use App\Models\CatalogItem;
+use App\Models\GradingCompany;
 use App\Models\SaleObservation;
 
 beforeEach(function () {
@@ -70,3 +71,34 @@ test('an unknown card is refused', function () {
     $this->artisan('valuation:add-sale', ['item' => 999999, 'price' => '20000', '--execute' => true])
         ->assertFailed();
 });
+
+test('a graded auction sale is recorded at its grade and venue', function () {
+    GradingCompany::factory()->create(['slug' => 'bgs', 'name' => 'BGS']);
+
+    $this->artisan('valuation:add-sale', [
+        'item' => $this->card->id, 'price' => '222000', '--execute' => true, '--grader' => 'BGS', '--grade' => '9',
+        '--venue' => 'other', '--url' => 'https://example.com/lot/1', '--sold' => now()->subMonth()->toDateString(),
+    ])->assertSuccessful();
+
+    $sale = SaleObservation::where('catalog_item_id', $this->card->id)->firstOrFail();
+
+    expect($sale->grade_label)->toBe('BGS 9')
+        ->and($sale->condition)->toBeNull()
+        ->and($sale->venue->value)->toBe('other')
+        ->and($sale->raw['url'])->toBe('https://example.com/lot/1')
+        // The slab's price, and no claim about a raw copy.
+        ->and($this->card->marketValues()->pluck('state_key')->all())->toBe(['bgs-9']);
+});
+
+test('an incomplete or unknown grade or venue records nothing', function (array $options) {
+    GradingCompany::factory()->create(['slug' => 'bgs', 'name' => 'BGS']);
+
+    $this->artisan('valuation:add-sale', ['item' => $this->card->id, 'price' => '100', '--execute' => true, ...$options])->assertFailed();
+
+    expect(SaleObservation::count())->toBe(0);
+})->with([
+    'no grade' => [['--grader' => 'bgs']],
+    'no grader' => [['--grade' => '9']],
+    'a grader we do not track' => [['--grader' => 'nope', '--grade' => '9']],
+    'a venue we do not know' => [['--venue' => 'nope']],
+]);
