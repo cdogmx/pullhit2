@@ -154,12 +154,16 @@ class ScrapeAgentController extends Controller
             return response()->json($this->completeSweep($job, $candidates));
         }
 
-        $comps = $ingest->ingest($job->catalogItem, $candidates);
+        ['comps' => $comps, 'shared' => $shared] = $ingest->ingestPage($job->catalogItem, $candidates);
 
         $job->forceFill([
             'status' => EbayScrapeJob::STATUS_DONE,
             'comps_found' => $comps,
-            'note' => $candidates === [] ? 'eBay reported no matches' : null,
+            'note' => match (true) {
+                $candidates === [] => 'eBay reported no matches',
+                $shared > 0 => "{$shared} more filed under the card's other printings",
+                default => null,
+            },
             'completed_at' => now(),
             'leased_until' => null,
         ])->save();

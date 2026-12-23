@@ -60,8 +60,11 @@ class CollectibleTitleMatcher
     /** @var array<string, list<array{name: string, run: ?int}>> */
     private array $parallels = [];
 
-    /** @var array<int, array{codes: array<string, true>, subsets: list<string>, size: int}> */
+    /** @var array<int, array{codes: array<string, true>, subsets: list<string>, names: list<string>, size: int}> */
     private array $sets = [];
+
+    /** @var array<int, list<string>> insert names by product line */
+    private array $lineSubsets = [];
 
     /** Why this listing is not this printing, or null when it is. */
     public function rejectReason(CatalogItem $item, string $title): ?string
@@ -87,6 +90,10 @@ class CollectibleTitleMatcher
 
         if (! $statesOwn && $insert = $this->otherSubset($item, $lower, $set['subsets'])) {
             return "listing is from “{$insert}”, this card is not";
+        }
+
+        if (! $statesOwn && $reason = $this->namesAnotherCard($item, $lower, $set['names'])) {
+            return $reason;
         }
 
         if ($reason = $this->imageVariationContradicts($item, $lower)) {
@@ -263,6 +270,75 @@ class CollectibleTitleMatcher
         }
 
         return null;
+    }
+
+    /**
+     * Whether a title without this card's number is about another character.
+     *
+     * "Giselle Mickey Mouse Red & Black /28" is Giselle: the parallel itself is
+     * called "Mickey Mouse Red and Black". "Minnie Mouse Magenta, Mickey &
+     * Friends" is Minnie, from a franchise with Mickey in its name. So both are
+     * taken out before asking whose name is left.
+     *
+     * @param  list<string>  $names  every card name in the set, folded
+     */
+    private function namesAnotherCard(CatalogItem $item, string $lower, array $names): ?string
+    {
+        $own = self::fold((string) $item->name);
+        $franchise = self::fold((string) $this->attribute($item, 'franchise'));
+        $text = $this->withoutDesigns($item, ' '.self::fold($lower).' ');
+
+        foreach (array_filter([$franchise, str_replace(' and ', ' ', $franchise)]) as $phrase) {
+            // A film named after its lead ("Dumbo") is still the card's name.
+            if ($phrase !== $own && ! str_contains(" {$own} ", " {$phrase} ")) {
+                $text = str_replace(" {$phrase} ", ' ', $text);
+            }
+        }
+
+        $first = explode(' ', $own)[0];
+
+        if ($first !== '' && ! str_contains(str_replace(' ', '', $text), $first)) {
+            return 'title does not name this card';
+        }
+
+        // Words this card may carry for other reasons than naming a character.
+        $context = ' '.implode(' ', [
+            $own, $franchise, self::fold((string) $this->attribute($item, 'rarity')),
+            ...array_map(fn (array $p) => self::fold($p['name']), $this->printings($item)),
+        ]).' ';
+
+        foreach ($names as $name) {
+            if (in_array($name, self::COLOURS, true)
+                || str_contains($context, " {$name} ")
+                // "Sorcerer Mickey Mouse" is judged as the more specific card.
+                || str_contains(" {$name} ", " {$own} ")) {
+                continue;
+            }
+
+            if (str_contains($text, " {$name} ")) {
+                return "listing names “{$name}”, not this card";
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * The title less any parallel named after a character, in either colour
+     * order: "Mickey Mouse Black & Red" as well as "Mickey Mouse Red and Black".
+     */
+    private function withoutDesigns(CatalogItem $item, string $text): string
+    {
+        foreach ($this->printings($item) as $printing) {
+            if (! preg_match('/^(mickey mouse) (\w+) and (\w+)\b/', self::fold($printing['name']), $m)) {
+                continue;
+            }
+
+            [, $character, $a, $b] = $m;
+            $text = (string) preg_replace("/ {$character} (?:{$a} (?:and )?{$b}|{$b} (?:and )?{$a}) /", ' ', $text);
+        }
+
+        return $text;
     }
 
     /**
@@ -474,11 +550,11 @@ class CollectibleTitleMatcher
             ->all();
     }
 
-    /** @return array{codes: array<string, true>, subsets: list<string>, size: int} */
+    /** @return array{codes: array<string, true>, subsets: list<string>, names: list<string>, size: int} */
     private function setFacts(CatalogItem $item): array
     {
         if ($item->set_id === null) {
-            return ['codes' => [], 'subsets' => [], 'size' => 0];
+            return ['codes' => [], 'subsets' => [], 'names' => [], 'size' => 0];
         }
 
         return $this->sets[$item->set_id] ??= (function () use ($item): array {
@@ -491,7 +567,15 @@ class CollectibleTitleMatcher
                     ->reject(fn ($n) => ctype_digit((string) $n))
                     ->mapWithKeys(fn ($n) => [self::code((string) $n) => true])
                     ->all(),
-                'subsets' => (clone $rows)->whereNotNull('rarity')->distinct()->pluck('rarity')->values()->all(),
+                // Of every set in the line: "Epic Mickey" is an insert of Neon,
+                // and says a listing is not from Chrome.
+                'subsets' => $this->lineSubsets[$item->product_line_id] ??= DB::table('catalog_items')
+                    ->where('product_line_id', $item->product_line_id)
+                    ->whereNotNull('rarity')->distinct()->pluck('rarity')->values()->all(),
+                'names' => (clone $rows)->distinct()->pluck('name')
+                    ->map(fn ($n) => self::fold((string) $n))
+                    ->filter(fn (string $n) => strlen($n) > 2)
+                    ->unique()->values()->all(),
                 'size' => (int) $plain->max(),
             ];
         })();

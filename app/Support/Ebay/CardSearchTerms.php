@@ -34,6 +34,24 @@ final class CardSearchTerms
         // new has no settled wording yet; leave it out until it earns a place.
     ];
 
+    /**
+     * Topps parallels named after a design, by the part of the name sellers
+     * keep. The rest follow the rule in {@see parallelTerm()}.
+     */
+    private const DESIGN_TERMS = [
+        'when you wish upon a star' => 'Wish Upon a Star',
+        '101 dalmatians' => 'Dalmatians',
+        'incinerator lava' => 'Incinerator Lava',
+    ];
+
+    /** Words of a parallel's name that sellers drop, or add to everything. */
+    private const PARALLEL_FILLER = ['refractor', 'and', 'light', 'dark'];
+
+    private const PARALLEL_COLOURS = [
+        'aqua', 'black', 'blue', 'gold', 'green', 'magenta', 'orange', 'pearl',
+        'pink', 'purple', 'red', 'teal', 'white', 'yellow',
+    ];
+
     /** Our language codes => the eBay "Language" aspect / title wording. */
     private const LANGUAGES = [
         'en' => 'English',
@@ -342,6 +360,16 @@ final class CardSearchTerms
             $out[] = $rarity;
         }
 
+        // An image variation carries the base card's own name and number, so
+        // without this the two run the same search.
+        if ($item->isCollectible() && ($attributes['rarity'] ?? null) === 'Image Variation') {
+            $out[] = 'Variation';
+        }
+
+        if ($parallel = self::parallelTerm($item)) {
+            $out[] = $parallel;
+        }
+
         $edition = $attributes['edition'] ?? null;
         if ($edition === 'first_edition') {
             $out[] = '1st Edition';
@@ -410,6 +438,56 @@ final class CardSearchTerms
         }
 
         return self::RARITY_TERMS[mb_strtolower(trim($rarity))] ?? null;
+    }
+
+    /**
+     * The words that find one Topps parallel, or null for the base card.
+     *
+     * Without them every printing of a card ran the same search, and the page
+     * that came back was mostly base cards: five Mickey Mouse #50 parallels
+     * fetched it in turn and kept nothing. Against live listings for that card,
+     * "Aqua" takes 390 results to 37.
+     *
+     * Kept short, because which printing a listing is gets decided from its
+     * title afterwards ({@see CollectibleTitleMatcher}). "Refractor" goes unless
+     * it is the whole name, and a two-colour pattern keeps its first colour:
+     * "Lava" alone found more than "Dark Blue and Light Blue Lava".
+     */
+    public static function parallelTerm(CatalogItem $item): ?string
+    {
+        $parallel = trim((string) ($item->getAttribute('attributes')['parallel'] ?? ''));
+
+        if ($parallel === '' || ! $item->isCollectible()) {
+            return null;
+        }
+
+        foreach (self::DESIGN_TERMS as $design => $term) {
+            if (str_contains(mb_strtolower($parallel), $design)) {
+                return $term;
+            }
+        }
+
+        // Words the search already carries: "Gold Sapphire" in a Sapphire set,
+        // "Mickey Mouse Red and Black Refractor" on Mickey's own card. Another
+        // character's card drops Mickey too, who is only the colour scheme.
+        $said = array_flip([...self::words((string) $item->set?->name), 'mickey', 'mouse']);
+
+        // Split on spaces and slashes only, so "X-Fractor" stays in one piece.
+        $words = array_values(array_unique(array_filter(
+            preg_split('~[\s/]+~', $parallel) ?: [],
+            fn (string $w) => ! isset($said[mb_strtolower($w)])
+                && ! in_array(mb_strtolower($w), self::PARALLEL_FILLER, true),
+        )));
+
+        $isColour = fn (string $w) => in_array(mb_strtolower($w), self::PARALLEL_COLOURS, true);
+        $colours = array_filter($words, $isColour);
+
+        if (count($colours) < count($words)) {
+            $extra = array_slice($colours, 1, null, true);
+            $words = array_values(array_diff_key($words, $extra));
+        }
+
+        return $words === [] ? $parallel : implode(' ', $words);
     }
 
     /** Whether a finish tag is one of the RGB colourways (see SoldCompClassifier). */

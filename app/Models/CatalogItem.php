@@ -227,6 +227,12 @@ class CatalogItem extends Model
         return $this->belongsTo(Vertical::class);
     }
 
+    /** Whether this is a collectible (Topps), where `parallel` is the printing. */
+    public function isCollectible(): bool
+    {
+        return $this->vertical_id !== null && $this->vertical?->slug === 'collectibles';
+    }
+
     /** @return BelongsTo<ProductLine, $this> */
     public function productLine(): BelongsTo
     {

@@ -4,6 +4,7 @@ namespace App\Actions\Valuation;
 
 use App\Models\CatalogItem;
 use App\Models\GradingCompany;
+use App\Models\SaleObservation;
 use App\Support\Ebay\EbayBlockedException;
 use App\Support\Ebay\EbaySoldSource;
 use App\Support\Ebay\SoldCandidate;
@@ -58,7 +59,84 @@ class IngestEbaySoldComps
             return 0;
         }
 
-        return $this->ingest($item, $candidates);
+        return $this->ingestPage($item, $candidates)['comps'];
+    }
+
+    /**
+     * Ingest a page fetched for one card, and hand any sales on it that belong
+     * to the card's other printings to those printings.
+     *
+     * Only collectibles share. A Topps card has some thirty printings under one
+     * name and number, so any search for one of them returns the others too, and
+     * those sales used to be dropped. A title goes to another printing only when
+     * it fits exactly one of them all.
+     *
+     * @param  array<int, SoldCandidate>  $candidates
+     * @return array{comps: int, shared: int}  sales kept for the card / for its other printings
+     */
+    public function ingestPage(CatalogItem $item, array $candidates): array
+    {
+        $comps = $this->ingest($item, $candidates);
+        $shared = 0;
+
+        foreach ($this->forOtherPrintings($item, $candidates) as [$printing, $theirs]) {
+            // Not marked refreshed: its own search still finds more than this.
+            $shared += $this->ingest($printing, $theirs, markRefreshed: false);
+        }
+
+        return ['comps' => $comps, 'shared' => $shared];
+    }
+
+    /**
+     * @param  array<int, SoldCandidate>  $candidates
+     * @return array<int, array{0: CatalogItem, 1: array<int, SoldCandidate>}>
+     */
+    private function forOtherPrintings(CatalogItem $item, array $candidates): array
+    {
+        if ($candidates === [] || (string) $item->number === '' || ! $item->isCollectible()) {
+            return [];
+        }
+
+        $printings = CatalogItem::query()
+            ->confirmed()
+            ->with(['vertical', 'productLine', 'set'])
+            ->where('set_id', $item->set_id)
+            ->where('number', $item->number)
+            ->where('name', $item->name)
+            ->get()
+            ->keyBy('id');
+
+        if ($printings->count() < 2) {
+            return [];
+        }
+
+        // A sale already filed under any printing stays where it is.
+        $filed = SaleObservation::query()
+            ->whereIn('catalog_item_id', $printings->keys())
+            ->where('venue', 'ebay')
+            ->whereNotNull('source_listing_id')
+            ->pluck('source_listing_id')
+            ->flip();
+
+        $out = [];
+
+        foreach ($candidates as $candidate) {
+            if ($candidate->itemId === null || $filed->has($candidate->itemId)) {
+                continue;
+            }
+
+            $fits = $printings->filter(
+                fn (CatalogItem $p) => $this->classifier->titleRejectReason($p, $candidate->title) === null,
+            );
+
+            if ($fits->count() === 1 && $fits->first()->id !== $item->id) {
+                $id = $fits->first()->id;
+                $out[$id] ??= [$fits->first(), []];
+                $out[$id][1][] = $candidate;
+            }
+        }
+
+        return array_values($out);
     }
 
     /**
@@ -67,7 +145,7 @@ class IngestEbaySoldComps
      * @param  array<int, SoldCandidate>  $candidates
      * @return int number of accepted comps ingested
      */
-    public function ingest(CatalogItem $item, array $candidates): int
+    public function ingest(CatalogItem $item, array $candidates, bool $markRefreshed = true): int
     {
         $companyIds = GradingCompany::pluck('id', 'slug')->all();
         $anchor = $this->anchor->for($item);
@@ -87,7 +165,9 @@ class IngestEbaySoldComps
         )));
 
         // Always record the attempt so we respect the TTL even on a dry result.
-        $item->forceFill(['ebay_refreshed_at' => Carbon::now()])->save();
+        if ($markRefreshed) {
+            $item->forceFill(['ebay_refreshed_at' => Carbon::now()])->save();
+        }
 
         if ($accepted === []) {
             return 0; // keep the synthetic placeholder rather than blank the card

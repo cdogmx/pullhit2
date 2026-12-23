@@ -199,3 +199,24 @@ test('an image variation is told from the base card whose number and name it sha
         ->and($fits('2026 Topps Chrome Disney Dumbo Image Variation Red Speckle /5 #85'))
         ->toBe(['Dumbo (Image Variation) Red Speckle']);
 });
+
+test('a parallel named after Mickey does not make every card Mickey', function (string $title, array $mickeys, array $bambis) {
+    $mickey = ($this->print)('Mickey Mouse', '50', ['franchise' => 'Mickey & Friends']);
+    $bambi = ($this->print)('Bambi', '12', ['franchise' => 'Bambi']);
+    ($this->print)('Minnie Mouse', '51', ['franchise' => 'Mickey & Friends']);
+    ($this->card)($this->set, 'Evil Queen', '7');
+    ($this->card)(($this->makeSet)('Disney Neon 2026'), 'Mickey Mouse', 'EM-1', ['rarity' => 'Epic Mickey']);
+
+    expect(($this->takers)($mickey, $title))->toBe($mickeys)
+        ->and(($this->takers)($bambi, $title))->toBe($bambis);
+})->with([
+    'another character' => ['2026 Topps Chrome Disney Bambi Mickey Mouse Red & Black Refractor 8/28', [], ['Mickey Mouse Red and Black Refractor']],
+    'colours the other way round' => ['2026 Topps Chrome Disney Bambi Mickey Mouse Black & Red Refractor /28', [], ['Mickey Mouse Red and Black Refractor']],
+    'a character we do not hold' => ['2026 Topps Chrome Disney Kotu Mickey Mouse Red & Black /28', [], []],
+    'Mickey himself, by number' => ['2026 Topps Chrome Disney Mickey Mouse #50 Red & Black /28', ['Mickey Mouse Red and Black Refractor'], []],
+    'Mickey himself, by name' => ['2026 Topps Chrome Disney Mickey Mouse - Mickey Mouse Red & Black /28', ['Mickey Mouse Red and Black Refractor'], []],
+    'a friend of Mickey' => ['2026 Topps Chrome Disney Minnie Mouse Magenta Refractor /399 Mickey & Friends', [], []],
+    'another card named as well' => ['2026 Topps Chrome Disney Evil Queen Mickey Mouse Gold Refractor #/50', [], []],
+    'an insert of another set' => ['2026 Topps Chrome Disney Steamboat Willie True Gold /50 Epic Mickey Mouse', [], []],
+    'no number, still Mickey' => ['MICKEY MOUSE • 2026 TOPPS CHROME DISNEY | MAGENTA /399', ['Magenta Refractor'], []],
+]);

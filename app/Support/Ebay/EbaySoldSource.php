@@ -159,7 +159,12 @@ class EbaySoldSource
         // Filter to the card's language (eBay "Language" item aspect) so an
         // English card's comps aren't polluted by Japanese/Chinese printings and
         // vice-versa. Omitted when the language is unknown (don't over-restrict).
-        if ($language = $this->ebayLanguage($item)) {
+        //
+        // An English collectible goes without: Topps sellers often leave the
+        // field blank, and asking for it hid 135 of 390 Mickey Mouse listings.
+        // A title naming another language is still turned away afterwards.
+        $language = $this->ebayLanguage($item);
+        if ($language && ! ($language === 'English' && $item->isCollectible())) {
             $params['Language'] = $language;
         }
 
