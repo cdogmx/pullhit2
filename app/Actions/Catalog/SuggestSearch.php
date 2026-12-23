@@ -6,6 +6,7 @@ use App\Models\CatalogItem;
 use App\Models\ProductLine;
 use App\Models\Set;
 use App\Support\Catalog\LikeTerm;
+use App\Support\Catalog\PrintingSearch;
 use Illuminate\Contracts\Database\Eloquent\Builder as BuilderContract;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
@@ -65,7 +66,7 @@ class SuggestSearch
         $series = $scope['series'] ?? null;
 
         return Cache::remember(
-            'suggest:v2:'.mb_strtolower($q).':'.$line.':'.$series,
+            'suggest:v3:'.mb_strtolower($q).':'.$line.':'.$series,
             self::CACHE_TTL,
             fn () => [
                 // Inside a brand there's nothing to suggest jumping to — the user
@@ -191,10 +192,13 @@ class SuggestSearch
             $base()
                 ->where(function (Builder $outer) use ($tokens) {
                     foreach ($tokens as $token) {
-                        $outer->where(fn (Builder $w) => $w
-                            ->where('name', 'like', "%{$token}%")
-                            ->orWhereHas('set', fn (Builder $s) => $s->where('name', 'like', "%{$token}%"))
-                            ->orWhere('number', 'like', "%{$token}%"));
+                        $outer->where(function (Builder $w) use ($token): void {
+                            $w->where('name', 'like', "%{$token}%")
+                                ->orWhereHas('set', fn (Builder $s) => $s->where('name', 'like', "%{$token}%"))
+                                ->orWhere('number', 'like', "%{$token}%");
+
+                            PrintingSearch::orMatches($w, $token);
+                        });
                     }
                 })
                 ->orderByDesc('popularity')

@@ -6,6 +6,7 @@ use App\Models\CatalogItem;
 use App\Models\MarketValue;
 use App\Models\Set;
 use App\Support\Catalog\LikeTerm;
+use App\Support\Catalog\PrintingSearch;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\DB;
@@ -195,6 +196,8 @@ class SearchCatalog
                 // nothing, which is how a whole set of Poke Ball / Dusk Ball /
                 // Love Ball printings became invisible.
                 $w->orWhere('finish', 'like', "%{$token}%");
+
+                PrintingSearch::orMatches($w, $token);
             });
         }
     }

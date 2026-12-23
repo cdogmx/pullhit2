@@ -6,6 +6,7 @@ use App\Enums\ItemType;
 use App\Models\CatalogItem;
 use App\Models\MarketValue;
 use App\Support\Catalog\LikeTerm;
+use App\Support\Catalog\PrintingSearch;
 use App\Support\Marketplace\CardHit;
 use Illuminate\Database\Eloquent\Builder;
 
@@ -72,12 +73,15 @@ class SearchCatalogForListing
                 continue;
             }
 
-            $query->where(fn (Builder $w) => $w
-                ->where('name', 'like', "%{$term}%")
-                ->orWhere('number', 'like', "{$term}%")
-                ->orWhereHas('set', fn (Builder $s) => $s
-                    ->where('name', 'like', "%{$term}%")
-                    ->orWhere('code', 'like', "{$term}%")));
+            $query->where(function (Builder $w) use ($term): void {
+                $w->where('name', 'like', "%{$term}%")
+                    ->orWhere('number', 'like', "{$term}%")
+                    ->orWhereHas('set', fn (Builder $s) => $s
+                        ->where('name', 'like', "%{$term}%")
+                        ->orWhere('code', 'like', "{$term}%"));
+
+                PrintingSearch::orMatches($w, $term);
+            });
         }
 
         return $query;
