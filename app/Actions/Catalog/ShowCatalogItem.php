@@ -24,7 +24,16 @@ class ShowCatalogItem
                 ->with(['defaultMarketValue', 'set', 'productLine'])
                 ->orderBy('number')
                 ->orderBy('id')
-                ->get(),
+                ->get()
+                // A collectible runs to thirty parallels. Commonest first: the
+                // base card, the unnumbered ones, then down the print runs to
+                // the one of one. Cards without parallels keep the order above.
+                ->sortBy(fn (CatalogItem $c) => match (true) {
+                    empty($c->getAttribute('attributes')['parallel']) => 0,
+                    empty($c->getAttribute('attributes')['print_run']) => 1,
+                    default => 2 + 1 / (int) $c->getAttribute('attributes')['print_run'],
+                })
+                ->values(),
         );
 
         return $item;

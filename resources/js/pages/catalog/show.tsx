@@ -48,6 +48,7 @@ import {
     languageLabel,
     relativeTime,
 } from '@/lib/format';
+import { parallelSwatch, printingName, printRun } from '@/lib/printing';
 import { cn } from '@/lib/utils';
 import type {
     CardListings,
@@ -231,6 +232,9 @@ const humanize = (value?: string | null): string =>
 const DETAIL_FACETS: { key: string; label: string }[] = [
     { key: 'rarity', label: 'Rarity' },
     { key: 'variant', label: 'Printing' },
+    { key: 'parallel', label: 'Parallel' },
+    { key: 'print_run', label: 'Print run' },
+    { key: 'franchise', label: 'Franchise' },
     { key: 'illustrator', label: 'Illustrator' },
     { key: 'hp', label: 'HP' },
     { key: 'type', label: 'Type' },
@@ -465,6 +469,7 @@ export default function Show({
         attributes.variant && attributes.variant !== 'normal'
             ? humanize(String(attributes.variant))
             : null,
+        attributes.parallel ? String(attributes.parallel) : null,
         attributes.finish ? humanize(String(attributes.finish)) : null,
     ]
         .filter(Boolean)
@@ -619,6 +624,13 @@ export default function Show({
                                 )}
                                 {item.variant && (
                                     <Badge>{humanize(item.variant)}</Badge>
+                                )}
+                                {attributes.parallel && (
+                                    <Badge>
+                                        {[printingName(item), printRun(item)]
+                                            .filter(Boolean)
+                                            .join(' ')}
+                                    </Badge>
                                 )}
                             </div>
                         </div>
@@ -1120,11 +1132,14 @@ export default function Show({
                         <div className="divide-y divide-border overflow-hidden rounded-xl border border-border">
                             {printings.map((printing) => {
                                 const isCurrent = printing.id === item.id;
-                                const variant = printing.attributes?.variant
-                                    ? humanize(
-                                          String(printing.attributes.variant),
-                                      )
-                                    : (printing.variant ?? '—');
+                                // A collectible that states no parallel is
+                                // the base card the parallels are printed from.
+                                const label =
+                                    printingName(printing) ??
+                                    (item.vertical?.slug === 'collectibles'
+                                        ? 'Base'
+                                        : '—');
+                                const run = printRun(printing);
 
                                 return (
                                     <Link
@@ -1136,7 +1151,19 @@ export default function Show({
                                         )}
                                         preserveScroll
                                     >
-                                        <div className="h-14 w-10 shrink-0 overflow-hidden rounded bg-muted">
+                                        <div
+                                            className="h-14 w-10 shrink-0 overflow-hidden rounded bg-muted ring-1 ring-border"
+                                            style={
+                                                printing.image_url
+                                                    ? undefined
+                                                    : {
+                                                          background:
+                                                              parallelSwatch(
+                                                                  printing,
+                                                              ) ?? undefined,
+                                                      }
+                                            }
+                                        >
                                             {printing.image_url && (
                                                 <CardFinish
                                                     variant={finishOf(printing)}
@@ -1152,7 +1179,12 @@ export default function Show({
                                         </div>
                                         <div className="min-w-0 flex-1">
                                             <p className="text-sm font-medium">
-                                                {variant}
+                                                {label}
+                                                {run && (
+                                                    <span className="ml-1.5 font-normal text-muted-foreground tabular-nums">
+                                                        {run}
+                                                    </span>
+                                                )}
                                             </p>
                                             <p className="text-xs text-muted-foreground">
                                                 {printing.number}

@@ -1,6 +1,9 @@
 <?php
 
+use App\Actions\Catalog\CreateCatalogItem;
 use App\Actions\Catalog\ImportToppsSet;
+use App\Actions\Catalog\ShowCatalogItem;
+use App\Enums\ItemType;
 use App\Models\CatalogItem;
 use App\Models\ProductLine;
 use App\Models\Set;
@@ -278,3 +281,57 @@ test('a set file imports every card once and with plausible print runs', functio
         }
     }
 })->with('topps sets');
+
+test('the batch import gives a row the identity CreateCatalogItem would', function () {
+    app(ImportToppsSet::class)(toppsFixture());
+    $gold = CatalogItem::where('name', 'Mickey Mouse')->get()->firstWhere('attributes.parallel', 'Gold Refractor');
+
+    $again = app(CreateCatalogItem::class)(
+        vertical: $gold->vertical, productLine: $gold->productLine, set: $gold->set, itemType: ItemType::Single,
+        name: $gold->name, number: $gold->number, attributes: $gold->getAttribute('attributes'),
+    );
+
+    // Otherwise a scan or a hand-made card would land beside the imported one.
+    expect($again->id)->toBe($gold->id)
+        ->and($again->base_key)->toBe($gold->base_key);
+});
+
+test('every printing has an address that says which it is', function () {
+    app(ImportToppsSet::class)(toppsFixture());
+
+    expect(CatalogItem::where('name', 'Mickey Mouse')->orderBy('id')->pluck('slug')->all())
+        ->toBe(['mickey-mouse-50', 'mickey-mouse-refractor-50', 'mickey-mouse-gold-refractor-50']);
+});
+
+test('re-importing leaves a card its address, image and history', function () {
+    app(ImportToppsSet::class)(toppsFixture());
+    $card = CatalogItem::where('number', 'IM-5')->first();
+    CatalogItem::whereKey($card->id)->update(['slug' => 'an-older-address', 'primary_image_path' => 'cards/im-5.webp', 'popularity' => 7]);
+
+    $data = toppsFixture();
+    $data['subsets'][1]['cards'][0]['franchise'] = 'Aladdin (1992)';
+    app(ImportToppsSet::class)($data);
+
+    $after = $card->fresh();
+    expect($after->slug)->toBe('an-older-address')
+        ->and($after->primary_image_path)->toBe('cards/im-5.webp')
+        ->and($after->popularity)->toBe(7)
+        ->and($after->attributes['franchise'])->toBe('Aladdin (1992)')
+        ->and($after->created_at->toDateTimeString())->toBe($card->created_at->toDateTimeString());
+});
+
+test('the card page lists parallels commonest first', function () {
+    $data = toppsFixture();
+    $data['subsets'][0]['parallels'] = [
+        ['name' => 'Superfractor', 'print_run' => 1],
+        ['name' => 'Gold Refractor', 'print_run' => 50],
+        ['name' => 'Refractor'],
+        ['name' => 'Magenta Refractor', 'print_run' => 399],
+    ];
+    app(ImportToppsSet::class)($data);
+
+    $shown = app(ShowCatalogItem::class)(CatalogItem::where('name', 'Mickey Mouse')->first());
+
+    expect($shown->variants->map(fn ($c) => $c->attributes['parallel'] ?? 'Base')->all())
+        ->toBe(['Base', 'Refractor', 'Magenta Refractor', 'Gold Refractor', 'Superfractor']);
+});

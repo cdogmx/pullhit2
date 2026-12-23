@@ -38,6 +38,7 @@ import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { BulkWishlistButton } from '@/components/wishlist/bulk-wishlist-button';
 import { WishlistButton } from '@/components/wishlist/wishlist-button';
 import { cardHref, languageLabel } from '@/lib/format';
+import { printingName, printRun } from '@/lib/printing';
 import { cn } from '@/lib/utils';
 import type {
     CatalogFilterOptions,
@@ -1535,7 +1536,13 @@ function ItemImage({
 function VariantBadges({ item }: { item: CatalogItem }) {
     const printings = item.variants_count ?? 0;
     const hasSiblings = printings > 1;
-    const finish = item.variant ?? 'normal';
+    const isBase = item.attributes?.parallel
+        ? false
+        : (item.variant ?? 'normal') === 'normal';
+    const label =
+        printingName(item) ??
+        (item.vertical?.slug === 'collectibles' ? 'Base' : 'Normal');
+    const run = printRun(item);
 
     return (
         <div className="flex flex-wrap gap-1">
@@ -1544,12 +1551,12 @@ function VariantBadges({ item }: { item: CatalogItem }) {
                     {item.rarity}
                 </Badge>
             )}
-            {(hasSiblings || finish !== 'normal') && (
+            {(hasSiblings || !isBase) && (
                 <Badge
-                    variant={finish === 'normal' ? 'outline' : 'default'}
+                    variant={isBase ? 'outline' : 'default'}
                     className="text-[10px]"
                 >
-                    {humanize(finish)}
+                    {run ? `${label} ${run}` : label}
                 </Badge>
             )}
             {hasSiblings && (

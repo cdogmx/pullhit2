@@ -33,7 +33,6 @@ use Illuminate\Support\Str;
 class ImportToppsSet
 {
     public function __construct(
-        protected CreateCatalogItem $create,
         protected VerticalRegistry $registry,
         protected ItemIdentity $identity,
     ) {}
@@ -63,31 +62,132 @@ class ImportToppsSet
             ],
         );
 
-        $cards = 0;
-        $printings = 0;
+        $rows = $this->rows($data, $withParallels);
+
+        $this->write($vertical, $line, $set, $rows);
+
+        return [
+            'set' => $set->name,
+            'cards' => array_sum(array_map(fn ($s) => count($s['cards'] ?? []), $data['subsets'] ?? [])),
+            'printings' => count($rows),
+        ];
+    }
+
+    /**
+     * Save the rows a few hundred at a time.
+     *
+     * Row by row through CreateCatalogItem this was three or more round trips a
+     * printing, and a set is thousands of printings: hours against the live
+     * database. The identities are the same ones it computes, so either way of
+     * writing finds the other's rows.
+     *
+     * An existing row has only its facets refreshed. Its address, image, prices
+     * and everything people have attached to it stay as they are.
+     *
+     * @param  list<array<string, mixed>>  $rows
+     */
+    protected function write(Vertical $vertical, ProductLine $line, Set $set, array $rows): void
+    {
+        $taken = CatalogItem::where('set_id', $set->id)->whereNotNull('slug')->pluck('slug')->flip()->all();
+        $now = now();
+
+        foreach (array_chunk($rows, 500) as $chunk) {
+            $existing = CatalogItem::whereIn('identity_hash', array_column($chunk, 'identity_hash'))
+                ->get(['id', 'identity_hash', 'attributes'])
+                ->keyBy('identity_hash');
+            $save = [];
+
+            foreach ($chunk as $row) {
+                $held = $existing->get($row['identity_hash']);
+
+                // Loose, because JSON columns do not keep their keys in order.
+                if ($held && $held->getAttribute('attributes') == $row['attributes']) {
+                    continue;
+                }
+
+                $slug = null;
+
+                if (! $held) {
+                    $slug = self::freeSlug($row, $taken);
+                    $taken[$slug] = true;
+                }
+
+                $save[] = [
+                    'vertical_id' => $vertical->id,
+                    'product_line_id' => $line->id,
+                    'set_id' => $set->id,
+                    'item_type' => ItemType::Single->value,
+                    'name' => $row['name'],
+                    'number' => $row['number'],
+                    'slug' => $slug,
+                    'attributes' => json_encode($row['attributes'], JSON_THROW_ON_ERROR),
+                    'identity_hash' => $row['identity_hash'],
+                    'base_key' => $row['base_key'],
+                    'created_at' => $now,
+                    'updated_at' => $now,
+                ];
+            }
+
+            if ($save !== []) {
+                CatalogItem::query()->toBase()->upsert($save, ['identity_hash'], ['attributes', 'updated_at']);
+            }
+        }
+    }
+
+    /**
+     * @param  array<string, mixed>  $row
+     * @param  array<string, true|int>  $taken  slugs already used in this set
+     */
+    private static function freeSlug(array $row, array $taken): string
+    {
+        $base = (new CatalogItem)->forceFill([
+            'name' => $row['name'], 'number' => $row['number'], 'attributes' => $row['attributes'],
+        ])->slugBase();
+
+        for ($slug = $base, $n = 2; isset($taken[$slug]); $n++) {
+            $slug = "{$base}-{$n}";
+        }
+
+        return $slug;
+    }
+
+    /**
+     * Every printing in the file, with the identity CreateCatalogItem would give it.
+     *
+     * @param  array<string, mixed>  $data
+     * @return list<array{subset: string, name: string, number: string, attributes: array<string, mixed>, identity_hash: string, base_key: string}>
+     */
+    protected function rows(array $data, bool $withParallels): array
+    {
+        $rows = [];
 
         foreach ($data['subsets'] ?? [] as $subset) {
-            $treatments = self::treatments($subset, $withParallels);
-
             foreach ($subset['cards'] ?? [] as $card) {
-                $cards++;
+                foreach (self::treatments($subset, $withParallels) as $parallel) {
+                    $attributes = $this->registry->validate('collectibles', ItemType::Single->value, $this->attributes(
+                        $data['brand'], $data['set']['language'] ?? 'en', $subset, $card, $parallel,
+                    ));
 
-                foreach ($treatments as $parallel) {
-                    ($this->create)(
-                        vertical: $vertical,
-                        productLine: $line,
-                        set: $set,
-                        itemType: ItemType::Single,
-                        name: $card['name'],
-                        number: (string) $card['number'],
-                        attributes: $this->attributes($line->name, $set->language, $subset, $card, $parallel),
-                    );
-                    $printings++;
+                    $rows[] = [
+                        'subset' => $subset['name'],
+                        'name' => $card['name'],
+                        'number' => (string) $card['number'],
+                        'attributes' => $attributes,
+                        ...$this->identity->for(
+                            verticalSlug: 'collectibles',
+                            productLineSlug: Str::slug($data['brand']),
+                            setKey: $data['set']['slug'],
+                            itemType: ItemType::Single->value,
+                            name: $card['name'],
+                            number: (string) $card['number'],
+                            attributes: $attributes,
+                        ),
+                    ];
                 }
             }
         }
 
-        return ['set' => $set->name, 'cards' => $cards, 'printings' => $printings];
+        return $rows;
     }
 
     /**
@@ -103,49 +203,36 @@ class ImportToppsSet
      */
     public function preview(array $data, bool $withParallels = true): array
     {
-        $subsets = [];
+        $rows = $this->rows($data, $withParallels);
         $seen = [];
         $duplicates = [];
 
-        foreach ($data['subsets'] ?? [] as $subset) {
-            $hashes = [];
-
-            foreach ($subset['cards'] ?? [] as $card) {
-                foreach (self::treatments($subset, $withParallels) as $parallel) {
-                    $attributes = $this->registry->validate('collectibles', ItemType::Single->value, $this->attributes(
-                        $data['brand'], $data['set']['language'] ?? 'en', $subset, $card, $parallel,
-                    ));
-
-                    $hash = $this->identity->for(
-                        verticalSlug: 'collectibles',
-                        productLineSlug: Str::slug($data['brand']),
-                        setKey: $data['set']['slug'],
-                        itemType: ItemType::Single->value,
-                        name: $card['name'],
-                        number: (string) $card['number'],
-                        attributes: $attributes,
-                    )['identity_hash'];
-
-                    if (isset($seen[$hash])) {
-                        $duplicates[] = trim("{$card['number']} {$card['name']} ".($parallel['name'] ?? ''))
-                            ." ({$seen[$hash]} and {$subset['name']})";
-                    }
-
-                    $seen[$hash] = $subset['name'];
-                    $hashes[$hash] = true;
-                }
+        foreach ($rows as $row) {
+            if (isset($seen[$row['identity_hash']])) {
+                $duplicates[] = trim("{$row['number']} {$row['name']} ".($row['attributes']['parallel'] ?? ''))
+                    ." ({$seen[$row['identity_hash']]} and {$row['subset']})";
             }
 
-            $existing = collect(array_keys($hashes))->chunk(1000)
-                ->sum(fn ($chunk) => CatalogItem::whereIn('identity_hash', $chunk->values())->count());
+            $seen[$row['identity_hash']] = $row['subset'];
+        }
 
-            $subsets[] = [
+        $held = [];
+
+        foreach (array_chunk(array_keys($seen), 1000) as $chunk) {
+            $held += CatalogItem::whereIn('identity_hash', $chunk)->pluck('id', 'identity_hash')->all();
+        }
+
+        $subsets = array_map(function (array $subset) use ($seen, $held) {
+            $hashes = array_keys($seen, $subset['name'], true);
+            $existing = count(array_intersect_key(array_flip($hashes), $held));
+
+            return [
                 'name' => $subset['name'],
                 'cards' => count($subset['cards'] ?? []),
                 'new' => count($hashes) - $existing,
                 'existing' => $existing,
             ];
-        }
+        }, $data['subsets'] ?? []);
 
         return ['subsets' => $subsets, 'duplicates' => $duplicates];
     }

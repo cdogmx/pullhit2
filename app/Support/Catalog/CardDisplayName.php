@@ -5,7 +5,7 @@ namespace App\Support\Catalog;
 /**
  * Builds a human display name that distinguishes printings of the same card —
  * "Charizard (1st Edition)", "Charizard (Shadowless)", "Pikachu (Reverse Holo)",
- * "Charizard (Black Dot Error)". The bare card name alone can't tell three
+ * "Charizard (Black Dot Error)", "Mickey Mouse (Gold Refractor)". The bare card name alone can't tell three
  * printings apart now that editions/variants are modeled.
  */
 final class CardDisplayName
@@ -44,6 +44,12 @@ final class CardDisplayName
         // Retailer / prerelease stamp promo (GameStop, EB Games, …).
         if (! empty($attributes['stamp'])) {
             $bits[] = (new StampMatcher)->label((string) $attributes['stamp']);
+        }
+
+        // A Topps parallel already is a person's word for the printing ("Gold
+        // Refractor"), so it is used as written.
+        if (! empty($attributes['parallel'])) {
+            $bits[] = (string) $attributes['parallel'];
         }
 
         return $bits === [] ? $name : $name.' ('.implode(', ', $bits).')';

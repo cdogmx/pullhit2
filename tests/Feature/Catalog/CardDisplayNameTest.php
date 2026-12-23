@@ -17,3 +17,9 @@ test('display names distinguish printings of the same card', function () {
     expect(CardDisplayName::for('Pikachu', ['variant' => 'holo']))->toBe('Pikachu');
     expect(CardDisplayName::for('Pikachu', ['variant' => 'normal']))->toBe('Pikachu');
 });
+
+test('a collectible is named by its parallel, and its base card by nothing', function () {
+    expect(CardDisplayName::for('Mickey Mouse', ['parallel' => 'Gold Refractor', 'print_run' => 50]))
+        ->toBe('Mickey Mouse (Gold Refractor)')
+        ->and(CardDisplayName::for('Mickey Mouse', ['manufacturer' => 'Topps']))->toBe('Mickey Mouse');
+});
