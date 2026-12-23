@@ -3,6 +3,7 @@
 namespace App\Actions\Valuation;
 
 use App\Models\CatalogItem;
+use App\Models\EbaySweepOverride;
 use App\Models\GradingCompany;
 use App\Models\SaleObservation;
 use App\Support\Ebay\EbayBlockedException;
@@ -147,6 +148,7 @@ class IngestEbaySoldComps
      */
     public function ingest(CatalogItem $item, array $candidates, bool $markRefreshed = true): int
     {
+        $candidates = $this->withoutOverruled($item, $candidates);
         $companyIds = GradingCompany::pluck('id', 'slug')->all();
         $anchor = $this->anchor->for($item);
 
@@ -183,6 +185,35 @@ class IngestEbaySoldComps
         ($this->recompute)($item);
 
         return count($accepted);
+    }
+
+    /**
+     * The candidates less any listing an admin rejected, or gave to another
+     * card. Only sweeps used to honour those decisions, so a sale removed by
+     * hand came back the next time its card was searched.
+     *
+     * @param  array<int, SoldCandidate>  $candidates
+     * @return array<int, SoldCandidate>
+     */
+    private function withoutOverruled(CatalogItem $item, array $candidates): array
+    {
+        $ids = array_values(array_filter(array_map(fn (SoldCandidate $c) => $c->itemId, $candidates)));
+
+        if ($ids === []) {
+            return $candidates;
+        }
+
+        $overruled = EbaySweepOverride::query()
+            ->whereIn('source_listing_id', $ids)
+            ->get()
+            ->filter(fn (EbaySweepOverride $o) => $o->action === EbaySweepOverride::REJECT
+                || ($o->catalog_item_id !== null && (int) $o->catalog_item_id !== $item->id))
+            ->keyBy('source_listing_id');
+
+        return array_values(array_filter(
+            $candidates,
+            fn (SoldCandidate $c) => $c->itemId === null || ! $overruled->has($c->itemId),
+        ));
     }
 
     /**

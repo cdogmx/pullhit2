@@ -2,6 +2,7 @@
 
 use App\Models\CatalogItem;
 use App\Models\EbayScrapeJob;
+use App\Models\EbaySweepOverride;
 use App\Models\ProductLine;
 use App\Models\SaleObservation;
 use App\Models\Set;
@@ -125,4 +126,22 @@ test('trading cards do not share', function () {
     ($this->report)($normal, [['Pokemon Snivy 1 Reverse Holo', '3.00']]);
 
     expect($holo->saleObservations()->count())->toBe(0);
+});
+
+test('a sale an admin removed or moved does not come back', function () {
+    $base = ($this->card)(null);
+    $red = ($this->card)('Red Refractor', ['print_run' => 5]);
+    $title = '2026 Topps Chrome Disney Mickey Mouse #50 Red Refractor';
+
+    EbaySweepOverride::create(['source_listing_id' => '355111222000', 'action' => EbaySweepOverride::REJECT]);
+    EbaySweepOverride::create(['source_listing_id' => '355111222001', 'action' => EbaySweepOverride::REASSIGN, 'catalog_item_id' => $base->id]);
+    EbaySweepOverride::create(['source_listing_id' => '355111222002', 'action' => EbaySweepOverride::REASSIGN, 'catalog_item_id' => $red->id]);
+    $sales = [[$title, '24.99'], [$title, '30.00'], [$title, '900.00']];
+
+    // Whether its own search finds it or another printing's does.
+    ($this->report)($red, $sales);
+    ($this->report)($base, $sales);
+
+    expect($red->saleObservations()->pluck('source_listing_id')->all())->toBe(['355111222002'])
+        ->and($base->saleObservations()->count())->toBe(0);
 });
